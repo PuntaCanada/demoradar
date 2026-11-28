@@ -28,9 +28,8 @@
       "parser": null,
       "data_rights": "Government press page, not an expressly licensed structured assembly-event feed; links and research only.",
       "scope": "General police releases including the 19 Nov notice of 20 Nov assemblies, now historical; does not establish a future event calendar.",
-      "status": "transport_unverified",
-      "checked_on": "2026-11-28",
-      "error": "HTTP 503"
+      "status": "reachable_monitor_only_not_a_feed",
+      "checked_on": "2026-11-28"
     },
     {
       "city": "Polizei Rheinland-Pfalz Presse",
@@ -72,8 +71,9 @@
       "parser": null,
       "data_rights": "Single police after-action report, no verified open event-data reuse licence; retain as original link only",
       "scope": "Official police retrospective report from 4 September 2026 about assemblies in Magdeburg; not a future calendar or RSS/API event feed",
-      "status": "reachable_archive_only",
-      "checked_on": "2026-11-28"
+      "status": "transport_unverified",
+      "checked_on": "2026-11-28",
+      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "city": "Halle (Saale)",
@@ -83,8 +83,9 @@
       "parser": null,
       "data_rights": "Single police after-action report, no verified open event-data reuse licence; retain as original link only",
       "scope": "Official police retrospective notice about November 2026 assemblies in Halle (Saale); dates must not be interpreted as upcoming",
-      "status": "reachable_archive_only",
-      "checked_on": "2026-11-28"
+      "status": "transport_unverified",
+      "checked_on": "2026-11-28",
+      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "city": "Schwerin",
@@ -141,7 +142,7 @@
       "scope": "Landkreis Landsberg am Lech official HTML table of notified assemblies; can include recurring series and internally inconsistent weekday/date; not an automated import",
       "status": "reachable_monitor_only_not_a_feed",
       "checked_on": "2026-11-28",
-      "bytes_checked": 74614,
+      "bytes_checked": 72013,
       "date_conflicts": [],
       "documented_date_discrepancy": {
         "observed_on": "2026-11-20",
@@ -170,8 +171,9 @@
       "parser": null,
       "data_rights": "Individual city press notice, no recurring feed or blanket reuse permission; link only",
       "scope": "Historical official notice from 2026; do not infer future scheduled assemblies",
-      "status": "reachable_monitor_only_not_a_feed",
-      "checked_on": "2026-11-28"
+      "status": "transport_unverified",
+      "checked_on": "2026-11-28",
+      "error": "TimeoutError: The read operation timed out"
     },
     {
       "city": "Braunschweig",
@@ -282,8 +284,9 @@
       "parser": null,
       "data_rights": "Official notice used as a citation only; no confirmed complete licensed event calendar",
       "scope": "Police confirms several assemblies on 20 Nov 2026 but not unique event titles/time/place; never import events from a drone restriction window",
-      "status": "reachable_monitor_only_not_a_feed",
-      "checked_on": "2026-11-28"
+      "status": "transport_unverified",
+      "checked_on": "2026-11-28",
+      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "city": "Bremen",
@@ -305,9 +308,8 @@
       "parser": null,
       "data_rights": "Not an event feed; no bulk licence applicable",
       "scope": "Registration rules and contacts only; not a future event source",
-      "status": "transport_unverified",
-      "checked_on": "2026-11-28",
-      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+      "status": "reachable_monitor_only_not_a_feed",
+      "checked_on": "2026-11-28"
     }
   ]
 }
