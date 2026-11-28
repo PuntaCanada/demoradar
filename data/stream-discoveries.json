@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T12:31:43.437Z",
+  "updated_at": "2026-11-28T20:33:24.463Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,10 +11,18 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 237,
+    "youtube_streams_seen": 236,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
+    {
+      "channel": "Weichreite",
+      "title": "Kopfnuss & Polizei schaut weg! PTK kann nicht alles laut sagen? Die Heimat Antifa Dortmund 27.11.26",
+      "url": "https://www.youtube.com/watch?v=62cnMTe6buI",
+      "date": "2026-11-28T18:00:10Z",
+      "status": "recording",
+      "match_count": 0
+    },
     {
       "channel": "Weichreite",
       "title": "\"Machst du jetzt Bildungs-TV?\" Ganzer Demozug Internat. Tag gegen Gewalt an Frauen Bielefeld25.11.26",
@@ -32,11 +40,11 @@
       "match_count": 0
     },
     {
-      "channel": "Weichreite",
-      "title": "\"Vollkommen andere Politik! / Freie Presse wichtig!\" Lob für Weichreite TMR Antifa Nürnberg 23.11.26",
-      "url": "https://www.youtube.com/watch?v=l83cUIYdEm8",
-      "date": "2026-11-25T16:00:11Z",
-      "status": "recording",
+      "channel": "Utopia TV Deutschland",
+      "title": "LIVE ❗ Großes HERBSTFEST mit Gordon Pankalla Lars Hünich Elijah Tee Aktivist Mann Arthur Buchholz ua",
+      "url": "https://www.youtube.com/watch?v=_zfYDwsEK3Y",
+      "date": "2026-11-28T16:35:48Z",
+      "status": "live",
       "match_count": 0
     },
     {
@@ -44,7 +52,7 @@
       "title": "LIVE ❗ Demo Düsseldorf \"Einigung jetzt!\" Einigkeit für Deutschland Mittelstand bewegt Trommler u.a.",
       "url": "https://www.youtube.com/watch?v=gHAo7QzHqjg",
       "date": "2026-11-28T11:03:19Z",
-      "status": "live",
+      "status": "recording",
       "match_count": 0
     },
     {
@@ -56,10 +64,10 @@
       "match_count": 0
     },
     {
-      "channel": "Utopia TV Deutschland",
-      "title": "Politik mit Kopf in Frankfurt am Abend der Gen Z Proteste I Interview & Analyse Polizeigrossaufgebot",
-      "url": "https://www.youtube.com/watch?v=EGo5u43k8Zg",
-      "date": "2026-11-22T14:15:19Z",
+      "channel": "AktivistMann",
+      "title": "LIVE: Sie verklagt Biontech! Katharina Koenig ist Corona-Impfgeschädigte!",
+      "url": "https://www.youtube.com/watch?v=-U8P9kmB3bs",
+      "date": "2026-11-28T12:37:47Z",
       "status": "recording",
       "match_count": 0
     },
@@ -80,19 +88,11 @@
       "match_count": 0
     },
     {
-      "channel": "AktivistMann",
-      "title": "LIVE aus Halle: Rechte Buchmesse Tag 2 Teil 2",
-      "url": "https://www.youtube.com/watch?v=k31JedCdzRE",
-      "date": "2026-11-08T16:10:39Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
       "channel": "Weichreite TV Uncut",
       "title": "🔴LIVE BPE Kundgebung Dortmund 28.11.26",
       "url": "https://www.youtube.com/watch?v=ovQXG0_HZFE",
       "date": "2026-11-28T11:29:28Z",
-      "status": "live",
+      "status": "recording",
       "match_count": 0
     },
     {
@@ -137,7 +137,15 @@
     },
     {
       "channel": "Schmidtkes Welt",
-      "title": "❗LIVE❗in Frankfurt (Oder) | Demo gegen Migrantengewalt:\"Sichere Schulen,sichere Stadt\" | 28.11.2026",
+      "title": "Remigration & Menschenrechte | Im Gespräch mit @beobachterlive | 27.11.2026",
+      "url": "https://www.youtube.com/watch?v=6LdOasRtp6I",
+      "date": "2026-11-28T19:00:07Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Schmidtkes Welt",
+      "title": "❗LIVE❗in Frankfurt (Oder) | Demo gegen Migrantengewalt: „Sichere Schulen, sichere Stadt“ | 28.11....",
       "url": "https://www.youtube.com/watch?v=iSzf8p4XSNY",
       "date": "2026-11-28T09:58:41Z",
       "status": "recording",
@@ -152,19 +160,11 @@
       "match_count": 0
     },
     {
-      "channel": "Schmidtkes Welt",
-      "title": "\"Stahlgewitter einfließen lassen\" Gespräch Frank Kraemer (Metapol) | Büchermesse Seitenwechsel 2026",
-      "url": "https://www.youtube.com/watch?v=tYz6fiZzCI8",
-      "date": "2026-11-26T19:00:06Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
       "channel": "Beobachter Live",
-      "title": "🔴 Live: Chemnitz | Große Bergparade 2026",
+      "title": "🔴 Live: Chemnitz | Große Bergparade 2026 – Gelebte Tradition",
       "url": "https://www.youtube.com/watch?v=dm0jw3jDtg4",
       "date": "2026-11-28T12:19:23Z",
-      "status": "live",
+      "status": "recording",
       "match_count": 0
     },
     {
