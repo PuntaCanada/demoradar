@@ -1,0 +1,15 @@
+{
+  "slug": "demoradar",
+  "name": "DemoRadar",
+  "headline": "Demonstrationen finden.\nInformiert bleiben.",
+  "subtitle": "Deutschland · Termine · Originalquellen",
+  "bg": "#26374b",
+  "accent": "#a9d9f5",
+  "mark": "DR",
+  "public": ".",
+  "image": "social-card.png",
+  "pages": [
+    "index.html",
+    "en/index.html"
+  ]
+}
