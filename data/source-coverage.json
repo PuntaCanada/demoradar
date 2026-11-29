@@ -5,15 +5,15 @@
     "from": "2026-10-30",
     "to": "2026-12-06"
   },
-  "event_records": 414,
+  "event_records": 371,
   "diagnostic_video_samples": 24,
   "cities": [
     {
       "city": "Berlin",
-      "event_count": 333,
-      "days_with_events": 10,
-      "observed_video_title_samples": 5,
-      "observed_city_and_date_samples": 2,
+      "event_count": 298,
+      "days_with_events": 9,
+      "observed_video_title_samples": 4,
+      "observed_city_and_date_samples": 1,
       "source_count": 0,
       "source_status": []
     },
@@ -141,7 +141,7 @@
       "source_status": [
         {
           "type": "official_police_historical_notice",
-          "status": "transport_unverified",
+          "status": "reachable_archive_only",
           "reuse_rights_verified": false
         }
       ]
@@ -161,7 +161,7 @@
         },
         {
           "type": "official_police_operational_notice",
-          "status": "transport_unverified",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         },
         {
@@ -181,7 +181,7 @@
       "source_status": [
         {
           "type": "official_city_press",
-          "status": "transport_unverified",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         }
       ]

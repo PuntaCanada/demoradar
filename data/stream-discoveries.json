@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T01:37:50.836Z",
+  "updated_at": "2026-11-29T09:25:06.258Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -137,6 +137,14 @@
     },
     {
       "channel": "Schmidtkes Welt",
+      "title": "„Unser Kulturerbe aufgreifen“ Gespräch mit Sascha Roßmüller (Aufgewacht) | Seitenwechsel 2026",
+      "url": "https://www.youtube.com/watch?v=0Ibp0IN0__8",
+      "date": "2026-11-29T09:00:08Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Schmidtkes Welt",
       "title": "Remigration & Menschenrechte | Im Gespräch mit @beobachterlive | 27.11.2026",
       "url": "https://www.youtube.com/watch?v=6LdOasRtp6I",
       "date": "2026-11-28T19:00:07Z",
@@ -148,14 +156,6 @@
       "title": "❗LIVE❗in Frankfurt (Oder) | Demo gegen Migrantengewalt: „Sichere Schulen, sichere Stadt“ | 28.11....",
       "url": "https://www.youtube.com/watch?v=iSzf8p4XSNY",
       "date": "2026-11-28T09:58:41Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Schmidtkes Welt",
-      "title": "❗LIVE❗in Berlin | \"Hunderte Mrd. für Bildung & Soziales, statt für Aufrüstung & Krieg\" | 27.11.2026",
-      "url": "https://www.youtube.com/watch?v=AivS-BkiBLU",
-      "date": "2026-11-27T15:15:42Z",
       "status": "recording",
       "match_count": 0
     },
