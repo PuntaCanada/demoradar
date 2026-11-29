@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T09:25:06.258Z",
+  "updated_at": "2026-11-29T18:01:15.501Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,10 +11,18 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 236,
+    "youtube_streams_seen": 237,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
+    {
+      "channel": "Weichreite",
+      "title": "Weichi entreist Banner! Staatsbürgerrecht nur für deutsches Blut! Die Heimat Antifa Dortmund27.11.26",
+      "url": "https://www.youtube.com/watch?v=l4FN23t7Cic",
+      "date": "2026-11-29T15:00:06Z",
+      "status": "recording",
+      "match_count": 0
+    },
     {
       "channel": "Weichreite",
       "title": "Kopfnuss & Polizei schaut weg! PTK kann nicht alles laut sagen? Die Heimat Antifa Dortmund 27.11.26",
@@ -32,10 +40,10 @@
       "match_count": 0
     },
     {
-      "channel": "Weichreite",
-      "title": "27 Missbrauchsfälle durch Kita-Leiter! \"Nazis beim TMR?\" Montagsdemo & Antifa Nürnberg 23.11.26",
-      "url": "https://www.youtube.com/watch?v=0_U0OVmjTqY",
-      "date": "2026-11-26T17:30:06Z",
+      "channel": "Utopia TV Deutschland",
+      "title": "Antideutsche Antifa gegen Bürgerdemo - Was war los in Düsseldorf? 😳Polizei, Protest & Provokation",
+      "url": "https://www.youtube.com/watch?v=UdNLGMXHCs0",
+      "date": "2026-11-29T16:09:17Z",
       "status": "recording",
       "match_count": 0
     },
@@ -52,14 +60,6 @@
       "title": "LIVE ❗ Demo Düsseldorf \"Einigung jetzt!\" Einigkeit für Deutschland Mittelstand bewegt Trommler u.a.",
       "url": "https://www.youtube.com/watch?v=gHAo7QzHqjg",
       "date": "2026-11-28T11:03:19Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Utopia TV Deutschland",
-      "title": "LIVE ❗ Ulrich SIEGMUND AfD 🇩🇪 Martin Reichardt uva. Sülzetal Sachsen-Anhalt Bürgerdialog & Reden",
-      "url": "https://www.youtube.com/watch?v=8sNUaFX0kd0",
-      "date": "2026-11-23T16:34:07Z",
       "status": "recording",
       "match_count": 0
     },
@@ -113,6 +113,14 @@
     },
     {
       "channel": "Eskalabe",
+      "title": "🔴LIVE: Demo für Südkurdistan – Solidarität in Berlin",
+      "url": "https://www.youtube.com/watch?v=ZmHzWjxBvUs",
+      "date": "2026-11-29T14:04:39Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Eskalabe",
       "title": "🔴LIVE: Weg mit dem Kürzungshaushalt – Demonstration [2K]",
       "url": "https://www.youtube.com/watch?v=t_uwB6mz7lg",
       "date": "2026-11-27T15:26:07Z",
@@ -128,10 +136,18 @@
       "match_count": 0
     },
     {
-      "channel": "Eskalabe",
-      "title": "🔴LIVE: Tag gegen Gewalt an Frauen – Demonstration in Berlin [2K]",
-      "url": "https://www.youtube.com/watch?v=gVKxgZFdveg",
-      "date": "2026-11-24T16:51:28Z",
+      "channel": "Schmidtkes Welt",
+      "title": "„Hättasch wurden 2 Lebensjahre gestohlen“ Götz Kubitschek (Antaios) | Büchermesse Seitenwechsel 2026",
+      "url": "https://www.youtube.com/watch?v=SykbKdKXROo",
+      "date": "2026-11-29T18:00:07Z",
+      "status": "live",
+      "match_count": 0
+    },
+    {
+      "channel": "Schmidtkes Welt",
+      "title": "❗LIVE❗in Berlin | Kundgebung: \"Weihnachtsmärkte statt Winter- oder Genußmärkte!“ | 29.11.2026",
+      "url": "https://www.youtube.com/watch?v=Zfghhvb9YUQ",
+      "date": "2026-11-29T10:52:26Z",
       "status": "recording",
       "match_count": 0
     },
@@ -140,22 +156,6 @@
       "title": "„Unser Kulturerbe aufgreifen“ Gespräch mit Sascha Roßmüller (Aufgewacht) | Seitenwechsel 2026",
       "url": "https://www.youtube.com/watch?v=0Ibp0IN0__8",
       "date": "2026-11-29T09:00:08Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Schmidtkes Welt",
-      "title": "Remigration & Menschenrechte | Im Gespräch mit @beobachterlive | 27.11.2026",
-      "url": "https://www.youtube.com/watch?v=6LdOasRtp6I",
-      "date": "2026-11-28T19:00:07Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Schmidtkes Welt",
-      "title": "❗LIVE❗in Frankfurt (Oder) | Demo gegen Migrantengewalt: „Sichere Schulen, sichere Stadt“ | 28.11....",
-      "url": "https://www.youtube.com/watch?v=iSzf8p4XSNY",
-      "date": "2026-11-28T09:58:41Z",
       "status": "recording",
       "match_count": 0
     },
