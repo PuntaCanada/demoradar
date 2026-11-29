@@ -26,7 +26,8 @@ for(const [file,language,canonical,headline] of [
  for(const p of ["og:type","og:site_name","og:title","og:description","og:url"])
   assert.ok(h.includes('property="'+p+'"'),"Missing social sharing metadata "+file+" "+p);
  assert.ok(h.includes('property="og:url" content="'+canonical+'"'));
- assert.ok(h.includes('name="twitter:card" content="summary"'));
+ assert.ok(h.includes('name="twitter:card" content="summary_large_image"'));
+ assert.ok(h.includes('name="twitter:image" content="https://demoradar.pages.dev/social-card.png"'));
  assert.ok(h.includes('href="#todaySection"'),"Today shortcut must remain on homepage");
 }
 assert.ok(dict.includes('"hero.title":"Demonstrationen heute und kommende Termine"'));
