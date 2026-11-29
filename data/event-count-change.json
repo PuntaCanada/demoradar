@@ -2,20 +2,20 @@
   "version": 1,
   "checked_on": "2026-11-29",
   "method": "Exactly compare persisted event IDs before and after the full import on the same runner. Source disappearance does NOT establish cancellation.",
-  "before_total": 1265,
-  "after_total": 1239,
-  "delta": -26,
-  "removed_from_dataset_count": 76,
-  "added_to_dataset_count": 50,
+  "before_total": 1239,
+  "after_total": 1238,
+  "delta": -1,
+  "removed_from_dataset_count": 55,
+  "added_to_dataset_count": 54,
   "removed_entries_are_cancellations": false,
   "source_groups": [
     {
       "group": "berlin_official_json",
-      "before": 1186,
-      "after": 1160,
-      "delta": -26,
-      "removed_ids": 76,
-      "added_ids": 50
+      "before": 1160,
+      "after": 1159,
+      "delta": -1,
+      "removed_ids": 55,
+      "added_ids": 54
     },
     {
       "group": "freiburg_official_oneoffs",
@@ -76,150 +76,150 @@
   ],
   "removed_samples": [
     {
-      "id": "berlin-1427",
-      "group": "berlin_official_json",
-      "city": "Berlin",
-      "date": "2027-01-10"
-    },
-    {
-      "id": "berlin-1499",
+      "id": "berlin-1424",
       "group": "berlin_official_json",
       "city": "Berlin",
       "date": "2027-01-16"
     },
     {
-      "id": "berlin-1562",
+      "id": "berlin-1496",
       "group": "berlin_official_json",
       "city": "Berlin",
-      "date": "2027-01-22"
+      "date": "2027-01-23"
     },
     {
-      "id": "berlin-1634",
+      "id": "berlin-1559",
       "group": "berlin_official_json",
       "city": "Berlin",
       "date": "2027-01-30"
     },
     {
-      "id": "berlin-1694",
+      "id": "berlin-1631",
       "group": "berlin_official_json",
       "city": "Berlin",
       "date": "2027-02-06"
     },
     {
+      "id": "berlin-1691",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-02-13"
+    },
+    {
+      "id": "berlin-1754",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-02-20"
+    },
+    {
+      "id": "berlin-1808",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-02-27"
+    },
+    {
+      "id": "berlin-1871",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-03-06"
+    },
+    {
+      "id": "berlin-1925",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-03-13"
+    },
+    {
+      "id": "berlin-1976",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-03-20"
+    },
+    {
+      "id": "berlin-2018",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-03-27"
+    },
+    {
+      "id": "berlin-2069",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-04-03"
+    }
+  ],
+  "added_samples": [
+    {
+      "id": "berlin-1427",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-01-16"
+    },
+    {
+      "id": "berlin-1499",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-01-23"
+    },
+    {
+      "id": "berlin-1562",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-01-30"
+    },
+    {
+      "id": "berlin-1634",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-02-06"
+    },
+    {
+      "id": "berlin-1694",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-02-14"
+    },
+    {
       "id": "berlin-1757",
       "group": "berlin_official_json",
       "city": "Berlin",
-      "date": "2027-02-12"
+      "date": "2027-02-21"
     },
     {
       "id": "berlin-1811",
       "group": "berlin_official_json",
       "city": "Berlin",
-      "date": "2027-02-18"
+      "date": "2027-02-28"
     },
     {
       "id": "berlin-1874",
       "group": "berlin_official_json",
       "city": "Berlin",
-      "date": "2027-02-26"
+      "date": "2027-03-07"
     },
     {
       "id": "berlin-1928",
       "group": "berlin_official_json",
       "city": "Berlin",
-      "date": "2027-03-05"
+      "date": "2027-03-14"
     },
     {
       "id": "berlin-1979",
       "group": "berlin_official_json",
       "city": "Berlin",
-      "date": "2027-03-09"
+      "date": "2027-03-21"
     },
     {
       "id": "berlin-2021",
       "group": "berlin_official_json",
       "city": "Berlin",
-      "date": "2027-03-15"
+      "date": "2027-03-27"
     },
     {
       "id": "berlin-2072",
       "group": "berlin_official_json",
       "city": "Berlin",
-      "date": "2027-03-22"
-    }
-  ],
-  "added_samples": [
-    {
-      "id": "berlin-1505",
-      "group": "berlin_official_json",
-      "city": "Berlin",
-      "date": "2027-01-24"
-    },
-    {
-      "id": "berlin-1577",
-      "group": "berlin_official_json",
-      "city": "Berlin",
-      "date": "2027-01-31"
-    },
-    {
-      "id": "berlin-1640",
-      "group": "berlin_official_json",
-      "city": "Berlin",
-      "date": "2027-02-07"
-    },
-    {
-      "id": "berlin-1712",
-      "group": "berlin_official_json",
-      "city": "Berlin",
-      "date": "2027-02-15"
-    },
-    {
-      "id": "berlin-1772",
-      "group": "berlin_official_json",
-      "city": "Berlin",
-      "date": "2027-02-22"
-    },
-    {
-      "id": "berlin-1835",
-      "group": "berlin_official_json",
-      "city": "Berlin",
-      "date": "2027-03-02"
-    },
-    {
-      "id": "berlin-1889",
-      "group": "berlin_official_json",
-      "city": "Berlin",
-      "date": "2027-03-08"
-    },
-    {
-      "id": "berlin-1952",
-      "group": "berlin_official_json",
-      "city": "Berlin",
-      "date": "2027-03-16"
-    },
-    {
-      "id": "berlin-2006",
-      "group": "berlin_official_json",
-      "city": "Berlin",
-      "date": "2027-03-25"
-    },
-    {
-      "id": "berlin-2057",
-      "group": "berlin_official_json",
-      "city": "Berlin",
-      "date": "2027-04-02"
-    },
-    {
-      "id": "berlin-2099",
-      "group": "berlin_official_json",
-      "city": "Berlin",
-      "date": "2027-04-08"
-    },
-    {
-      "id": "berlin-2150",
-      "group": "berlin_official_json",
-      "city": "Berlin",
-      "date": "2027-04-16"
+      "date": "2027-04-04"
     }
   ]
 }
