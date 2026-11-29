@@ -1,8 +1,9 @@
 {
   "source": "https://www.presseportal.de/blaulicht/pm/4970/6390267",
   "mode": "verified_police_archival_facts",
-  "status": "verified_historical_notice",
-  "count": 2,
+  "status": "unavailable_no_import",
+  "count": 0,
   "rights": "Only date, time, location, publisher and short factual subject; article content/images not republished",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-11-29",
+  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
 }

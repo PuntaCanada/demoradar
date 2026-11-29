@@ -2,8 +2,8 @@
   "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
   "source_name": "Polizei Berlin – Versammlungsbehörde",
   "license_note": "Lizenzbedingungen der Originalquelle prüfen; keine CC-Freigabe behaupten",
-  "updated_at": "2026-11-28T20:20:43.724Z",
-  "count": 1266,
+  "updated_at": "2026-11-29T07:42:57.410Z",
+  "count": 1265,
   "events": [
     {
       "id": "police-leipzig-archive-ac018bdaf281ef71",
@@ -999,26 +999,6 @@
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
-    },
-    {
-      "id": "rostock-8ab8cfe8bdc892d7",
-      "country": "DE",
-      "state": "Mecklenburg-Vorpommern",
-      "city": "Rostock",
-      "date": "2026-11-28",
-      "start": "13:00",
-      "end": "16:30",
-      "title": "Rechtsextreme Parteien prüfen.",
-      "postal_code": "",
-      "location": "öffentliche Gehwegfläche im Bereich Margaretenplatz",
-      "route": "",
-      "kind": "Kundgebung",
-      "organizer": "",
-      "registered_participants": "50",
-      "event_status": "beschieden",
-      "source": "Hanse- und Universitätsstadt Rostock",
-      "source_url": "https://rathaus.rostock.de/de/versammlungen/343356?r=artikellink",
-      "source_status": "behördlich veröffentlicht"
     },
     {
       "id": "dresden-9bd91deb19b3c218",
@@ -20435,6 +20415,16 @@
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Polizei Berlin",
+      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
+    },
+    {
+      "name": "Stadt Rostock",
+      "url": "https://rathaus.rostock.de/de/versammlungen/343356?r=artikellink"
     }
   ]
 }

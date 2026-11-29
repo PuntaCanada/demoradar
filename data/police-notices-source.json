@@ -1,13 +1,14 @@
 {
   "mode": "allowlisted_police_press_facts_only",
-  "checked_at": "2026-11-19T16:23:23.394109+00:00",
+  "checked_at": "2026-11-29T07:43:05.055826+00:00",
   "sources": [
     {
       "url": "https://www.presseportal.de/blaulicht/pm/12415/6393559",
-      "status": "verified_notice",
-      "count": 2
+      "status": "unavailable_no_import",
+      "count": 0,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
     }
   ],
-  "imported": 2,
+  "imported": 0,
   "rights": "Only unprotected factual title/date/time/attribution extracted; no article text/images reused"
 }

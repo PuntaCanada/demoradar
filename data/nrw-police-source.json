@@ -5,16 +5,18 @@
     {
       "city": "Bonn",
       "source": "https://www.presseportal.de/blaulicht/pm/7304/6393705",
-      "status": "verified_one_off",
-      "count": 1,
-      "checked_on": "2026-11-28"
+      "status": "unavailable_no_import",
+      "count": 0,
+      "checked_on": "2026-11-29",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:108"
     },
     {
       "city": "Münster",
       "source": "https://www.presseportal.de/blaulicht/pm/11187/6394182",
-      "status": "verified_one_off",
-      "count": 2,
-      "checked_on": "2026-11-28"
+      "status": "unavailable_no_import",
+      "count": 0,
+      "checked_on": "2026-11-29",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:108"
     }
   ],
   "rights": "Short factual date, subject and announced places only; original police articles/images not reproduced"
