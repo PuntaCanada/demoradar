@@ -9,11 +9,11 @@
       "status": "ok",
       "last_checked": "2026-11-29",
       "last_success": {
-        "count": 1240,
+        "count": 1214,
         "checked_on": "2026-11-29"
       },
-      "baseline_count": 1240,
-      "observed_count": 1240,
+      "baseline_count": 1214,
+      "observed_count": 1214,
       "issues": [],
       "note": "Observation only. No conclusion about actual protests, cancellations or state-wide completeness."
     },

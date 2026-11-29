@@ -3,8 +3,7 @@
   "type": "one_off_original_police_notice",
   "checked_on": "2026-11-29",
   "event_day": "2026-11-21",
-  "status": "source_unavailable_no_import",
-  "count": 0,
-  "rights": "Short factual police-announced date, city and affected area only. No article text/images, bulk rights, route or exact time inferred.",
-  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+  "status": "verified_one_off",
+  "count": 1,
+  "rights": "Short factual police-announced date, city and affected area only. No article text/images, bulk rights, route or exact time inferred."
 }

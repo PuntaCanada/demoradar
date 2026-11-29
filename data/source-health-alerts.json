@@ -5,54 +5,6 @@
   "checked_research_pages": 25,
   "alerts": [
     {
-      "city": "Köln",
-      "state": "Nordrhein-Westfalen",
-      "source": "Polizei Köln",
-      "condition": "unavailable",
-      "last_checked": "2026-11-29",
-      "note": "This is a monitoring warning, not evidence that demonstrations were cancelled or did not occur. A missing or stale audit date is not proof of no demonstrations."
-    },
-    {
-      "city": "Bonn",
-      "state": "Nordrhein-Westfalen",
-      "source": "Polizei Bonn",
-      "condition": "unavailable",
-      "last_checked": "2026-11-29",
-      "note": "This is a monitoring warning, not evidence that demonstrations were cancelled or did not occur. A missing or stale audit date is not proof of no demonstrations."
-    },
-    {
-      "city": "Münster",
-      "state": "Nordrhein-Westfalen",
-      "source": "Polizei Münster",
-      "condition": "unavailable",
-      "last_checked": "2026-11-29",
-      "note": "This is a monitoring warning, not evidence that demonstrations were cancelled or did not occur. A missing or stale audit date is not proof of no demonstrations."
-    },
-    {
-      "city": "Dortmund",
-      "state": "Nordrhein-Westfalen",
-      "source": "Polizei Dortmund",
-      "condition": "unavailable",
-      "last_checked": "2026-11-29",
-      "note": "This is a monitoring warning, not evidence that demonstrations were cancelled or did not occur. A missing or stale audit date is not proof of no demonstrations."
-    },
-    {
-      "city": "Frankfurt am Main",
-      "state": "Hessen",
-      "source": "Polizeipräsidium Frankfurt (Archiv)",
-      "condition": "unavailable",
-      "last_checked": "2026-11-29",
-      "note": "This is a monitoring warning, not evidence that demonstrations were cancelled or did not occur. A missing or stale audit date is not proof of no demonstrations."
-    },
-    {
-      "city": "Bad Oldesloe",
-      "state": "Schleswig-Holstein",
-      "source": "Polizeidirektion Ratzeburg",
-      "condition": "unavailable",
-      "last_checked": "2026-11-29",
-      "note": "This is a monitoring warning, not evidence that demonstrations were cancelled or did not occur. A missing or stale audit date is not proof of no demonstrations."
-    },
-    {
       "city": "Stuttgart",
       "state": "Baden-Württemberg",
       "source": "Landeshauptstadt Stuttgart (Einzeltermin)",
