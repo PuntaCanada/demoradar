@@ -2,8 +2,8 @@
   "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
   "source_name": "Polizei Berlin – Versammlungsbehörde",
   "license_note": "Lizenzbedingungen der Originalquelle prüfen; keine CC-Freigabe behaupten",
-  "updated_at": "2026-11-29T20:42:51.569Z",
-  "count": 1238,
+  "updated_at": "2026-11-30T08:44:03.893Z",
+  "count": 1239,
   "events": [
     {
       "id": "police-leipzig-archive-ac018bdaf281ef71",
@@ -1054,25 +1054,6 @@
       "source_status": "behördlich angezeigt"
     },
     {
-      "id": "dresden-aebb8bb9edd844ef",
-      "country": "DE",
-      "state": "Sachsen",
-      "city": "Dresden",
-      "date": "2026-11-30",
-      "start": "",
-      "end": "",
-      "title": "Mahnwache für Frieden Dresden",
-      "location": "",
-      "postal_code": "",
-      "route": "",
-      "organizer": "",
-      "registered_participants": "50",
-      "event_status": "angemeldet",
-      "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
-      "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
-      "source_status": "behördlich veröffentlicht"
-    },
-    {
       "id": "berlin-53",
       "country": "DE",
       "state": "Berlin",
@@ -1180,7 +1161,7 @@
       "location": "Pieschner Allee",
       "postal_code": "",
       "route": "",
-      "organizer": "Bundesverband privater Anbieter sozialer Dienste - bpa e.V.",
+      "organizer": "Bundesverband privater Anbieter sozialer Dienste - bpa e. V.",
       "registered_participants": "1500",
       "event_status": "beschieden",
       "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
@@ -1455,6 +1436,25 @@
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "dresden-4bf722135b2edc4c",
+      "country": "DE",
+      "state": "Sachsen",
+      "city": "Dresden",
+      "date": "2026-11-30",
+      "start": "19:00",
+      "end": "21:00",
+      "title": "Mahnwache für Frieden Dresden",
+      "location": "Jorge-Gomondai-Platz",
+      "postal_code": "",
+      "route": "",
+      "organizer": "",
+      "registered_participants": "50",
+      "event_status": "beschieden",
+      "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
+      "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
+      "source_status": "behördlich veröffentlicht"
     },
     {
       "id": "dresden-a04570fa80799f82",
@@ -2225,6 +2225,26 @@
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "rostock-bce467d34ccf4077",
+      "country": "DE",
+      "state": "Mecklenburg-Vorpommern",
+      "city": "Rostock",
+      "date": "2026-12-04",
+      "start": "15:00",
+      "end": "17:30",
+      "title": "sichtbares Zeichen für Demokratie!",
+      "postal_code": "",
+      "location": "südseitige öffentliche Fahrbahn-Fläche der Bonhoefferstraße im Bereich der Brücke über die Bundesstraße 103",
+      "route": "",
+      "kind": "Kundgebung",
+      "organizer": "",
+      "registered_participants": "ca. 40 Personen",
+      "event_status": "beschieden",
+      "source": "Hanse- und Universitätsstadt Rostock",
+      "source_url": "https://rathaus.rostock.de/de/versammlungen/343356?r=artikellink",
+      "source_status": "behördlich veröffentlicht"
     },
     {
       "id": "berlin-245",
@@ -2998,25 +3018,6 @@
       "source_status": "behördlich angezeigt"
     },
     {
-      "id": "dresden-0f88636abade8319",
-      "country": "DE",
-      "state": "Sachsen",
-      "city": "Dresden",
-      "date": "2026-12-07",
-      "start": "",
-      "end": "",
-      "title": "Mahnwache für Frieden Dresden",
-      "location": "",
-      "postal_code": "",
-      "route": "",
-      "organizer": "",
-      "registered_participants": "50",
-      "event_status": "angemeldet",
-      "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
-      "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
-      "source_status": "behördlich veröffentlicht"
-    },
-    {
       "id": "berlin-386",
       "country": "DE",
       "state": "Berlin",
@@ -3403,6 +3404,25 @@
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "dresden-063ee01e74e8e1fb",
+      "country": "DE",
+      "state": "Sachsen",
+      "city": "Dresden",
+      "date": "2026-12-07",
+      "start": "19:00",
+      "end": "21:00",
+      "title": "Mahnwache für Frieden Dresden",
+      "location": "Jorge-Gomondai-Platz",
+      "postal_code": "",
+      "route": "",
+      "organizer": "",
+      "registered_participants": "50",
+      "event_status": "beschieden",
+      "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
+      "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
+      "source_status": "behördlich veröffentlicht"
     },
     {
       "id": "berlin-458",
@@ -4848,25 +4868,6 @@
       "source_status": "behördlich angezeigt"
     },
     {
-      "id": "dresden-8925f5f2ef1c9d8a",
-      "country": "DE",
-      "state": "Sachsen",
-      "city": "Dresden",
-      "date": "2026-12-14",
-      "start": "",
-      "end": "",
-      "title": "Mahnwache für Frieden Dresden",
-      "location": "",
-      "postal_code": "",
-      "route": "",
-      "organizer": "",
-      "registered_participants": "50",
-      "event_status": "angemeldet",
-      "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
-      "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
-      "source_status": "behördlich veröffentlicht"
-    },
-    {
       "id": "berlin-710",
       "country": "DE",
       "state": "Berlin",
@@ -5172,6 +5173,25 @@
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "dresden-3208eb55dfa4a7d7",
+      "country": "DE",
+      "state": "Sachsen",
+      "city": "Dresden",
+      "date": "2026-12-14",
+      "start": "19:00",
+      "end": "21:00",
+      "title": "Mahnwache für Frieden Dresden",
+      "location": "Jorge-Gomondai-Platz",
+      "postal_code": "",
+      "route": "",
+      "organizer": "",
+      "registered_participants": "50",
+      "event_status": "beschieden",
+      "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
+      "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
+      "source_status": "behördlich veröffentlicht"
     },
     {
       "id": "berlin-764",
@@ -6237,25 +6257,6 @@
       "source_status": "behördlich angezeigt"
     },
     {
-      "id": "dresden-8d1e12d6c07ccfe2",
-      "country": "DE",
-      "state": "Sachsen",
-      "city": "Dresden",
-      "date": "2026-12-21",
-      "start": "",
-      "end": "",
-      "title": "Mahnwache für Frieden Dresden",
-      "location": "",
-      "postal_code": "",
-      "route": "",
-      "organizer": "",
-      "registered_participants": "50",
-      "event_status": "angemeldet",
-      "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
-      "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
-      "source_status": "behördlich veröffentlicht"
-    },
-    {
       "id": "berlin-959",
       "country": "DE",
       "state": "Berlin",
@@ -6564,6 +6565,25 @@
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "dresden-c8f756bdc3052dfc",
+      "country": "DE",
+      "state": "Sachsen",
+      "city": "Dresden",
+      "date": "2026-12-21",
+      "start": "19:00",
+      "end": "21:00",
+      "title": "Mahnwache für Frieden Dresden",
+      "location": "Jorge-Gomondai-Platz",
+      "postal_code": "",
+      "route": "",
+      "organizer": "",
+      "registered_participants": "50",
+      "event_status": "beschieden",
+      "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
+      "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
+      "source_status": "behördlich veröffentlicht"
     },
     {
       "id": "berlin-1010",
@@ -7318,25 +7338,6 @@
       "source_status": "behördlich angezeigt"
     },
     {
-      "id": "dresden-4c21d1f47ad55c5a",
-      "country": "DE",
-      "state": "Sachsen",
-      "city": "Dresden",
-      "date": "2026-12-28",
-      "start": "",
-      "end": "",
-      "title": "Mahnwache für Frieden Dresden",
-      "location": "",
-      "postal_code": "",
-      "route": "",
-      "organizer": "",
-      "registered_participants": "50",
-      "event_status": "angemeldet",
-      "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
-      "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
-      "source_status": "behördlich veröffentlicht"
-    },
-    {
       "id": "berlin-1151",
       "country": "DE",
       "state": "Berlin",
@@ -7543,6 +7544,25 @@
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "dresden-205183b24436054b",
+      "country": "DE",
+      "state": "Sachsen",
+      "city": "Dresden",
+      "date": "2026-12-28",
+      "start": "19:00",
+      "end": "21:00",
+      "title": "Mahnwache für Frieden Dresden",
+      "location": "Jorge-Gomondai-Platz",
+      "postal_code": "",
+      "route": "",
+      "organizer": "",
+      "registered_participants": "50",
+      "event_status": "beschieden",
+      "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
+      "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
+      "source_status": "behördlich veröffentlicht"
     },
     {
       "id": "berlin-1190",
@@ -19983,6 +20003,16 @@
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Polizei Berlin",
+      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
+    },
+    {
+      "name": "Stadt Rostock",
+      "url": "https://rathaus.rostock.de/de/versammlungen/343356?r=artikellink"
     }
   ]
 }
