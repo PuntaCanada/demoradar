@@ -2,16 +2,16 @@
   "version": 1,
   "method": "Read-only diagnostic; only imported, attributable event IDs are counted. Title samples are not evidence of official registration.",
   "window": {
-    "from": "2026-10-30",
-    "to": "2026-12-06"
+    "from": "2026-10-31",
+    "to": "2026-12-07"
   },
-  "event_records": 345,
+  "event_records": 393,
   "diagnostic_video_samples": 24,
   "cities": [
     {
       "city": "Berlin",
-      "event_count": 272,
-      "days_with_events": 9,
+      "event_count": 317,
+      "days_with_events": 10,
       "observed_video_title_samples": 5,
       "observed_city_and_date_samples": 3,
       "source_count": 0,
@@ -211,7 +211,7 @@
       "source_status": [
         {
           "type": "official_police_historical_notice",
-          "status": "transport_unverified",
+          "status": "reachable_archive_only",
           "reuse_rights_verified": false
         }
       ]
