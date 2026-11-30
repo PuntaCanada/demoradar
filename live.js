@@ -317,7 +317,7 @@ function renderFeatured(){
   const holder=document.getElementById(x.id+"Items");if(!holder)continue;
   const selectedRegion=document.getElementById("region").value,selectedCity=document.getElementById("city").value;
   const matching=records.filter(e=>e.date>=x.from&&e.date<=x.to&&matches(e));
-  document.getElementById(x.id+"Count").textContent=T("feature.count",{count:matching.length});
+
   const unique=new Map();
   for(const e of matching){const k=(e.date+"-"+e.city+"-"+e.start+"-"+e.title).toLowerCase().replace(/\s+/g," ");if(!unique.has(k))unique.set(k,e)}
   let sorted=[...unique.values()];
@@ -328,6 +328,7 @@ function renderFeatured(){
    sorted=chosen.slice(0,x.max);
   }else sorted.sort((a,b)=>score(b)-score(a)||a.start.localeCompare(b.start)||a.title.localeCompare(b.title));
   const items=sorted.slice(0,x.max);
+  document.getElementById(x.id+"Count").textContent=items.length<matching.length?T("feature.previewCount",{shown:items.length,count:matching.length}):T("feature.count",{count:matching.length});
   if(!items.length){holder.className="featured-empty";holder.textContent=T("feature.empty");continue}
   holder.className="featured-grid";
   holder.innerHTML=items.map(e=>{
