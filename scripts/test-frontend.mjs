@@ -34,7 +34,7 @@ const dataMap={
   checked_at:new Date().toISOString()
  }]}
 };
-async function mount(path,{failed=false,withReviewed=false,detail=false,historical=false}={}){
+async function mount(path,{failed=false,withReviewed=false,detail=false,historical=false,previewFixture=false}={}){
  const all=new Map();
  function el(id){
   if(all.has(id))return all.get(id);
@@ -76,7 +76,7 @@ async function mount(path,{failed=false,withReviewed=false,detail=false,historic
  const fetch=url=>failed&&url==="/data/events.json"?Promise.reject(new Error("network failure")):Promise.resolve({
  ok:(withReviewed&&url==="/data/live-streams.json")||dataMap[url]!==undefined,
  status:(withReviewed&&url==="/data/live-streams.json")||dataMap[url]!==undefined?200:404,
- json:async()=>structuredClone(historical&&url==="/data/events.json"?{events:[...official,{id:"police-frankfurt-archive-1",country:"DE",state:"Hessen",city:"Frankfurt am Main",date:"2026-11-14",start:"12:30",title:"Gen Z regelt",location:"Hauptwache",source:"Polizeipräsidium Frankfurt am Main",source_url:"https://www.presseportal.de/blaulicht/pm/4970/6390267"}],updated_at:new Date().toISOString()}:withReviewed&&url==="/data/live-streams.json"?reviewed:dataMap[url])
+ json:async()=>structuredClone(previewFixture&&url==="/data/events.json"?{events:[...official,{id:"berlin-74",country:"DE",state:"Berlin",city:"Berlin",date:today,start:"15:00",end:"17:00",title:"Sichere KI",location:"Johannisstr.",source:"Berlin",source_url:berlinPage},...Array.from({length:5},(_,i)=>({id:"preview-"+i,country:"DE",state:"Berlin",city:"Berlin",date:today,start:"11:00",title:"Testveranstaltung "+i,location:"Testplatz",source:"Berlin",source_url:berlinPage}))],updated_at:new Date().toISOString()}:previewFixture&&url==="/data/demos-events.json"?{license:"CC BY-SA 4.0",events:[...community,{id:"demos-65021",country:"DE",city:"Berlin",date:today,start:"15:00",end:"17:00",title:"Sichere KI",location:"Johannisstr."}]}:historical&&url==="/data/events.json"?{events:[...official,{id:"police-frankfurt-archive-1",country:"DE",state:"Hessen",city:"Frankfurt am Main",date:"2026-11-14",start:"12:30",title:"Gen Z regelt",location:"Hauptwache",source:"Polizeipräsidium Frankfurt am Main",source_url:"https://www.presseportal.de/blaulicht/pm/4970/6390267"}],updated_at:new Date().toISOString()}:withReviewed&&url==="/data/live-streams.json"?reviewed:dataMap[url])
  });
  const Option=class{constructor(text,value){this.text=text;this.value=value}};
  const ctx={window,document:doc,location,navigator:{language:path.startsWith("/en/")?"en-GB":"de-DE"},localStorage,Option,fetch,Date,Intl,URL,URLSearchParams,console,CustomEvent:class{constructor(type,config){this.type=type;this.detail=config?.detail}}};
@@ -163,3 +163,12 @@ for(const category of ["climate","peace","social","migration","democracy","other
 }
 assert.ok(html.includes("font-size:14px"),"Category labels have enlarged text");
 console.log("DE and EN: calendar, cities/states, text filters, highlights, dates, dedupe, language routes, data errors, mobile CSS smoke tests passed.");
+
+for(const path of ["/","/en/"]){
+ const {el}=await mount(path,{previewFixture:true});
+ assert.equal(el("todayCount").textContent,path==="/en/"?"Preview: 6 of 9 listings":"Auswahl: 6 von 9 Meldungen");
+ el("search").value="Sichere KI";el("search").fire("input");
+ assert.equal(el("todayCount").textContent,path==="/en/"?"1 listings":"1 Meldungen");
+ assert.ok(el("list").innerHTML.includes("berlin-74"));
+ assert.ok(!el("list").innerHTML.includes("demos-65021"));
+}
