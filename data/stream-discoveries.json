@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T08:04:51.182Z",
+  "updated_at": "2026-11-30T21:20:25.033Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,7 +11,7 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 235,
+    "youtube_streams_seen": 236,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
@@ -89,6 +89,14 @@
     },
     {
       "channel": "Weichreite TV Uncut",
+      "title": "🔴LIVE Nürnberg Montagsprotest & Antifa Gegendemos 30.11.26 Team Menschenrechte",
+      "url": "https://www.youtube.com/watch?v=xJgCtN_JgpU",
+      "date": "2026-11-30T17:29:36Z",
+      "status": "live",
+      "match_count": 0
+    },
+    {
+      "channel": "Weichreite TV Uncut",
       "title": "🔴LIVE BPE Kundgebung Dortmund 28.11.26",
       "url": "https://www.youtube.com/watch?v=ovQXG0_HZFE",
       "date": "2026-11-28T11:29:28Z",
@@ -100,14 +108,6 @@
       "title": "Schluss mit dem Nazitreffen! Antifa Gegendemo - Offener Abend Die Heimat Dortmund Dorstfeld 27.11.26",
       "url": "https://www.youtube.com/watch?v=ugG487u3K3k",
       "date": "2026-11-27T18:00:09Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Weichreite TV Uncut",
-      "title": "🔴LIVE aus NRW  Internationaler Tag gegen Gewalt an Frauen 25.11.26 Bielefeld ",
-      "url": "https://www.youtube.com/watch?v=kbS5tQMO5fE",
-      "date": "2026-11-25T16:59:57Z",
       "status": "recording",
       "match_count": 0
     },
@@ -137,6 +137,14 @@
     },
     {
       "channel": "Schmidtkes Welt",
+      "title": "\"Deutschland als Land der Deutschen erhalten\" Gespräch mit Dr. Hans-Christoph Berndt AfD-Brandenburg",
+      "url": "https://www.youtube.com/watch?v=ixY2T8uL6o4",
+      "date": "2026-11-30T19:00:10Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Schmidtkes Welt",
       "title": "„Hättasch wurden 2 Lebensjahre gestohlen“ Götz Kubitschek (Antaios) | Büchermesse Seitenwechsel 2026",
       "url": "https://www.youtube.com/watch?v=SykbKdKXROo",
       "date": "2026-11-29T18:00:07Z",
@@ -148,14 +156,6 @@
       "title": "❗LIVE❗in Berlin | Kundgebung: \"Weihnachtsmärkte statt Winter- oder Genußmärkte!“ | 29.11.2026",
       "url": "https://www.youtube.com/watch?v=Zfghhvb9YUQ",
       "date": "2026-11-29T10:52:26Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Schmidtkes Welt",
-      "title": "„Unser Kulturerbe aufgreifen“ Gespräch mit Sascha Roßmüller (Aufgewacht) | Seitenwechsel 2026",
-      "url": "https://www.youtube.com/watch?v=0Ibp0IN0__8",
-      "date": "2026-11-29T09:00:08Z",
       "status": "recording",
       "match_count": 0
     },
