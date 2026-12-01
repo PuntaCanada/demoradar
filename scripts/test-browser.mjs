@@ -118,6 +118,8 @@ try{
  for(const width of [320,375,1280]){
   for(const path of ["/","/en/"]){
    const state=await navigate(path,width);
+   await evaluate("scrollTo({top:0,behavior:'instant'});true");await delay(100);assert.equal(await evaluate("document.querySelector('.back-to-top')?.hidden"),true);await evaluate("scrollTo({top:400,behavior:'instant'});true");await delay(100);assert.equal(await evaluate("document.querySelector('.back-to-top')?.hidden"),false);assert.equal(await evaluate("document.querySelector('.back-to-top').getAttribute('aria-label')"),path.startsWith('/en')?'Back to top':'Nach oben');await evaluate("document.querySelector('.back-to-top').click();true");for(let i=0;i<30;i++){if(await evaluate("scrollY===0"))break;await delay(100)}assert.equal(await evaluate("scrollY"),0);
+
    console.log(path,width+"px",state.calendar+" day markers; scrollWidth "+state.scrollWidth);
   }
  }
