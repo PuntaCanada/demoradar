@@ -2,18 +2,18 @@
   "version": 1,
   "method": "Read-only diagnostic; only imported, attributable event IDs are counted. Title samples are not evidence of official registration.",
   "window": {
-    "from": "2026-10-31",
-    "to": "2026-12-07"
+    "from": "2026-11-01",
+    "to": "2026-12-08"
   },
-  "event_records": 375,
-  "diagnostic_video_samples": 24,
+  "event_records": 391,
+  "diagnostic_video_samples": 21,
   "cities": [
     {
       "city": "Berlin",
-      "event_count": 302,
+      "event_count": 314,
       "days_with_events": 9,
       "observed_video_title_samples": 5,
-      "observed_city_and_date_samples": 2,
+      "observed_city_and_date_samples": 1,
       "source_count": 0,
       "source_status": []
     },
@@ -42,7 +42,7 @@
       "source_status": [
         {
           "type": "official_police_assembly_authority",
-          "status": "transport_unverified",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         }
       ]
@@ -161,7 +161,7 @@
         },
         {
           "type": "official_police_operational_notice",
-          "status": "reachable_monitor_only_not_a_feed",
+          "status": "transport_unverified",
           "reuse_rights_verified": false
         },
         {
@@ -340,27 +340,9 @@
       ]
     },
     {
-      "city": "Jena",
-      "event_count": 2,
-      "days_with_events": 2,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 0,
-      "source_status": []
-    },
-    {
-      "city": "Münster",
+      "city": "Leipzig",
       "event_count": 2,
       "days_with_events": 1,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 0,
-      "source_status": []
-    },
-    {
-      "city": "Leipzig",
-      "event_count": 3,
-      "days_with_events": 2,
       "observed_video_title_samples": 0,
       "observed_city_and_date_samples": 0,
       "source_count": 2,
@@ -378,16 +360,34 @@
       ]
     },
     {
+      "city": "Münster",
+      "event_count": 3,
+      "days_with_events": 2,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
+      "source_count": 0,
+      "source_status": []
+    },
+    {
+      "city": "Jena",
+      "event_count": 4,
+      "days_with_events": 4,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
+      "source_count": 0,
+      "source_status": []
+    },
+    {
       "city": "Weimar",
-      "event_count": 6,
-      "days_with_events": 6,
+      "event_count": 5,
+      "days_with_events": 5,
       "observed_video_title_samples": 0,
       "observed_city_and_date_samples": 0,
       "source_count": 1,
       "source_status": [
         {
           "type": "official_assembly_upcoming_html",
-          "status": "reachable_upcoming_list_research_only",
+          "status": "reachable_without_upcoming_dates",
           "reuse_rights_verified": false
         }
       ]
