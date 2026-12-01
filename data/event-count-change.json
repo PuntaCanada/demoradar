@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "checked_on": "2026-11-30",
+  "checked_on": "2026-12-01",
   "method": "Exactly compare persisted event IDs before and after the full import on the same runner. Source disappearance does NOT establish cancellation.",
-  "before_total": 1238,
-  "after_total": 1239,
-  "delta": 1,
-  "removed_from_dataset_count": 5,
-  "added_to_dataset_count": 6,
+  "before_total": 1239,
+  "after_total": 1243,
+  "delta": 4,
+  "removed_from_dataset_count": 55,
+  "added_to_dataset_count": 59,
   "removed_entries_are_cancellations": false,
   "source_groups": [
     {
       "group": "berlin_official_json",
       "before": 1159,
-      "after": 1159,
-      "delta": 0,
-      "removed_ids": 0,
-      "added_ids": 0
+      "after": 1163,
+      "delta": 4,
+      "removed_ids": 53,
+      "added_ids": 57
     },
     {
       "group": "freiburg_official_oneoffs",
@@ -35,18 +35,18 @@
     },
     {
       "group": "other_source_records",
-      "before": 54,
-      "after": 55,
+      "before": 55,
+      "after": 56,
       "delta": 1,
-      "removed_ids": 5,
-      "added_ids": 6
+      "removed_ids": 1,
+      "added_ids": 2
     },
     {
       "group": "police_oneoff_notices",
       "before": 12,
-      "after": 12,
-      "delta": 0,
-      "removed_ids": 0,
+      "after": 11,
+      "delta": -1,
+      "removed_ids": 1,
       "added_ids": 0
     },
     {
@@ -76,72 +76,150 @@
   ],
   "removed_samples": [
     {
-      "id": "dresden-0f88636abade8319",
-      "group": "other_source_records",
-      "city": "Dresden",
-      "date": "2026-12-07"
+      "id": "berlin-1433",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-01-17"
     },
     {
-      "id": "dresden-4c21d1f47ad55c5a",
-      "group": "other_source_records",
-      "city": "Dresden",
-      "date": "2026-12-28"
+      "id": "berlin-1505",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-01-24"
     },
     {
-      "id": "dresden-8925f5f2ef1c9d8a",
-      "group": "other_source_records",
-      "city": "Dresden",
-      "date": "2026-12-14"
+      "id": "berlin-1568",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-01-31"
     },
     {
-      "id": "dresden-8d1e12d6c07ccfe2",
-      "group": "other_source_records",
-      "city": "Dresden",
-      "date": "2026-12-21"
+      "id": "berlin-1640",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-02-07"
     },
     {
-      "id": "dresden-aebb8bb9edd844ef",
-      "group": "other_source_records",
-      "city": "Dresden",
-      "date": "2026-11-30"
+      "id": "berlin-1700",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-02-14"
+    },
+    {
+      "id": "berlin-1763",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-02-21"
+    },
+    {
+      "id": "berlin-1817",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-02-28"
+    },
+    {
+      "id": "berlin-1880",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-03-08"
+    },
+    {
+      "id": "berlin-1934",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-03-15"
+    },
+    {
+      "id": "berlin-1985",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-03-22"
+    },
+    {
+      "id": "berlin-2027",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-03-28"
+    },
+    {
+      "id": "berlin-2078",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-04-05"
     }
   ],
   "added_samples": [
     {
-      "id": "dresden-063ee01e74e8e1fb",
-      "group": "other_source_records",
-      "city": "Dresden",
-      "date": "2026-12-07"
+      "id": "berlin-1424",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-01-16"
     },
     {
-      "id": "dresden-205183b24436054b",
-      "group": "other_source_records",
-      "city": "Dresden",
-      "date": "2026-12-28"
+      "id": "berlin-1496",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-01-23"
     },
     {
-      "id": "dresden-3208eb55dfa4a7d7",
-      "group": "other_source_records",
-      "city": "Dresden",
-      "date": "2026-12-14"
+      "id": "berlin-1559",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-01-30"
     },
     {
-      "id": "dresden-4bf722135b2edc4c",
-      "group": "other_source_records",
-      "city": "Dresden",
-      "date": "2026-11-30"
+      "id": "berlin-1631",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-02-06"
     },
     {
-      "id": "dresden-c8f756bdc3052dfc",
-      "group": "other_source_records",
-      "city": "Dresden",
-      "date": "2026-12-21"
+      "id": "berlin-1691",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-02-13"
     },
     {
-      "id": "rostock-bce467d34ccf4077",
-      "group": "other_source_records",
-      "city": "Rostock",
-      "date": "2026-12-04"
+      "id": "berlin-1754",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-02-20"
+    },
+    {
+      "id": "berlin-1808",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-02-27"
+    },
+    {
+      "id": "berlin-1871",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-03-06"
+    },
+    {
+      "id": "berlin-1925",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-03-12"
+    },
+    {
+      "id": "berlin-1976",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-03-20"
+    },
+    {
+      "id": "berlin-2018",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-03-26"
+    },
+    {
+      "id": "berlin-2069",
+      "group": "berlin_official_json",
+      "city": "Berlin",
+      "date": "2027-04-03"
     }
   ]
 }
