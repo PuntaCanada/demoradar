@@ -2,18 +2,18 @@
   "version": 1,
   "method": "Read-only diagnostic; only imported, attributable event IDs are counted. Title samples are not evidence of official registration.",
   "window": {
-    "from": "2026-11-01",
-    "to": "2026-12-08"
+    "from": "2026-11-02",
+    "to": "2026-12-09"
   },
-  "event_records": 391,
-  "diagnostic_video_samples": 21,
+  "event_records": 390,
+  "diagnostic_video_samples": 24,
   "cities": [
     {
       "city": "Berlin",
-      "event_count": 314,
+      "event_count": 312,
       "days_with_events": 9,
       "observed_video_title_samples": 5,
-      "observed_city_and_date_samples": 1,
+      "observed_city_and_date_samples": 0,
       "source_count": 0,
       "source_status": []
     },
@@ -93,15 +93,6 @@
       ]
     },
     {
-      "city": "Bielefeld",
-      "event_count": 1,
-      "days_with_events": 1,
-      "observed_video_title_samples": 1,
-      "observed_city_and_date_samples": 0,
-      "source_count": 0,
-      "source_status": []
-    },
-    {
       "city": "Braunschweig",
       "event_count": 0,
       "days_with_events": 0,
@@ -161,7 +152,7 @@
         },
         {
           "type": "official_police_operational_notice",
-          "status": "transport_unverified",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         },
         {
@@ -292,6 +283,15 @@
       ]
     },
     {
+      "city": "Bielefeld",
+      "event_count": 1,
+      "days_with_events": 1,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
+      "source_count": 0,
+      "source_status": []
+    },
+    {
       "city": "Potsdam",
       "event_count": 1,
       "days_with_events": 1,
@@ -379,8 +379,8 @@
     },
     {
       "city": "Weimar",
-      "event_count": 5,
-      "days_with_events": 5,
+      "event_count": 4,
+      "days_with_events": 4,
       "observed_video_title_samples": 0,
       "observed_city_and_date_samples": 0,
       "source_count": 1,
