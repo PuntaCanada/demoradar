@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "reviewed_on": "2026-12-02",
+  "reviewed_on": "2026-12-03",
   "scope": "Events dated today or later, not necessarily still upcoming at the current hour; source-provenance classification, NOT formal assembly registration, legal licence or completeness",
-  "all_event_records": 1239,
-  "dated_today_or_later": 1174,
-  "old_event_records": 65,
+  "all_event_records": 1258,
+  "dated_today_or_later": 1185,
+  "old_event_records": 73,
   "invalid_dates": 0,
   "unmapped_state_records": 0,
   "source_categories": {
-    "official_structured_source": 1172,
+    "official_structured_source": 1184,
     "official_individual_notice": 0,
     "municipal_event_listing_registration_unconfirmed": 0,
-    "nongovernment_organizer_notice": 1,
+    "nongovernment_organizer_notice": 0,
     "unclassified_source": 1
   },
   "states_with_official_structured_future_events": 3,
@@ -37,8 +37,8 @@
     },
     {
       "state": "Berlin",
-      "future_records": 1140,
-      "official_structured": 1140,
+      "future_records": 1152,
+      "official_structured": 1152,
       "official_one_off": 0,
       "municipal_calendar_unregistered": 0,
       "organizer_only": 0,
@@ -73,11 +73,11 @@
     },
     {
       "state": "Hessen",
-      "future_records": 1,
+      "future_records": 0,
       "official_structured": 0,
       "official_one_off": 0,
       "municipal_calendar_unregistered": 0,
-      "organizer_only": 1,
+      "organizer_only": 0,
       "unclassified": 0
     },
     {
