@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T07:00:04.871Z",
+  "updated_at": "2026-12-04T15:44:04.743Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,10 +11,18 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 234,
+    "youtube_streams_seen": 231,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
+    {
+      "channel": "Weichreite",
+      "title": "\"AfD zerstört Demokratie!\" / \"Demokratie ist im A...!\" AfD B.v.Storch Antifa Heidelberg 1.12.26",
+      "url": "https://www.youtube.com/watch?v=MSC0ZOZmM4E",
+      "date": "2026-12-04T15:00:10Z",
+      "status": "recording",
+      "match_count": 0
+    },
     {
       "channel": "Weichreite",
       "title": "\"Noch 10Sekunden Pressefreiheit\"/\"Ausländer raus-AfD rein!\" AfD B.v.Storch Antifa Heidelberg 1.12.26",
@@ -32,20 +40,12 @@
       "match_count": 0
     },
     {
-      "channel": "Weichreite",
-      "title": "\"Sollten sich in Grund & Boden schämen!\"/\"Politisch religiöse Ideologie!\" BPE Dortmund 28.11.26",
-      "url": "https://www.youtube.com/watch?v=2UnzHkSi1tw",
-      "date": "2026-12-01T16:00:07Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
       "channel": "Utopia TV Deutschland",
       "title": "LIVE ❗ DEMO nach Polizeieinsatz Dynamo Dresden 💥 \"Wir sind der 12. Mann\" Fußball & Fanszene Sachsen",
       "url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "date": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "match_count": 0
+      "match_count": 1
     },
     {
       "channel": "Utopia TV Deutschland",
@@ -208,6 +208,29 @@
       "match_count": 0
     }
   ],
-  "candidates": [],
+  "candidates": [
+    {
+      "platform": "YouTube",
+      "channel": "Utopia TV Deutschland",
+      "title": "LIVE ❗ DEMO nach Polizeieinsatz Dynamo Dresden 💥 \"Wir sind der 12. Mann\" Fußball & Fanszene Sachsen",
+      "url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T20:12:49Z",
+      "broadcast_started_at": "2026-12-02T16:23:20Z",
+      "status": "recording",
+      "checked_at": "2026-12-04T15:44:04.743Z",
+      "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
+      "event_id": "dresden-2ef52fe78d27cb5b",
+      "city": "Dresden",
+      "matched_terms": [
+        "sind",
+        "mann"
+      ],
+      "confidence_terms": 4,
+      "reviewed": false,
+      "auto_match": true,
+      "note": "AUTOMATIC CANDIDATE ONLY: unique city, event-day proximity and two distinctive topic terms matched. Verify independently before publishing."
+    }
+  ],
   "errors": []
 }

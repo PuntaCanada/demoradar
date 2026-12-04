@@ -5,13 +5,13 @@
     "from": "2026-11-04",
     "to": "2026-12-11"
   },
-  "event_records": 442,
+  "event_records": 430,
   "diagnostic_video_samples": 24,
   "cities": [
     {
       "city": "Berlin",
-      "event_count": 361,
-      "days_with_events": 10,
+      "event_count": 341,
+      "days_with_events": 9,
       "observed_video_title_samples": 4,
       "observed_city_and_date_samples": 1,
       "source_count": 0,
@@ -78,21 +78,6 @@
       ]
     },
     {
-      "city": "Dortmund",
-      "event_count": 1,
-      "days_with_events": 1,
-      "observed_video_title_samples": 1,
-      "observed_city_and_date_samples": 0,
-      "source_count": 1,
-      "source_status": [
-        {
-          "type": "official_municipal_publications",
-          "status": "reachable_monitor_only_not_a_feed",
-          "reuse_rights_verified": false
-        }
-      ]
-    },
-    {
       "city": "Braunschweig",
       "event_count": 0,
       "days_with_events": 0,
@@ -152,7 +137,7 @@
         },
         {
           "type": "official_police_operational_notice",
-          "status": "transport_unverified",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         },
         {
@@ -292,6 +277,21 @@
       "source_status": []
     },
     {
+      "city": "Dortmund",
+      "event_count": 1,
+      "days_with_events": 1,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
+      "source_count": 1,
+      "source_status": [
+        {
+          "type": "official_municipal_publications",
+          "status": "reachable_monitor_only_not_a_feed",
+          "reuse_rights_verified": false
+        }
+      ]
+    },
+    {
       "city": "Potsdam",
       "event_count": 1,
       "days_with_events": 1,
@@ -379,15 +379,15 @@
     },
     {
       "city": "Weimar",
-      "event_count": 4,
-      "days_with_events": 4,
+      "event_count": 6,
+      "days_with_events": 6,
       "observed_video_title_samples": 0,
       "observed_city_and_date_samples": 0,
       "source_count": 1,
       "source_status": [
         {
           "type": "official_assembly_upcoming_html",
-          "status": "reachable_without_upcoming_dates",
+          "status": "reachable_upcoming_list_research_only",
           "reuse_rights_verified": false
         }
       ]
