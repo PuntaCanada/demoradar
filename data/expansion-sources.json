@@ -53,13 +53,14 @@
       "scope": "Weimar city official list of confirmed assembly registrations. Actual dated forthcoming entries are checked in the page body; not a statewide register.",
       "status": "reachable_upcoming_list_research_only",
       "checked_on": "2026-12-04",
-      "bytes_checked": 434795,
-      "future_announcement_rows_verified": 2,
+      "bytes_checked": 436110,
+      "future_announcement_rows_verified": 3,
       "future_dates_verified": [
+        "2026-12-06",
         "2026-12-07",
         "2026-12-08"
       ],
-      "future_date_count": 2,
+      "future_date_count": 3,
       "date_conflicts": []
     },
     {
@@ -70,8 +71,9 @@
       "parser": null,
       "data_rights": "Single police after-action report, no verified open event-data reuse licence; retain as original link only",
       "scope": "Official police retrospective report from 4 September 2026 about assemblies in Magdeburg; not a future calendar or RSS/API event feed",
-      "status": "reachable_archive_only",
-      "checked_on": "2026-12-04"
+      "status": "transport_unverified",
+      "checked_on": "2026-12-04",
+      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "city": "Halle (Saale)",
@@ -137,17 +139,9 @@
       "parser": null,
       "data_rights": "Published under Art. 13 BayVersG; factual listings are public but no verified open bulk reuse licence or maintained structured API; monitor and link only until rights and individual-date validation are confirmed",
       "scope": "Landkreis Landsberg am Lech official HTML table of notified assemblies; can include recurring series and internally inconsistent weekday/date; not an automated import",
-      "status": "reachable_monitor_only_not_a_feed",
+      "status": "transport_unverified",
       "checked_on": "2026-12-04",
-      "bytes_checked": 77166,
-      "date_conflicts": [],
-      "documented_date_discrepancy": {
-        "observed_on": "2026-11-20",
-        "published_date": "2026-11-16",
-        "published_weekday": "Mittwoch",
-        "actual_weekday": "Montag",
-        "reproduced_in_latest_fetch": false
-      }
+      "error": "TimeoutError: The read operation timed out"
     },
     {
       "city": "Potsdam",
@@ -168,8 +162,9 @@
       "parser": null,
       "data_rights": "Individual city press notice, no recurring feed or blanket reuse permission; link only",
       "scope": "Historical official notice from 2026; do not infer future scheduled assemblies",
-      "status": "reachable_monitor_only_not_a_feed",
-      "checked_on": "2026-12-04"
+      "status": "transport_unverified",
+      "checked_on": "2026-12-04",
+      "error": "TimeoutError: The read operation timed out"
     },
     {
       "city": "Braunschweig",
@@ -247,8 +242,9 @@
       "parser": null,
       "data_rights": "Municipal notices are not automatically licensed as a current protest database; monitoring only",
       "scope": "Official publications, no verified complete assembly calendar",
-      "status": "reachable_monitor_only_not_a_feed",
-      "checked_on": "2026-12-04"
+      "status": "transport_unverified",
+      "checked_on": "2026-12-04",
+      "error": "HTTP 302"
     },
     {
       "city": "Düsseldorf",
@@ -269,9 +265,8 @@
       "parser": null,
       "data_rights": "Official authority contact and application guidance, not an event feed or reuse permission",
       "scope": "Contact route to official assembly authority; do not import registrations without permission",
-      "status": "transport_unverified",
-      "checked_on": "2026-12-04",
-      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+      "status": "reachable_monitor_only_not_a_feed",
+      "checked_on": "2026-12-04"
     },
     {
       "city": "Hamburg",
@@ -281,8 +276,9 @@
       "parser": null,
       "data_rights": "Official notice used as a citation only; no confirmed complete licensed event calendar",
       "scope": "Police confirms several assemblies on 20 Nov 2026 but not unique event titles/time/place; never import events from a drone restriction window",
-      "status": "reachable_monitor_only_not_a_feed",
-      "checked_on": "2026-12-04"
+      "status": "transport_unverified",
+      "checked_on": "2026-12-04",
+      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "city": "Bremen",

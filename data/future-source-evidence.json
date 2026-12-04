@@ -2,17 +2,17 @@
   "version": 1,
   "reviewed_on": "2026-12-04",
   "scope": "Events dated today or later, not necessarily still upcoming at the current hour; source-provenance classification, NOT formal assembly registration, legal licence or completeness",
-  "all_event_records": 1262,
-  "dated_today_or_later": 1191,
-  "old_event_records": 71,
+  "all_event_records": 1254,
+  "dated_today_or_later": 1198,
+  "old_event_records": 56,
   "invalid_dates": 0,
   "unmapped_state_records": 0,
   "source_categories": {
-    "official_structured_source": 1190,
+    "official_structured_source": 1196,
     "official_individual_notice": 0,
     "municipal_event_listing_registration_unconfirmed": 0,
     "nongovernment_organizer_notice": 0,
-    "unclassified_source": 1
+    "unclassified_source": 2
   },
   "states_with_official_structured_future_events": 3,
   "states_with_any_future_official_notice": 3,
@@ -37,8 +37,8 @@
     },
     {
       "state": "Berlin",
-      "future_records": 1153,
-      "official_structured": 1153,
+      "future_records": 1158,
+      "official_structured": 1158,
       "official_one_off": 0,
       "municipal_calendar_unregistered": 0,
       "organizer_only": 0,
@@ -82,8 +82,8 @@
     },
     {
       "state": "Mecklenburg-Vorpommern",
-      "future_records": 6,
-      "official_structured": 6,
+      "future_records": 7,
+      "official_structured": 7,
       "official_one_off": 0,
       "municipal_calendar_unregistered": 0,
       "organizer_only": 0,
@@ -154,12 +154,12 @@
     },
     {
       "state": "Thüringen",
-      "future_records": 1,
+      "future_records": 2,
       "official_structured": 0,
       "official_one_off": 0,
       "municipal_calendar_unregistered": 0,
       "organizer_only": 0,
-      "unclassified": 1
+      "unclassified": 2
     }
   ],
   "method": "Deterministic and conservatively known event ID namespaces. Zero means nothing listed here; it is NOT evidence that no demonstrations are occurring. Counts include current calendar day. No inference of LIVE, cancellation or open reuse rights."
