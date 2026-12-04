@@ -5,12 +5,12 @@
     "from": "2026-11-04",
     "to": "2026-12-11"
   },
-  "event_records": 430,
+  "event_records": 420,
   "diagnostic_video_samples": 24,
   "cities": [
     {
       "city": "Berlin",
-      "event_count": 341,
+      "event_count": 324,
       "days_with_events": 9,
       "observed_video_title_samples": 4,
       "observed_city_and_date_samples": 1,
@@ -132,12 +132,12 @@
       "source_status": [
         {
           "type": "official_police_assembly_authority",
-          "status": "transport_unverified",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         },
         {
           "type": "official_police_operational_notice",
-          "status": "reachable_monitor_only_not_a_feed",
+          "status": "transport_unverified",
           "reuse_rights_verified": false
         },
         {
@@ -157,7 +157,7 @@
       "source_status": [
         {
           "type": "official_city_press",
-          "status": "reachable_monitor_only_not_a_feed",
+          "status": "transport_unverified",
           "reuse_rights_verified": false
         }
       ]
@@ -187,7 +187,7 @@
       "source_status": [
         {
           "type": "official_assembly_list_html",
-          "status": "reachable_monitor_only_not_a_feed",
+          "status": "transport_unverified",
           "reuse_rights_verified": false
         }
       ]
@@ -202,7 +202,7 @@
       "source_status": [
         {
           "type": "official_police_historical_notice",
-          "status": "reachable_archive_only",
+          "status": "transport_unverified",
           "reuse_rights_verified": false
         }
       ]
@@ -286,7 +286,7 @@
       "source_status": [
         {
           "type": "official_municipal_publications",
-          "status": "reachable_monitor_only_not_a_feed",
+          "status": "transport_unverified",
           "reuse_rights_verified": false
         }
       ]
@@ -370,27 +370,12 @@
     },
     {
       "city": "Jena",
-      "event_count": 4,
-      "days_with_events": 4,
+      "event_count": 5,
+      "days_with_events": 5,
       "observed_video_title_samples": 0,
       "observed_city_and_date_samples": 0,
       "source_count": 0,
       "source_status": []
-    },
-    {
-      "city": "Weimar",
-      "event_count": 6,
-      "days_with_events": 6,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 1,
-      "source_status": [
-        {
-          "type": "official_assembly_upcoming_html",
-          "status": "reachable_upcoming_list_research_only",
-          "reuse_rights_verified": false
-        }
-      ]
     },
     {
       "city": "Köln",
@@ -403,6 +388,21 @@
         {
           "type": "official_city_traffic_calendar",
           "status": "reachable_parser_configured",
+          "reuse_rights_verified": false
+        }
+      ]
+    },
+    {
+      "city": "Weimar",
+      "event_count": 7,
+      "days_with_events": 7,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
+      "source_count": 1,
+      "source_status": [
+        {
+          "type": "official_assembly_upcoming_html",
+          "status": "reachable_upcoming_list_research_only",
           "reuse_rights_verified": false
         }
       ]

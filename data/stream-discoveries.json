@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T15:44:04.743Z",
+  "updated_at": "2026-12-04T22:44:43.239Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,7 +11,7 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 231,
+    "youtube_streams_seen": 230,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-04T15:44:04.743Z",
+      "checked_at": "2026-12-04T22:44:43.239Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
