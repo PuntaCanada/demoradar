@@ -2,16 +2,16 @@
   "version": 1,
   "method": "Read-only diagnostic; only imported, attributable event IDs are counted. Title samples are not evidence of official registration.",
   "window": {
-    "from": "2026-11-03",
-    "to": "2026-12-10"
+    "from": "2026-11-04",
+    "to": "2026-12-11"
   },
-  "event_records": 415,
+  "event_records": 442,
   "diagnostic_video_samples": 24,
   "cities": [
     {
       "city": "Berlin",
-      "event_count": 334,
-      "days_with_events": 9,
+      "event_count": 361,
+      "days_with_events": 10,
       "observed_video_title_samples": 4,
       "observed_city_and_date_samples": 1,
       "source_count": 0,
@@ -63,21 +63,6 @@
       ]
     },
     {
-      "city": "Dortmund",
-      "event_count": 1,
-      "days_with_events": 1,
-      "observed_video_title_samples": 2,
-      "observed_city_and_date_samples": 0,
-      "source_count": 1,
-      "source_status": [
-        {
-          "type": "official_municipal_publications",
-          "status": "reachable_monitor_only_not_a_feed",
-          "reuse_rights_verified": false
-        }
-      ]
-    },
-    {
       "city": "Düsseldorf",
       "event_count": 0,
       "days_with_events": 0,
@@ -87,6 +72,21 @@
       "source_status": [
         {
           "type": "official_police_assembly_authority",
+          "status": "reachable_monitor_only_not_a_feed",
+          "reuse_rights_verified": false
+        }
+      ]
+    },
+    {
+      "city": "Dortmund",
+      "event_count": 1,
+      "days_with_events": 1,
+      "observed_video_title_samples": 1,
+      "observed_city_and_date_samples": 0,
+      "source_count": 1,
+      "source_status": [
+        {
+          "type": "official_municipal_publications",
           "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         }

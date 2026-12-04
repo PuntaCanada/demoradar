@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T09:36:43.336Z",
+  "updated_at": "2026-12-04T07:00:04.871Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,10 +11,18 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 236,
+    "youtube_streams_seen": 234,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
+    {
+      "channel": "Weichreite",
+      "title": "\"Noch 10Sekunden Pressefreiheit\"/\"Ausländer raus-AfD rein!\" AfD B.v.Storch Antifa Heidelberg 1.12.26",
+      "url": "https://www.youtube.com/watch?v=bslWz_EQFcU",
+      "date": "2026-12-03T17:00:09Z",
+      "status": "recording",
+      "match_count": 0
+    },
     {
       "channel": "Weichreite",
       "title": "Kralle TV trifft Polizei! Antifa Gegendemo Nürnberg Montagsprotest Team Menschenrechte 30.11.26",
@@ -28,14 +36,6 @@
       "title": "\"Sollten sich in Grund & Boden schämen!\"/\"Politisch religiöse Ideologie!\" BPE Dortmund 28.11.26",
       "url": "https://www.youtube.com/watch?v=2UnzHkSi1tw",
       "date": "2026-12-01T16:00:07Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Weichreite",
-      "title": "Weichi entreist Banner! Staatsbürgerrecht nur für deutsches Blut! Die Heimat Antifa Dortmund27.11.26",
-      "url": "https://www.youtube.com/watch?v=l4FN23t7Cic",
-      "date": "2026-11-29T15:00:06Z",
       "status": "recording",
       "match_count": 0
     },
@@ -137,25 +137,25 @@
     },
     {
       "channel": "Schmidtkes Welt",
-      "title": "❗LIVE❗in Dresden | Demo: \"Freiheit für alle Dynamo-Fans!“ | 02.12.2026",
-      "url": "https://www.youtube.com/watch?v=Xh02T3Fo9fk",
-      "date": "2026-12-02T16:43:20Z",
+      "title": "Stream am Abend: Dynamo Dresden - Fußball ist Fußball. und Politik bleibt Politik ?! | 03.12.2026",
+      "url": "https://www.youtube.com/watch?v=pWblLfPXajo",
+      "date": "2026-12-03T19:48:41Z",
       "status": "recording",
       "match_count": 0
     },
     {
       "channel": "Schmidtkes Welt",
-      "title": "\"Deutschland als Land der Deutschen erhalten\" Gespräch mit Dr. Hans-Christoph Berndt AfD-Brandenburg",
-      "url": "https://www.youtube.com/watch?v=ixY2T8uL6o4",
-      "date": "2026-11-30T19:00:10Z",
+      "title": "Stream am Abend: Dynamo Dresden - Fußball ist Fußball und Politik bleibt Politik?! | 03.12.2026",
+      "url": "https://www.youtube.com/watch?v=WYBzqdwaZps",
+      "date": "2026-12-03T19:10:41Z",
       "status": "recording",
       "match_count": 0
     },
     {
       "channel": "Schmidtkes Welt",
-      "title": "„Hättasch wurden 2 Lebensjahre gestohlen“ Götz Kubitschek (Antaios) | Büchermesse Seitenwechsel 2026",
-      "url": "https://www.youtube.com/watch?v=SykbKdKXROo",
-      "date": "2026-11-29T18:00:07Z",
+      "title": "\"Freiheit für alle Dynamo-Fans\" - Demonstration in Dresden | 02.12.2026",
+      "url": "https://www.youtube.com/watch?v=8mdgLLBk2E8",
+      "date": "2026-12-03T17:00:10Z",
       "status": "recording",
       "match_count": 0
     },
@@ -193,17 +193,17 @@
     },
     {
       "channel": "DauerwelleDemoReport",
-      "title": "🔴 LIVE - Demo gegen den Auftritt von Nikolai Binner - Kunstfreiheit oder Zensur?",
-      "url": "https://www.youtube.com/watch?v=PwVBnIUx-1A",
-      "date": "2026-12-02T17:02:37Z",
+      "title": "Erster Tag in Antananarivo - Ein Kulturschock?!? - Reise durch Madagaskar",
+      "url": "https://www.youtube.com/watch?v=5ms3AY8hRr0",
+      "date": "2026-11-18T17:00:07Z",
       "status": "recording",
       "match_count": 0
     },
     {
       "channel": "DauerwelleDemoReport",
-      "title": "Erster Tag in Antananarivo - Ein Kulturschock?!? - Reise durch Madagaskar",
-      "url": "https://www.youtube.com/watch?v=5ms3AY8hRr0",
-      "date": "2026-11-18T17:00:07Z",
+      "title": "🔴 LIVE - Demo gegen den Auftritt von Nikolai Binner - Kunstfreiheit oder Zensur?",
+      "url": "https://www.youtube.com/watch?v=dUxdfPqAOR0",
+      "date": "2026-11-06T17:08:32Z",
       "status": "recording",
       "match_count": 0
     }
