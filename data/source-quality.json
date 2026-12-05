@@ -8,7 +8,7 @@
       "source": "Polizei Berlin",
       "status": "observed_data",
       "origin_type": "government_source",
-      "count": 1212,
+      "count": 1188,
       "scope": "Official city-wide reporting feed; completeness not guaranteed",
       "last_checked": "2026-12-05",
       "check_freshness": "recent"
@@ -131,7 +131,7 @@
       "source": "Stadt Jena",
       "status": "observed_data",
       "origin_type": "government_source",
-      "count": 2,
+      "count": 1,
       "scope": "City source, only explicitly marked assemblies",
       "last_checked": "2026-12-05",
       "check_freshness": "recent"
