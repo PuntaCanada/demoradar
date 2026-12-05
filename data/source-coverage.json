@@ -5,23 +5,38 @@
     "from": "2026-11-05",
     "to": "2026-12-12"
   },
-  "event_records": 480,
+  "event_records": 475,
   "diagnostic_video_samples": 24,
   "cities": [
     {
       "city": "Berlin",
-      "event_count": 377,
-      "days_with_events": 10,
+      "event_count": 371,
+      "days_with_events": 9,
       "observed_video_title_samples": 4,
-      "observed_city_and_date_samples": 1,
+      "observed_city_and_date_samples": 0,
       "source_count": 0,
       "source_status": []
+    },
+    {
+      "city": "Düsseldorf",
+      "event_count": 0,
+      "days_with_events": 0,
+      "observed_video_title_samples": 1,
+      "observed_city_and_date_samples": 0,
+      "source_count": 1,
+      "source_status": [
+        {
+          "type": "official_police_assembly_authority",
+          "status": "reachable_monitor_only_not_a_feed",
+          "reuse_rights_verified": false
+        }
+      ]
     },
     {
       "city": "Nürnberg",
       "event_count": 0,
       "days_with_events": 0,
-      "observed_video_title_samples": 2,
+      "observed_video_title_samples": 1,
       "observed_city_and_date_samples": 0,
       "source_count": 1,
       "source_status": [
@@ -36,7 +51,7 @@
       "city": "Polizei Hessen Meldungen",
       "event_count": 0,
       "days_with_events": 0,
-      "observed_video_title_samples": 2,
+      "observed_video_title_samples": 1,
       "observed_city_and_date_samples": 0,
       "source_count": 1,
       "source_status": [
@@ -51,7 +66,7 @@
       "city": "Polizei Rheinland-Pfalz Presse",
       "event_count": 0,
       "days_with_events": 0,
-      "observed_video_title_samples": 2,
+      "observed_video_title_samples": 1,
       "observed_city_and_date_samples": 0,
       "source_count": 1,
       "source_status": [
@@ -59,21 +74,6 @@
           "type": "official_police_press_index",
           "status": "unavailable",
           "reuse_rights_verified": true
-        }
-      ]
-    },
-    {
-      "city": "Düsseldorf",
-      "event_count": 0,
-      "days_with_events": 0,
-      "observed_video_title_samples": 1,
-      "observed_city_and_date_samples": 0,
-      "source_count": 1,
-      "source_status": [
-        {
-          "type": "official_police_assembly_authority",
-          "status": "reachable_monitor_only_not_a_feed",
-          "reuse_rights_verified": false
         }
       ]
     },
@@ -117,7 +117,7 @@
       "source_status": [
         {
           "type": "official_police_historical_notice",
-          "status": "reachable_archive_only",
+          "status": "transport_unverified",
           "reuse_rights_verified": false
         }
       ]
@@ -132,12 +132,12 @@
       "source_status": [
         {
           "type": "official_police_assembly_authority",
-          "status": "reachable_monitor_only_not_a_feed",
+          "status": "transport_unverified",
           "reuse_rights_verified": false
         },
         {
           "type": "official_police_operational_notice",
-          "status": "transport_unverified",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         },
         {
@@ -157,7 +157,7 @@
       "source_status": [
         {
           "type": "official_city_press",
-          "status": "transport_unverified",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         }
       ]
@@ -187,7 +187,7 @@
       "source_status": [
         {
           "type": "official_assembly_list_html",
-          "status": "transport_unverified",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         }
       ]
@@ -277,6 +277,15 @@
       "source_status": []
     },
     {
+      "city": "Bonn",
+      "event_count": 1,
+      "days_with_events": 1,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
+      "source_count": 0,
+      "source_status": []
+    },
+    {
       "city": "Dortmund",
       "event_count": 1,
       "days_with_events": 1,
@@ -286,7 +295,7 @@
       "source_status": [
         {
           "type": "official_municipal_publications",
-          "status": "transport_unverified",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         }
       ]
@@ -310,15 +319,6 @@
       "city": "Stuttgart",
       "event_count": 1,
       "days_with_events": 1,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 0,
-      "source_status": []
-    },
-    {
-      "city": "Bonn",
-      "event_count": 2,
-      "days_with_events": 2,
       "observed_video_title_samples": 0,
       "observed_city_and_date_samples": 0,
       "source_count": 0,
