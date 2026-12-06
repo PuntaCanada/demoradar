@@ -6,14 +6,14 @@
     "to": "2026-12-13"
   },
   "event_records": 449,
-  "diagnostic_video_samples": 24,
+  "diagnostic_video_samples": 23,
   "cities": [
     {
       "city": "Berlin",
       "event_count": 348,
       "days_with_events": 9,
-      "observed_video_title_samples": 6,
-      "observed_city_and_date_samples": 2,
+      "observed_video_title_samples": 8,
+      "observed_city_and_date_samples": 4,
       "source_count": 0,
       "source_status": []
     },

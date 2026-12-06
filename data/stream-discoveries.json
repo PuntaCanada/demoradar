@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T10:16:21.073Z",
+  "updated_at": "2026-12-06T18:48:11.759Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,10 +11,26 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 225,
+    "youtube_streams_seen": 227,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
+    {
+      "channel": "Weichreite",
+      "title": "\"Freiheit für das Kopftuch!\" Berlin 6.12.26 \"Gegen das Kopftuchverbot in Aserbaidschan!\"",
+      "url": "https://www.youtube.com/watch?v=E1vKyPrZqDQ",
+      "date": "2026-12-06T17:00:10Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Weichreite",
+      "title": "\"Grüße an die Fans im Knast!\" / \"Fans kognitiv wie 5-Jährige\" Dynamo Dresden & Gegendemo 2.12.26",
+      "url": "https://www.youtube.com/watch?v=fo-jDrMLyMs",
+      "date": "2026-12-06T14:00:10Z",
+      "status": "recording",
+      "match_count": 0
+    },
     {
       "channel": "Weichreite",
       "title": "\"Rechtsradikaler Streamer!\" Berlin Palästina Demo 5.12.26",
@@ -24,18 +40,10 @@
       "match_count": 0
     },
     {
-      "channel": "Weichreite",
-      "title": "\"Hat Ihnen die Weidel ins Hirn gesch*ssen? Ekelhaftes Subjekt!\" Steeler Jungs Antifa Essen 19.11.26",
-      "url": "https://www.youtube.com/watch?v=YPlYzPqKd4k",
-      "date": "2026-12-05T14:00:09Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Weichreite",
-      "title": "\"Lasst Fußballfans in Ruhe!\"/\"Kriegt auf'n Helm!\" Max Schreiber,Freie Sachsen,Dynamo Dresden 2.12.26",
-      "url": "https://www.youtube.com/watch?v=tirjA5VqfcQ",
-      "date": "2026-12-05T10:00:07Z",
+      "channel": "Utopia TV Deutschland",
+      "title": "Aktivist Mann PACKT AUS! 😲 Medien, Prozesse, mediale Kontroversen & Deutschlands Zukunft I Interview",
+      "url": "https://www.youtube.com/watch?v=cfMy9MahsT0",
+      "date": "2026-12-06T14:28:17Z",
       "status": "recording",
       "match_count": 0
     },
@@ -52,14 +60,6 @@
       "title": "Antideutsche Antifa gegen Bürgerdemo - Was war los in Düsseldorf? 😳Polizei, Protest & Provokation",
       "url": "https://www.youtube.com/watch?v=UdNLGMXHCs0",
       "date": "2026-11-29T16:09:17Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Utopia TV Deutschland",
-      "title": "LIVE ❗ Großes HERBSTFEST mit Gordon Pankalla Lars Hünich Elijah Tee Aktivist Mann Arthur Buchholz ua",
-      "url": "https://www.youtube.com/watch?v=_zfYDwsEK3Y",
-      "date": "2026-11-28T16:35:48Z",
       "status": "recording",
       "match_count": 0
     },
@@ -89,25 +89,25 @@
     },
     {
       "channel": "Weichreite TV Uncut",
+      "title": "🔴LIVE \"Gegen das Kopftuchverbot in Aserbaidschan!\" Berlin 6.12.26",
+      "url": "https://www.youtube.com/watch?v=V02b9JZ93fA",
+      "date": "2026-12-06T13:27:34Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Weichreite TV Uncut",
+      "title": "🔴LIVE \"Weihnachts- statt Wintermärkte!\" & Antifa Gegendemo Berlin 6.12.26",
+      "url": "https://www.youtube.com/watch?v=Syt2DVk4baA",
+      "date": "2026-12-06T11:00:07Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Weichreite TV Uncut",
       "title": "Chanukka Israel Weihnachtsfest, Autokorso 05.12.2026",
       "url": "https://www.youtube.com/watch?v=OZQKn9h0VvI",
       "date": "2026-12-05T18:32:21Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Weichreite TV Uncut",
-      "title": "Palestinenser Demo Berlin",
-      "url": "https://www.youtube.com/watch?v=0A3mlwd9i0k",
-      "date": "2026-12-05T14:03:24Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Weichreite TV Uncut",
-      "title": "🔴LIVE \"Freiheit für alle Dynamo Fans!\" Dresden Max Schreiber, Freien Sachsen 2.12.26",
-      "url": "https://www.youtube.com/watch?v=NyFEZPgkreU",
-      "date": "2026-12-02T16:53:12Z",
       "status": "recording",
       "match_count": 0
     },
@@ -137,6 +137,14 @@
     },
     {
       "channel": "Schmidtkes Welt",
+      "title": "Energie, Wirtschaft, Remigration - Im Gespräch mit Steffen Kotré  Bundestagsabgeordneter der AfD ",
+      "url": "https://www.youtube.com/watch?v=cvI0krxBpjU",
+      "date": "2026-12-06T15:00:08Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Schmidtkes Welt",
       "title": "Stream am Abend: Dynamo Dresden - Fußball ist Fußball. und Politik bleibt Politik ?! | 03.12.2026",
       "url": "https://www.youtube.com/watch?v=pWblLfPXajo",
       "date": "2026-12-03T19:48:41Z",
@@ -148,14 +156,6 @@
       "title": "Stream am Abend: Dynamo Dresden - Fußball ist Fußball und Politik bleibt Politik?! | 03.12.2026",
       "url": "https://www.youtube.com/watch?v=WYBzqdwaZps",
       "date": "2026-12-03T19:10:41Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Schmidtkes Welt",
-      "title": "\"Freiheit für alle Dynamo-Fans\" - Demonstration in Dresden | 02.12.2026",
-      "url": "https://www.youtube.com/watch?v=8mdgLLBk2E8",
-      "date": "2026-12-03T17:00:10Z",
       "status": "recording",
       "match_count": 0
     },
@@ -198,14 +198,6 @@
       "date": "2026-11-18T17:00:07Z",
       "status": "recording",
       "match_count": 0
-    },
-    {
-      "channel": "DauerwelleDemoReport",
-      "title": "🔴 LIVE - Demo gegen den Auftritt von Nikolai Binner - Kunstfreiheit oder Zensur?",
-      "url": "https://www.youtube.com/watch?v=dUxdfPqAOR0",
-      "date": "2026-11-06T17:08:32Z",
-      "status": "recording",
-      "match_count": 0
     }
   ],
   "candidates": [
@@ -218,7 +210,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-06T10:16:21.073Z",
+      "checked_at": "2026-12-06T18:48:11.759Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
