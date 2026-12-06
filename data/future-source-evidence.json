@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "reviewed_on": "2026-12-05",
+  "reviewed_on": "2026-12-06",
   "scope": "Events dated today or later, not necessarily still upcoming at the current hour; source-provenance classification, NOT formal assembly registration, legal licence or completeness",
-  "all_event_records": 1231,
-  "dated_today_or_later": 1175,
-  "old_event_records": 56,
+  "all_event_records": 1229,
+  "dated_today_or_later": 1138,
+  "old_event_records": 91,
   "invalid_dates": 0,
   "unmapped_state_records": 0,
   "source_categories": {
-    "official_structured_source": 1173,
+    "official_structured_source": 1137,
     "official_individual_notice": 0,
     "municipal_event_listing_registration_unconfirmed": 0,
     "nongovernment_organizer_notice": 0,
-    "unclassified_source": 2
+    "unclassified_source": 1
   },
   "states_with_official_structured_future_events": 3,
   "states_with_any_future_official_notice": 3,
@@ -37,8 +37,8 @@
     },
     {
       "state": "Berlin",
-      "future_records": 1134,
-      "official_structured": 1134,
+      "future_records": 1104,
+      "official_structured": 1104,
       "official_one_off": 0,
       "municipal_calendar_unregistered": 0,
       "organizer_only": 0,
@@ -82,8 +82,8 @@
     },
     {
       "state": "Mecklenburg-Vorpommern",
-      "future_records": 8,
-      "official_structured": 8,
+      "future_records": 6,
+      "official_structured": 6,
       "official_one_off": 0,
       "municipal_calendar_unregistered": 0,
       "organizer_only": 0,
@@ -127,8 +127,8 @@
     },
     {
       "state": "Sachsen",
-      "future_records": 31,
-      "official_structured": 31,
+      "future_records": 27,
+      "official_structured": 27,
       "official_one_off": 0,
       "municipal_calendar_unregistered": 0,
       "organizer_only": 0,
@@ -154,12 +154,12 @@
     },
     {
       "state": "Thüringen",
-      "future_records": 2,
+      "future_records": 1,
       "official_structured": 0,
       "official_one_off": 0,
       "municipal_calendar_unregistered": 0,
       "organizer_only": 0,
-      "unclassified": 2
+      "unclassified": 1
     }
   ],
   "method": "Deterministic and conservatively known event ID namespaces. Zero means nothing listed here; it is NOT evidence that no demonstrations are occurring. Counts include current calendar day. No inference of LIVE, cancellation or open reuse rights."
