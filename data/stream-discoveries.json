@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T20:59:16.755Z",
+  "updated_at": "2026-12-06T10:16:21.073Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,10 +11,18 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 228,
+    "youtube_streams_seen": 225,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
+    {
+      "channel": "Weichreite",
+      "title": "\"Rechtsradikaler Streamer!\" Berlin Palästina Demo 5.12.26",
+      "url": "https://www.youtube.com/watch?v=uGqd2ukNzxk",
+      "date": "2026-12-06T09:00:07Z",
+      "status": "recording",
+      "match_count": 0
+    },
     {
       "channel": "Weichreite",
       "title": "\"Hat Ihnen die Weidel ins Hirn gesch*ssen? Ekelhaftes Subjekt!\" Steeler Jungs Antifa Essen 19.11.26",
@@ -28,14 +36,6 @@
       "title": "\"Lasst Fußballfans in Ruhe!\"/\"Kriegt auf'n Helm!\" Max Schreiber,Freie Sachsen,Dynamo Dresden 2.12.26",
       "url": "https://www.youtube.com/watch?v=tirjA5VqfcQ",
       "date": "2026-12-05T10:00:07Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Weichreite",
-      "title": "\"AfD zerstört Demokratie!\" / \"Demokratie ist im A...!\" AfD B.v.Storch Antifa Heidelberg 1.12.26",
-      "url": "https://www.youtube.com/watch?v=MSC0ZOZmM4E",
-      "date": "2026-12-04T15:00:10Z",
       "status": "recording",
       "match_count": 0
     },
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-05T20:59:16.755Z",
+      "checked_at": "2026-12-06T10:16:21.073Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
