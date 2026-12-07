@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T00:46:06.336Z",
+  "updated_at": "2026-12-07T22:47:04.798Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,10 +11,18 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 226,
+    "youtube_streams_seen": 227,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
+    {
+      "channel": "Weichreite",
+      "title": "\"Brutale Fans, aber nicht kriminell!\" Links & rechts stehn zusammen! \"FckCDU!\" Dynamo Dresden2.12.26",
+      "url": "https://www.youtube.com/watch?v=ROsVPfAAna4",
+      "date": "2026-12-07T15:00:09Z",
+      "status": "recording",
+      "match_count": 0
+    },
     {
       "channel": "Weichreite",
       "title": "\"Freiheit für das Kopftuch!\" Berlin 6.12.26 \"Gegen das Kopftuchverbot in Aserbaidschan!\"",
@@ -32,10 +40,10 @@
       "match_count": 0
     },
     {
-      "channel": "Weichreite",
-      "title": "\"Rechtsradikaler Streamer!\" Berlin Palästina Demo 5.12.26",
-      "url": "https://www.youtube.com/watch?v=uGqd2ukNzxk",
-      "date": "2026-12-06T09:00:07Z",
+      "channel": "Utopia TV Deutschland",
+      "title": "LIVE ❗ AfD Bitterfeld & GEGENDEMO 💥  Sachsen-Anhalt Umzug & Kundgebung Daniel Roi Kay-Uwe Ziegler",
+      "url": "https://www.youtube.com/watch?v=vK1y_P5XV44",
+      "date": "2026-12-07T16:37:30Z",
       "status": "recording",
       "match_count": 0
     },
@@ -56,10 +64,10 @@
       "match_count": 1
     },
     {
-      "channel": "Utopia TV Deutschland",
-      "title": "Antideutsche Antifa gegen Bürgerdemo - Was war los in Düsseldorf? 😳Polizei, Protest & Provokation",
-      "url": "https://www.youtube.com/watch?v=UdNLGMXHCs0",
-      "date": "2026-11-29T16:09:17Z",
+      "channel": "AktivistMann",
+      "title": "LIVE: 5 Jahre Montagsdemo in Falkensee",
+      "url": "https://www.youtube.com/watch?v=RRHL_5W3P8s",
+      "date": "2026-12-07T17:02:58Z",
       "status": "recording",
       "match_count": 0
     },
@@ -80,10 +88,10 @@
       "match_count": 0
     },
     {
-      "channel": "AktivistMann",
-      "title": "LIVE: vor Welt TV - Ich habe Henryk M. Broder nicht angerempelt!",
-      "url": "https://www.youtube.com/watch?v=P8QKHBhSSQw",
-      "date": "2026-11-13T15:26:39Z",
+      "channel": "Weichreite TV Uncut",
+      "title": "🔴LIVE Montagsprotest Bitterfeld & Antifa Gegendemos 7.12.26",
+      "url": "https://www.youtube.com/watch?v=WkXsINi9pKU",
+      "date": "2026-12-07T16:53:11Z",
       "status": "recording",
       "match_count": 0
     },
@@ -100,14 +108,6 @@
       "title": "🔴LIVE \"Weihnachts- statt Wintermärkte!\" & Antifa Gegendemo Berlin 6.12.26",
       "url": "https://www.youtube.com/watch?v=Syt2DVk4baA",
       "date": "2026-12-06T11:00:07Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Weichreite TV Uncut",
-      "title": "Chanukka Israel Weihnachtsfest, Autokorso 05.12.2026",
-      "url": "https://www.youtube.com/watch?v=OZQKn9h0VvI",
-      "date": "2026-12-05T18:32:21Z",
       "status": "recording",
       "match_count": 0
     },
@@ -137,6 +137,14 @@
     },
     {
       "channel": "Schmidtkes Welt",
+      "title": "Linksextremisten zerstören Immelmann-Denkmal in Staufenberg komplett | 07.12.2026",
+      "url": "https://www.youtube.com/watch?v=zDxSMMvVNk0",
+      "date": "2026-12-07T19:15:08Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Schmidtkes Welt",
       "title": "Energie, Wirtschaft, Remigration - Im Gespräch mit Steffen Kotré  Bundestagsabgeordneter der AfD ",
       "url": "https://www.youtube.com/watch?v=cvI0krxBpjU",
       "date": "2026-12-06T15:00:08Z",
@@ -148,14 +156,6 @@
       "title": "Stream am Abend: Dynamo Dresden - Fußball ist Fußball. und Politik bleibt Politik ?! | 03.12.2026",
       "url": "https://www.youtube.com/watch?v=pWblLfPXajo",
       "date": "2026-12-03T19:48:41Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Schmidtkes Welt",
-      "title": "Stream am Abend: Dynamo Dresden - Fußball ist Fußball und Politik bleibt Politik?! | 03.12.2026",
-      "url": "https://www.youtube.com/watch?v=WYBzqdwaZps",
-      "date": "2026-12-03T19:10:41Z",
       "status": "recording",
       "match_count": 0
     },
@@ -180,6 +180,14 @@
       "title": "🔴 Live: Berlin | Sozialkürzungen und Aufrüstung",
       "url": "https://www.youtube.com/watch?v=BHK2IcRQGPk",
       "date": "2026-11-27T15:03:59Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "DauerwelleDemoReport",
+      "title": "Bericht aus Magdeburg am Vorabend der Ministerpräsidentenwahl in Sachsen-Anhalt",
+      "url": "https://www.youtube.com/watch?v=Lt-IS6WFQeo",
+      "date": "2026-12-07T18:55:51Z",
       "status": "recording",
       "match_count": 0
     },
@@ -210,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-07T00:46:06.336Z",
+      "checked_at": "2026-12-07T22:47:04.798Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
