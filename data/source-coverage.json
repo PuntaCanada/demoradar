@@ -2,16 +2,16 @@
   "version": 1,
   "method": "Read-only diagnostic; only imported, attributable event IDs are counted. Title samples are not evidence of official registration.",
   "window": {
-    "from": "2026-11-06",
-    "to": "2026-12-13"
+    "from": "2026-11-07",
+    "to": "2026-12-14"
   },
-  "event_records": 449,
+  "event_records": 460,
   "diagnostic_video_samples": 23,
   "cities": [
     {
       "city": "Berlin",
-      "event_count": 348,
-      "days_with_events": 9,
+      "event_count": 354,
+      "days_with_events": 10,
       "observed_video_title_samples": 8,
       "observed_city_and_date_samples": 4,
       "source_count": 0,
@@ -102,7 +102,7 @@
       "source_status": [
         {
           "type": "official_police_historical_notice",
-          "status": "transport_unverified",
+          "status": "reachable_archive_only",
           "reuse_rights_verified": false
         }
       ]
@@ -117,7 +117,7 @@
       "source_status": [
         {
           "type": "official_police_assembly_authority",
-          "status": "reachable_monitor_only_not_a_feed",
+          "status": "transport_unverified",
           "reuse_rights_verified": false
         },
         {
@@ -187,7 +187,7 @@
       "source_status": [
         {
           "type": "official_police_historical_notice",
-          "status": "transport_unverified",
+          "status": "reachable_archive_only",
           "reuse_rights_verified": false
         }
       ]
@@ -325,21 +325,6 @@
       "source_status": []
     },
     {
-      "city": "Frankfurt am Main",
-      "event_count": 2,
-      "days_with_events": 1,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 1,
-      "source_status": [
-        {
-          "type": "official_city_press",
-          "status": "http_restricted",
-          "reuse_rights_verified": false
-        }
-      ]
-    },
-    {
       "city": "Leipzig",
       "event_count": 2,
       "days_with_events": 1,
@@ -355,6 +340,21 @@
         {
           "type": "official_open_data_research",
           "status": "reachable_monitor_only_not_a_feed",
+          "reuse_rights_verified": false
+        }
+      ]
+    },
+    {
+      "city": "Frankfurt am Main",
+      "event_count": 3,
+      "days_with_events": 2,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
+      "source_count": 1,
+      "source_status": [
+        {
+          "type": "official_city_press",
+          "status": "http_restricted",
           "reuse_rights_verified": false
         }
       ]
