@@ -7,10 +7,10 @@
       "city": "Berlin",
       "source": "Polizei Berlin",
       "status": "ok",
-      "last_checked": "2026-12-06",
+      "last_checked": "2026-12-07",
       "last_success": {
         "count": 1157,
-        "checked_on": "2026-12-06"
+        "checked_on": "2026-12-07"
       },
       "baseline_count": 1157,
       "observed_count": 1157,
@@ -22,10 +22,10 @@
       "city": "Dresden",
       "source": "Stadt Dresden",
       "status": "ok",
-      "last_checked": "2026-12-06",
+      "last_checked": "2026-12-07",
       "last_success": {
         "count": 27,
-        "checked_on": "2026-12-06"
+        "checked_on": "2026-12-07"
       },
       "baseline_count": 27,
       "observed_count": 27,
@@ -37,10 +37,10 @@
       "city": "Rostock",
       "source": "Stadt Rostock",
       "status": "ok",
-      "last_checked": "2026-12-06",
+      "last_checked": "2026-12-07",
       "last_success": {
         "count": 6,
-        "checked_on": "2026-12-06"
+        "checked_on": "2026-12-07"
       },
       "baseline_count": 6,
       "observed_count": 6,
