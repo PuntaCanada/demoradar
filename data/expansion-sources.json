@@ -53,7 +53,7 @@
       "scope": "Weimar city official list of confirmed assembly registrations. Actual dated forthcoming entries are checked in the page body; not a statewide register.",
       "status": "reachable_upcoming_list_research_only",
       "checked_on": "2026-12-08",
-      "bytes_checked": 434695,
+      "bytes_checked": 434694,
       "future_announcement_rows_verified": 2,
       "future_dates_verified": [
         "2026-12-08"
@@ -80,8 +80,9 @@
       "parser": null,
       "data_rights": "Single police after-action report, no verified open event-data reuse licence; retain as original link only",
       "scope": "Official police retrospective notice about November 2026 assemblies in Halle (Saale); dates must not be interpreted as upcoming",
-      "status": "reachable_archive_only",
-      "checked_on": "2026-12-08"
+      "status": "transport_unverified",
+      "checked_on": "2026-12-08",
+      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "city": "Schwerin",
@@ -138,7 +139,7 @@
       "scope": "Landkreis Landsberg am Lech official HTML table of notified assemblies; can include recurring series and internally inconsistent weekday/date; not an automated import",
       "status": "reachable_monitor_only_not_a_feed",
       "checked_on": "2026-12-08",
-      "bytes_checked": 77347,
+      "bytes_checked": 82871,
       "date_conflicts": [],
       "documented_date_discrepancy": {
         "observed_on": "2026-11-20",

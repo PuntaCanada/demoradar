@@ -8,7 +8,7 @@
       "source": "Polizei Berlin",
       "status": "observed_data",
       "origin_type": "government_source",
-      "count": 1165,
+      "count": 1150,
       "scope": "Official city-wide reporting feed; completeness not guaranteed",
       "last_checked": "2026-12-08",
       "check_freshness": "recent"
@@ -19,7 +19,7 @@
       "source": "Stadt Dresden",
       "status": "observed_data",
       "origin_type": "government_source",
-      "count": 27,
+      "count": 26,
       "scope": "Dresden city JSON, not all of Saxony",
       "last_checked": "2026-12-08",
       "check_freshness": "recent"
@@ -30,7 +30,7 @@
       "source": "Stadt Rostock",
       "status": "observed_data",
       "origin_type": "government_source",
-      "count": 4,
+      "count": 6,
       "scope": "Rostock-only list, not Mecklenburg-Vorpommern coverage",
       "last_checked": "2026-12-08",
       "check_freshness": "recent"
