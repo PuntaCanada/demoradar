@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-07T08:36:36.555356+00:00",
+  "checked_at": "2026-12-08T02:19:46.810101+00:00",
   "source": "https://www.stadt-koeln.de/leben-in-koeln/verkehr/verkehrskalender/index.html",
   "mode": "conservative_factual_extraction",
   "licence": "No blanket open-data licence verified for the city HTML; reuse only unprotected factual details with direct attribution.",
   "status": "reachable_no_matching_detail_links",
   "count": 0,
   "links_inspected": 0,
-  "pages_checked": 10,
+  "pages_checked": 11,
   "note": "No clearly labelled demonstrations on sampled calendar page; no import"
 }
