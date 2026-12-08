@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T22:47:04.798Z",
+  "updated_at": "2026-12-08T07:56:31.796Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,7 +11,7 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 227,
+    "youtube_streams_seen": 234,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
@@ -41,6 +41,14 @@
     },
     {
       "channel": "Utopia TV Deutschland",
+      "title": "LIVE ❗ Landtag Magdeburg: Wird Ulrich SIEGMUND Ministerpräsident von Sachsen-Anhalt? AfD Interviews",
+      "url": "https://www.youtube.com/watch?v=WK7wqFWBucc",
+      "date": "2026-12-08T05:35:28Z",
+      "status": "live",
+      "match_count": 0
+    },
+    {
+      "channel": "Utopia TV Deutschland",
       "title": "LIVE ❗ AfD Bitterfeld & GEGENDEMO 💥  Sachsen-Anhalt Umzug & Kundgebung Daniel Roi Kay-Uwe Ziegler",
       "url": "https://www.youtube.com/watch?v=vK1y_P5XV44",
       "date": "2026-12-07T16:37:30Z",
@@ -56,12 +64,20 @@
       "match_count": 0
     },
     {
-      "channel": "Utopia TV Deutschland",
-      "title": "LIVE ❗ DEMO nach Polizeieinsatz Dynamo Dresden 💥 \"Wir sind der 12. Mann\" Fußball & Fanszene Sachsen",
-      "url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
-      "date": "2026-12-02T16:23:20Z",
+      "channel": "AktivistMann",
+      "title": "Live: DIE GROẞE WAHL von Sachsen-Anhalt mit Ulrich Siegmund",
+      "url": "https://www.youtube.com/watch?v=3j7P2FRfoR4",
+      "date": "2026-12-08T05:28:03Z",
+      "status": "live",
+      "match_count": 0
+    },
+    {
+      "channel": "AktivistMann",
+      "title": "LIVE: DIE WAHL in Sachsen-Anhalt - Ulrich Siegmund",
+      "url": "https://www.youtube.com/watch?v=fx0neyc_hKU",
+      "date": "2026-12-08T05:08:40Z",
       "status": "recording",
-      "match_count": 1
+      "match_count": 0
     },
     {
       "channel": "AktivistMann",
@@ -72,19 +88,11 @@
       "match_count": 0
     },
     {
-      "channel": "AktivistMann",
-      "title": "LIVE: Sie verklagt Biontech! Katharina Koenig ist Corona-Impfgeschädigte!",
-      "url": "https://www.youtube.com/watch?v=-U8P9kmB3bs",
-      "date": "2026-11-28T12:37:47Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "AktivistMann",
-      "title": "LIVE: Berlin Gen Z eskaliert!",
-      "url": "https://www.youtube.com/watch?v=wd--ydU1gy4",
-      "date": "2026-11-14T18:13:51Z",
-      "status": "recording",
+      "channel": "Weichreite TV Uncut",
+      "title": "🔴LIVE Magdeburg Ministerpräsidentenwahl Sachsen-Anhalt & Antifa Gegendemos 8.12.26",
+      "url": "https://www.youtube.com/watch?v=sAB9mrpMq34",
+      "date": "2026-12-08T05:55:57Z",
+      "status": "live",
       "match_count": 0
     },
     {
@@ -100,14 +108,6 @@
       "title": "🔴LIVE \"Gegen das Kopftuchverbot in Aserbaidschan!\" Berlin 6.12.26",
       "url": "https://www.youtube.com/watch?v=V02b9JZ93fA",
       "date": "2026-12-06T13:27:34Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Weichreite TV Uncut",
-      "title": "🔴LIVE \"Weihnachts- statt Wintermärkte!\" & Antifa Gegendemo Berlin 6.12.26",
-      "url": "https://www.youtube.com/watch?v=Syt2DVk4baA",
-      "date": "2026-12-06T11:00:07Z",
       "status": "recording",
       "match_count": 0
     },
@@ -137,6 +137,14 @@
     },
     {
       "channel": "Schmidtkes Welt",
+      "title": "❗LIVE❗in Magdeburg: Antifa-Proteste gegen Ulrich Siegmund-Wahl | 08.12.2026",
+      "url": "https://www.youtube.com/watch?v=2kOC7cv3tfk",
+      "date": "2026-12-08T05:48:42Z",
+      "status": "live",
+      "match_count": 0
+    },
+    {
+      "channel": "Schmidtkes Welt",
       "title": "Linksextremisten zerstören Immelmann-Denkmal in Staufenberg komplett | 07.12.2026",
       "url": "https://www.youtube.com/watch?v=zDxSMMvVNk0",
       "date": "2026-12-07T19:15:08Z",
@@ -152,11 +160,11 @@
       "match_count": 0
     },
     {
-      "channel": "Schmidtkes Welt",
-      "title": "Stream am Abend: Dynamo Dresden - Fußball ist Fußball. und Politik bleibt Politik ?! | 03.12.2026",
-      "url": "https://www.youtube.com/watch?v=pWblLfPXajo",
-      "date": "2026-12-03T19:48:41Z",
-      "status": "recording",
+      "channel": "Beobachter Live",
+      "title": "🔴 Live: Magdeburg | Proteste vor Ministerpräsidentenwahl",
+      "url": "https://www.youtube.com/watch?v=4ErBnPMojxw",
+      "date": "2026-12-08T05:26:40Z",
+      "status": "live",
       "match_count": 0
     },
     {
@@ -176,11 +184,11 @@
       "match_count": 0
     },
     {
-      "channel": "Beobachter Live",
-      "title": "🔴 Live: Berlin | Sozialkürzungen und Aufrüstung",
-      "url": "https://www.youtube.com/watch?v=BHK2IcRQGPk",
-      "date": "2026-11-27T15:03:59Z",
-      "status": "recording",
+      "channel": "DauerwelleDemoReport",
+      "title": "Livebericht aus Magdeburg zur Wahl des Ministerpräsidenten in Sachsen-Anhalt",
+      "url": "https://www.youtube.com/watch?v=DP751jAJoF4",
+      "date": "2026-12-08T05:49:29Z",
+      "status": "live",
       "match_count": 0
     },
     {
@@ -198,14 +206,6 @@
       "date": "2026-12-02T17:03:20Z",
       "status": "recording",
       "match_count": 0
-    },
-    {
-      "channel": "DauerwelleDemoReport",
-      "title": "Erster Tag in Antananarivo - Ein Kulturschock?!? - Reise durch Madagaskar",
-      "url": "https://www.youtube.com/watch?v=5ms3AY8hRr0",
-      "date": "2026-11-18T17:00:07Z",
-      "status": "recording",
-      "match_count": 0
     }
   ],
   "candidates": [
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-07T22:47:04.798Z",
+      "checked_at": "2026-12-08T07:56:31.796Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
