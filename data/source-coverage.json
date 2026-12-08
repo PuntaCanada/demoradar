@@ -5,14 +5,14 @@
     "from": "2026-11-08",
     "to": "2026-12-15"
   },
-  "event_records": 417,
+  "event_records": 406,
   "diagnostic_video_samples": 24,
   "cities": [
     {
       "city": "Magdeburg",
       "event_count": 0,
       "days_with_events": 0,
-      "observed_video_title_samples": 6,
+      "observed_video_title_samples": 12,
       "observed_city_and_date_samples": 0,
       "source_count": 1,
       "source_status": [
@@ -25,10 +25,10 @@
     },
     {
       "city": "Berlin",
-      "event_count": 318,
+      "event_count": 300,
       "days_with_events": 9,
       "observed_video_title_samples": 4,
-      "observed_city_and_date_samples": 0,
+      "observed_city_and_date_samples": 1,
       "source_count": 0,
       "source_status": []
     },
@@ -96,7 +96,7 @@
       "source_status": [
         {
           "type": "official_police_historical_notice",
-          "status": "reachable_archive_only",
+          "status": "transport_unverified",
           "reuse_rights_verified": false
         }
       ]

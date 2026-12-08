@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T07:56:31.796Z",
+  "updated_at": "2026-12-08T19:55:59.302Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,10 +11,26 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 234,
+    "youtube_streams_seen": 237,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
+    {
+      "channel": "Weichreite",
+      "title": "Sturm auf Staatskanzlei! Antifa Gegendemo Ministerpräsident Ulrich Siegmund AfD Magdeburg 8.12.26",
+      "url": "https://www.youtube.com/watch?v=6OsGnImcz9Q",
+      "date": "2026-12-08T19:20:18Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Weichreite",
+      "title": "Die Grünen Felix Banaszak \"Rechtsradikaler Spinner\" @WELTVideoTV Magdeburg MP Sachsen-Anhalt 8.12.26",
+      "url": "https://www.youtube.com/watch?v=nfPoNmRYt8A",
+      "date": "2026-12-08T14:00:09Z",
+      "status": "recording",
+      "match_count": 0
+    },
     {
       "channel": "Weichreite",
       "title": "\"Brutale Fans, aber nicht kriminell!\" Links & rechts stehn zusammen! \"FckCDU!\" Dynamo Dresden2.12.26",
@@ -24,18 +40,18 @@
       "match_count": 0
     },
     {
-      "channel": "Weichreite",
-      "title": "\"Freiheit für das Kopftuch!\" Berlin 6.12.26 \"Gegen das Kopftuchverbot in Aserbaidschan!\"",
-      "url": "https://www.youtube.com/watch?v=E1vKyPrZqDQ",
-      "date": "2026-12-06T17:00:10Z",
+      "channel": "Utopia TV Deutschland",
+      "title": "LIVE ❗ Landtag Magdeburg: Ulrich SIEGMUND ist Ministerpräsident von Sachsen-Anhalt! AfD Interviews",
+      "url": "https://www.youtube.com/watch?v=9Hcgsek1qyU",
+      "date": "2026-12-08T14:03:31Z",
       "status": "recording",
       "match_count": 0
     },
     {
-      "channel": "Weichreite",
-      "title": "\"Grüße an die Fans im Knast!\" / \"Fans kognitiv wie 5-Jährige\" Dynamo Dresden & Gegendemo 2.12.26",
-      "url": "https://www.youtube.com/watch?v=fo-jDrMLyMs",
-      "date": "2026-12-06T14:00:10Z",
+      "channel": "Utopia TV Deutschland",
+      "title": "LIVE ❗ Landtag Magdeburg: Wird Ulrich SIEGMUND Ministerpräsident von Sachsen-Anhalt? AfD Interviews",
+      "url": "https://www.youtube.com/watch?v=pfxWAAE-kdQ",
+      "date": "2026-12-08T08:04:18Z",
       "status": "recording",
       "match_count": 0
     },
@@ -44,22 +60,22 @@
       "title": "LIVE ❗ Landtag Magdeburg: Wird Ulrich SIEGMUND Ministerpräsident von Sachsen-Anhalt? AfD Interviews",
       "url": "https://www.youtube.com/watch?v=WK7wqFWBucc",
       "date": "2026-12-08T05:35:28Z",
-      "status": "live",
-      "match_count": 0
-    },
-    {
-      "channel": "Utopia TV Deutschland",
-      "title": "LIVE ❗ AfD Bitterfeld & GEGENDEMO 💥  Sachsen-Anhalt Umzug & Kundgebung Daniel Roi Kay-Uwe Ziegler",
-      "url": "https://www.youtube.com/watch?v=vK1y_P5XV44",
-      "date": "2026-12-07T16:37:30Z",
       "status": "recording",
       "match_count": 0
     },
     {
-      "channel": "Utopia TV Deutschland",
-      "title": "Aktivist Mann PACKT AUS! 😲 Medien, Prozesse, mediale Kontroversen & Deutschlands Zukunft I Interview",
-      "url": "https://www.youtube.com/watch?v=cfMy9MahsT0",
-      "date": "2026-12-06T14:28:17Z",
+      "channel": "AktivistMann",
+      "title": "LIVE: Siegmund ist Chef von Sachsen-Anhalt!",
+      "url": "https://www.youtube.com/watch?v=cW0gSarsyFA",
+      "date": "2026-12-08T12:47:02Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "AktivistMann",
+      "title": "LIVE: Ulrich Siegmund ist Ministerpräsident!",
+      "url": "https://www.youtube.com/watch?v=ZtW6alqBYXU",
+      "date": "2026-12-08T12:25:57Z",
       "status": "recording",
       "match_count": 0
     },
@@ -68,22 +84,6 @@
       "title": "Live: DIE GROẞE WAHL von Sachsen-Anhalt mit Ulrich Siegmund",
       "url": "https://www.youtube.com/watch?v=3j7P2FRfoR4",
       "date": "2026-12-08T05:28:03Z",
-      "status": "live",
-      "match_count": 0
-    },
-    {
-      "channel": "AktivistMann",
-      "title": "LIVE: DIE WAHL in Sachsen-Anhalt - Ulrich Siegmund",
-      "url": "https://www.youtube.com/watch?v=fx0neyc_hKU",
-      "date": "2026-12-08T05:08:40Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "AktivistMann",
-      "title": "LIVE: 5 Jahre Montagsdemo in Falkensee",
-      "url": "https://www.youtube.com/watch?v=RRHL_5W3P8s",
-      "date": "2026-12-07T17:02:58Z",
       "status": "recording",
       "match_count": 0
     },
@@ -92,7 +92,7 @@
       "title": "🔴LIVE Magdeburg Ministerpräsidentenwahl Sachsen-Anhalt & Antifa Gegendemos 8.12.26",
       "url": "https://www.youtube.com/watch?v=sAB9mrpMq34",
       "date": "2026-12-08T05:55:57Z",
-      "status": "live",
+      "status": "recording",
       "match_count": 0
     },
     {
@@ -137,10 +137,18 @@
     },
     {
       "channel": "Schmidtkes Welt",
+      "title": "Eskalation nach Ulrich Siegmund Wahl - Antifa will Staatskanzlei stürmen | 08.12.2026 Magdeburg",
+      "url": "https://www.youtube.com/watch?v=0CwxiiMuR0A",
+      "date": "2026-12-08T19:00:21Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Schmidtkes Welt",
       "title": "❗LIVE❗in Magdeburg: Antifa-Proteste gegen Ulrich Siegmund-Wahl | 08.12.2026",
       "url": "https://www.youtube.com/watch?v=2kOC7cv3tfk",
       "date": "2026-12-08T05:48:42Z",
-      "status": "live",
+      "status": "recording",
       "match_count": 0
     },
     {
@@ -152,19 +160,19 @@
       "match_count": 0
     },
     {
-      "channel": "Schmidtkes Welt",
-      "title": "Energie, Wirtschaft, Remigration - Im Gespräch mit Steffen Kotré  Bundestagsabgeordneter der AfD ",
-      "url": "https://www.youtube.com/watch?v=cvI0krxBpjU",
-      "date": "2026-12-06T15:00:08Z",
+      "channel": "Beobachter Live",
+      "title": "🔴 Live: Berlin | Licht an, Hass aus!",
+      "url": "https://www.youtube.com/watch?v=jQ2gDSuiRDs",
+      "date": "2026-12-08T15:42:50Z",
       "status": "recording",
       "match_count": 0
     },
     {
       "channel": "Beobachter Live",
-      "title": "🔴 Live: Magdeburg | Proteste vor Ministerpräsidentenwahl",
-      "url": "https://www.youtube.com/watch?v=4ErBnPMojxw",
-      "date": "2026-12-08T05:26:40Z",
-      "status": "live",
+      "title": "🔴Live: Magdeburg | Reaktionen zur Ministerpräsidentenwahl",
+      "url": "https://www.youtube.com/watch?v=0a--rogqDq8",
+      "date": "2026-12-08T08:58:24Z",
+      "status": "recording",
       "match_count": 0
     },
     {
@@ -176,19 +184,19 @@
       "match_count": 0
     },
     {
-      "channel": "Beobachter Live",
-      "title": "🔴 Live: Chemnitz | Große Bergparade 2026 – Gelebte Tradition",
-      "url": "https://www.youtube.com/watch?v=dm0jw3jDtg4",
-      "date": "2026-11-28T12:19:23Z",
+      "channel": "DauerwelleDemoReport",
+      "title": "Livebericht Teil 1 aus Magdeburg zur Wahl des Ministerpräsidenten in Sachsen-Anhalt",
+      "url": "https://www.youtube.com/watch?v=DP751jAJoF4",
+      "date": "2026-12-08T05:49:29Z",
       "status": "recording",
       "match_count": 0
     },
     {
       "channel": "DauerwelleDemoReport",
-      "title": "Livebericht aus Magdeburg zur Wahl des Ministerpräsidenten in Sachsen-Anhalt",
-      "url": "https://www.youtube.com/watch?v=DP751jAJoF4",
-      "date": "2026-12-08T05:49:29Z",
-      "status": "live",
+      "title": "Livebericht Teil 2 aus Magdeburg zur Wahl des Ministerpräsidenten in Sachsen-Anhalt",
+      "url": "https://www.youtube.com/watch?v=d--gAs3DOiU",
+      "date": "2026-12-08T10:31:38Z",
+      "status": "recording",
       "match_count": 0
     },
     {
@@ -196,14 +204,6 @@
       "title": "Bericht aus Magdeburg am Vorabend der Ministerpräsidentenwahl in Sachsen-Anhalt",
       "url": "https://www.youtube.com/watch?v=Lt-IS6WFQeo",
       "date": "2026-12-07T18:55:51Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "DauerwelleDemoReport",
-      "title": "AfD Vortragsreihe und Gegendemo: Miteinander reden mit Anna Nguyen, Leif-Erik Holm u Andreas Lichert",
-      "url": "https://www.youtube.com/watch?v=02dStFlgpnw",
-      "date": "2026-12-02T17:03:20Z",
       "status": "recording",
       "match_count": 0
     }
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-08T07:56:31.796Z",
+      "checked_at": "2026-12-08T19:55:59.302Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
