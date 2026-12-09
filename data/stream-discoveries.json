@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T04:27:34.797Z",
+  "updated_at": "2026-12-09T18:12:47.076Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,10 +11,26 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 238,
+    "youtube_streams_seen": 236,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
+    {
+      "channel": "Weichreite",
+      "title": "Rainer Rothfuß AfD stellt sich Marcant \"Sie sind die ungerechteste Partei!\" MP-Wahl Magdeburg8.12.26",
+      "url": "https://www.youtube.com/watch?v=0QOu6ivZM8U",
+      "date": "2026-12-09T18:00:09Z",
+      "status": "live",
+      "match_count": 0
+    },
+    {
+      "channel": "Weichreite",
+      "title": "\"GEZ-Schweigegeld\" der Kaiser & \"Nicht das Ende, sondern Anfang\" Luisa Neubauer Magdeburg 8.12.26",
+      "url": "https://www.youtube.com/watch?v=HkE43Fp8lMA",
+      "date": "2026-12-09T14:00:09Z",
+      "status": "recording",
+      "match_count": 0
+    },
     {
       "channel": "Weichreite",
       "title": "Sturm auf Staatskanzlei! Antifa Gegendemo Ministerpräsident Ulrich Siegmund AfD Magdeburg 8.12.26",
@@ -24,18 +40,10 @@
       "match_count": 0
     },
     {
-      "channel": "Weichreite",
-      "title": "Die Grünen Felix Banaszak \"Rechtsradikaler Spinner\" @WELTVideoTV Magdeburg MP Sachsen-Anhalt 8.12.26",
-      "url": "https://www.youtube.com/watch?v=nfPoNmRYt8A",
-      "date": "2026-12-08T14:00:09Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Weichreite",
-      "title": "\"Brutale Fans, aber nicht kriminell!\" Links & rechts stehn zusammen! \"FckCDU!\" Dynamo Dresden2.12.26",
-      "url": "https://www.youtube.com/watch?v=ROsVPfAAna4",
-      "date": "2026-12-07T15:00:09Z",
+      "channel": "Utopia TV Deutschland",
+      "title": "Ministerpräsident Ulrich SIEGMUND! Ein historischer Tag! Alle Interviews im Landtag Sachsen-Anhalt",
+      "url": "https://www.youtube.com/watch?v=VjT3qibbLwE",
+      "date": "2026-12-09T15:19:06Z",
       "status": "recording",
       "match_count": 0
     },
@@ -52,14 +60,6 @@
       "title": "LIVE ❗ Landtag Magdeburg: Wird Ulrich SIEGMUND Ministerpräsident von Sachsen-Anhalt? AfD Interviews",
       "url": "https://www.youtube.com/watch?v=pfxWAAE-kdQ",
       "date": "2026-12-08T08:04:18Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Utopia TV Deutschland",
-      "title": "LIVE ❗ Landtag Magdeburg: Wird Ulrich SIEGMUND Ministerpräsident von Sachsen-Anhalt? AfD Interviews",
-      "url": "https://www.youtube.com/watch?v=WK7wqFWBucc",
-      "date": "2026-12-08T05:35:28Z",
       "status": "recording",
       "match_count": 0
     },
@@ -89,6 +89,22 @@
     },
     {
       "channel": "Weichreite TV Uncut",
+      "title": "🔴LIVE Magdeburg Sachsen-Anhalt & Antifa Gegendemos 9.12.26",
+      "url": "https://www.youtube.com/watch?v=iwrcmGrL6Bk",
+      "date": "2026-12-09T16:02:41Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Weichreite TV Uncut",
+      "title": "🔴LIVE Magdeburg Ministerpräsidentenwahl Sachsen-Anhalt & Antifa Gegendemos 8.12.26",
+      "url": "https://www.youtube.com/watch?v=sAB9mrpMq34",
+      "date": "2026-12-08T05:55:57Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Weichreite TV Uncut",
       "title": "🔴LIVE Montagsprotest Bitterfeld & Antifa Gegendemos 7.12.26",
       "url": "https://www.youtube.com/watch?v=WkXsINi9pKU",
       "date": "2026-12-07T16:53:11Z",
@@ -96,20 +112,12 @@
       "match_count": 0
     },
     {
-      "channel": "Weichreite TV Uncut",
-      "title": "🔴LIVE \"Gegen das Kopftuchverbot in Aserbaidschan!\" Berlin 6.12.26",
-      "url": "https://www.youtube.com/watch?v=V02b9JZ93fA",
-      "date": "2026-12-06T13:27:34Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Weichreite TV Uncut",
-      "title": "🔴LIVE \"Weihnachts- statt Wintermärkte!\" & Antifa Gegendemo Berlin 6.12.26",
-      "url": "https://www.youtube.com/watch?v=Syt2DVk4baA",
-      "date": "2026-12-06T11:00:07Z",
-      "status": "recording",
-      "match_count": 0
+      "channel": "Eskalabe",
+      "title": "🔴LIVE: Kiez vor Profit! Berlin wehrt sich gegen Mietenwahn & Verdrängung – Demonstration🏘",
+      "url": "https://www.youtube.com/watch?v=sPcWNMLyFRo",
+      "date": "2026-12-09T17:09:50Z",
+      "status": "live",
+      "match_count": 1
     },
     {
       "channel": "Eskalabe",
@@ -124,14 +132,6 @@
       "title": "🔴LIVE: Demonstration zum Nahostkonflikt in Berlin [2K]",
       "url": "https://www.youtube.com/watch?v=2GaPE55Z-7A",
       "date": "2026-12-02T12:38:56Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Eskalabe",
-      "title": "🔴LIVE: Demo für Südkurdistan – Solidarität in Berlin",
-      "url": "https://www.youtube.com/watch?v=ZmHzWjxBvUs",
-      "date": "2026-11-29T14:04:39Z",
       "status": "recording",
       "match_count": 0
     },
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-09T04:27:34.797Z",
+      "checked_at": "2026-12-09T18:12:47.076Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
@@ -227,6 +227,29 @@
         "mann"
       ],
       "confidence_terms": 4,
+      "reviewed": false,
+      "auto_match": true,
+      "note": "AUTOMATIC CANDIDATE ONLY: unique city, event-day proximity and two distinctive topic terms matched. Verify independently before publishing."
+    },
+    {
+      "platform": "YouTube",
+      "channel": "Eskalabe",
+      "title": "🔴LIVE: Kiez vor Profit! Berlin wehrt sich gegen Mietenwahn & Verdrängung – Demonstration🏘",
+      "url": "https://www.youtube.com/watch?v=sPcWNMLyFRo",
+      "date": "2026-12-09",
+      "published_at": "2026-12-09T16:26:14Z",
+      "broadcast_started_at": "2026-12-09T17:09:50Z",
+      "status": "live",
+      "checked_at": "2026-12-09T18:12:47.076Z",
+      "evidence_url": "https://www.youtube.com/watch?v=sPcWNMLyFRo",
+      "event_id": "berlin-107",
+      "city": "Berlin",
+      "matched_terms": [
+        "kiez",
+        "profit",
+        "sich"
+      ],
+      "confidence_terms": 6,
       "reviewed": false,
       "auto_match": true,
       "note": "AUTOMATIC CANDIDATE ONLY: unique city, event-day proximity and two distinctive topic terms matched. Verify independently before publishing."
