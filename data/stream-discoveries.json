@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T19:55:59.302Z",
+  "updated_at": "2026-12-09T04:27:34.797Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,7 +11,7 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 237,
+    "youtube_streams_seen": 238,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
@@ -89,14 +89,6 @@
     },
     {
       "channel": "Weichreite TV Uncut",
-      "title": "🔴LIVE Magdeburg Ministerpräsidentenwahl Sachsen-Anhalt & Antifa Gegendemos 8.12.26",
-      "url": "https://www.youtube.com/watch?v=sAB9mrpMq34",
-      "date": "2026-12-08T05:55:57Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Weichreite TV Uncut",
       "title": "🔴LIVE Montagsprotest Bitterfeld & Antifa Gegendemos 7.12.26",
       "url": "https://www.youtube.com/watch?v=WkXsINi9pKU",
       "date": "2026-12-07T16:53:11Z",
@@ -108,6 +100,14 @@
       "title": "🔴LIVE \"Gegen das Kopftuchverbot in Aserbaidschan!\" Berlin 6.12.26",
       "url": "https://www.youtube.com/watch?v=V02b9JZ93fA",
       "date": "2026-12-06T13:27:34Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Weichreite TV Uncut",
+      "title": "🔴LIVE \"Weihnachts- statt Wintermärkte!\" & Antifa Gegendemo Berlin 6.12.26",
+      "url": "https://www.youtube.com/watch?v=Syt2DVk4baA",
+      "date": "2026-12-06T11:00:07Z",
       "status": "recording",
       "match_count": 0
     },
@@ -161,6 +161,14 @@
     },
     {
       "channel": "Beobachter Live",
+      "title": "🔵 INFO: Berlin | Demo vor der CDU-Parteizentrale",
+      "url": "https://www.youtube.com/watch?v=qvg8SCQBp0c",
+      "date": "2026-12-08T21:15:08Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Beobachter Live",
       "title": "🔴 Live: Berlin | Licht an, Hass aus!",
       "url": "https://www.youtube.com/watch?v=jQ2gDSuiRDs",
       "date": "2026-12-08T15:42:50Z",
@@ -172,14 +180,6 @@
       "title": "🔴Live: Magdeburg | Reaktionen zur Ministerpräsidentenwahl",
       "url": "https://www.youtube.com/watch?v=0a--rogqDq8",
       "date": "2026-12-08T08:58:24Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Beobachter Live",
-      "title": "🔴 Live: Dresden | Protest nach Razzia gegen Ultras Dynamo",
-      "url": "https://www.youtube.com/watch?v=07riUvwfUlI",
-      "date": "2026-12-02T16:27:20Z",
       "status": "recording",
       "match_count": 0
     },
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-08T19:55:59.302Z",
+      "checked_at": "2026-12-09T04:27:34.797Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
