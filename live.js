@@ -1,5 +1,6 @@
 (()=>{"use strict";
 let records=[],updated=null,officialCount=0,communityCount=0,loadFailed=false,selectedDay=null,communityReady=false,detailFocus=null;
+const legacyBerlinId=id=>typeof id==="string"&&id.startsWith("berlin-")&&!/^berlin-v2-[0-9a-f]{32}$/.test(id);
 const T=(key,args)=>window.DemoRadarI18n?.t(key,args)||key;
 const locale=()=>window.DemoRadarI18n?.locale||"de-DE";
 const formatDate=date=>new Intl.DateTimeFormat(locale(),{timeZone:"UTC",day:"2-digit",month:"2-digit",year:"numeric"}).format(new Date(date+"T12:00:00Z"));
@@ -40,9 +41,9 @@ function applyUpdateMetadata(){
   if(!latest.has(update.id))latest.set(update.id,update);
  }
  for(const event of records){
-  const explicit=statuses[event.id]?.status;
+  const explicit=legacyBerlinId(event.id)?null:statuses[event.id]?.status;
   event.status_code=explicit||classifyStatus(event.event_status);
-  event.event_changes=latest.get(event.id)?.changes||[];
+  event.event_changes=legacyBerlinId(event.id)?[]:(latest.get(event.id)?.changes||[]);
  }
  render();renderFeatured();renderDetail();notifyMap();
 }
@@ -177,9 +178,9 @@ function loadCommunityLinks(){
   fetch("/data/organizer-contacts.json",{cache:"no-store"}).then(r=>r.ok?r.json():null),
   fetch("/data/stream-discoveries.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)
  ]).then(([streams,contacts,discoveries])=>{
-  reviewedStreams=Array.isArray(streams?.streams)?streams.streams:[];
-  reviewedContacts=Array.isArray(contacts?.contacts)?contacts.contacts:[];
-  streamCandidates=discoveries?.version===1&&Array.isArray(discoveries.candidates)?discoveries.candidates:[];
+  reviewedStreams=Array.isArray(streams?.streams)?streams.streams.filter(x=>!legacyBerlinId(x?.event_id)):[];
+  reviewedContacts=Array.isArray(contacts?.contacts)?contacts.contacts.filter(x=>!legacyBerlinId(x?.event_id)):[];
+  streamCandidates=discoveries?.version===1&&Array.isArray(discoveries.candidates)?discoveries.candidates.filter(x=>!legacyBerlinId(x?.event_id)):[];
   renderDetail();render();renderFeatured();
  }).catch(()=>{});
 }
@@ -321,7 +322,7 @@ function renderFeatured(){
   const matching=records.filter(e=>e.date>=x.from&&e.date<=x.to&&matches(e));
 
   const unique=new Map();
-  for(const e of matching){const k=(e.date+"-"+e.city+"-"+e.start+"-"+e.title).toLowerCase().replace(/\s+/g," ");if(!unique.has(k))unique.set(k,e)}
+  for(const e of matching){const k=/^berlin-v2-[0-9a-f]{32}$/.test(e.id)?e.id:(e.date+"-"+e.city+"-"+e.start+"-"+e.title).toLowerCase().replace(/\s+/g," ");if(!unique.has(k))unique.set(k,e)}
   let sorted=[...unique.values()];
   if(x.id==="week"){
    // Balance dates: first pick up to two per day, then fill open places by score.
@@ -354,9 +355,9 @@ function renderDetail(){
  if(!overlay||!holder)return;
  const id=requestedEventId();
  if(!id){overlay.hidden=true;document.body?.classList?.remove("detail-open");return}
- const event=records.find(e=>String(e.id)===id);
+ const event=legacyBerlinId(id)?null:records.find(e=>String(e.id)===id);
  // Community records load after official records. Avoid a premature "not found".
- if(!event&&!communityReady&&!loadFailed)return;
+ if(!event&&!legacyBerlinId(id)&&!communityReady&&!loadFailed)return;
  if(event){
   const metadata=[
    detailField(T("detail.date"),formatDate(event.date)),
@@ -380,7 +381,7 @@ function renderDetail(){
   const license=event.license?'<p class="small">'+esc(T("detail.license"))+': '+esc(event.license)+'</p>':"";
   const venueCaveat=officialVenueCaveat(event)?'<p class="small">'+esc(officialVenueCaveat(event))+'</p>':'';
   holder.innerHTML='<span class="topic-badge topic-'+topicSlug(event.title)+'">'+esc(localTopic(event.title))+'</span><h2 id="eventDetailTitle">'+esc(event.title)+'</h2>'+statusPills(event)+'<div class="event-detail-grid">'+metadata+'</div>'+venueCaveat+'<p class="small">'+esc(T("calendar.source"))+': '+esc(event.source||T("calendar.officialSource"))+'</p>'+license+updates+news+newsSearch+communityExtra(event)+'<p class="small">'+esc(T("detail.note"))+'</p><div class="event-detail-actions">'+(source?'<a href="'+esc(source)+'" target="_blank" rel="noopener noreferrer">'+esc(T("detail.source"))+'</a>':"")+'<button id="eventShare" type="button">'+esc(T("detail.share"))+'</button><button id="eventBack" type="button">'+esc(T("detail.back"))+'</button></div>';
- }else holder.innerHTML='<h2 id="eventDetailTitle">'+esc(T("detail.title"))+'</h2><p>'+esc(T("detail.missing"))+'</p><div class="event-detail-actions"><button id="eventBack" type="button">'+esc(T("detail.back"))+'</button></div>';
+ }else holder.innerHTML='<h2 id="eventDetailTitle">'+esc(T("detail.title"))+'</h2><p>'+esc(T(legacyBerlinId(id)?"detail.legacyBerlin":"detail.missing"))+'</p><div class="event-detail-actions"><button id="eventBack" type="button">'+esc(T("detail.back"))+'</button></div>';
  overlay.hidden=false;document.body?.classList?.add("detail-open");
  const back=document.getElementById("eventBack");if(back)back.onclick=closeDetail;
  const share=document.getElementById("eventShare");
@@ -456,4 +457,4 @@ fetch("/data/demos-events.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).
  }
  records.sort((a,b)=>a.date.localeCompare(b.date)||(a.start||"").localeCompare(b.start||"")||a.id.localeCompare(b.id));
  communityCount=appended;communityReady=true;updateCityChoices();render();renderFeatured();renderSourceInfo();renderDetail();notifyMap();if(statusSnapshot)applyUpdateMetadata();
-}).catch(err=>console.warn("Optional Demos data unavailable",err)).finally(()=>{communityReady=true;renderDetail()});renderSourceInfo();render();renderFeatured();fetch("/data/news-matches.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(n=>{if(n&&n.matches&&typeof n.matches==="object"){articleMatches=n.matches;renderFeatured();renderDetail()}}).catch(()=>{})}).catch(error=>{loadFailed=true;render();renderFeatured();renderSourceInfo();renderDetail();console.warn("Could not load official event data",error)});})();
+}).catch(err=>console.warn("Optional Demos data unavailable",err)).finally(()=>{communityReady=true;renderDetail()});renderSourceInfo();render();renderFeatured();fetch("/data/news-matches.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(n=>{if(n&&n.matches&&typeof n.matches==="object"){articleMatches=Object.fromEntries(Object.entries(n.matches).filter(([id])=>!legacyBerlinId(id)));renderFeatured();renderDetail()}}).catch(()=>{})}).catch(error=>{loadFailed=true;render();renderFeatured();renderSourceInfo();renderDetail();console.warn("Could not load official event data",error)});})();

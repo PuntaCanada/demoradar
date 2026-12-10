@@ -1,4 +1,6 @@
 import {mkdir,readFile,writeFile} from "node:fs/promises";
+import {reconcileBerlin} from "./berlin-identity.mjs";
+const IDENTITIES="data/berlin-identities.json";
 const SOURCE="https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=";
 const target="data/events.json";
 const STATUS="data/berlin-source.json";
@@ -33,12 +35,27 @@ if(usable.length===0||usable.length<payload.index.length*0.9){
  if(Array.isArray(old?.events)&&old.events.length){console.warn("Berlin format drift: preserving last verified events");process.exit(0)}
  throw Error("Berlin official JSON schema drift without usable existing events");
 }
-const events=usable.map(item=>({id:"berlin-"+String(item.id),country:"DE",state:"Berlin",city:"Berlin",date:parseDate(item.datum),start:String(item.von||""),end:String(item.bis||""),title:String(item.thema||"").replace(/\s+/g," ").trim(),postal_code:String(item.plz||""),location:String(item.strasse_nr||"").replace(/\s+/g," ").trim(),route:String(item.aufzugsstrecke||"").replace(/\s+/g," ").trim(),source:"Polizei Berlin – Versammlungsbehörde",source_url:SOURCE,source_status:"behördlich angezeigt"})).filter(e=>e.date&&e.title);
-if(events.length===0)throw Error("No valid dated items");
+const incoming=usable.map(item=>({id:"",country:"DE",state:"Berlin",city:"Berlin",date:parseDate(item.datum),start:String(item.von||""),end:String(item.bis||""),title:String(item.thema||"").replace(/\s+/g," ").trim(),postal_code:String(item.plz||""),location:String(item.strasse_nr||"").replace(/\s+/g," ").trim(),route:String(item.aufzugsstrecke||"").replace(/\s+/g," ").trim(),source:"Polizei Berlin – Versammlungsbehörde",source_url:SOURCE,source_status:"behördlich angezeigt"})).filter(e=>e.date&&e.title);
+if(incoming.length===0)throw Error("No valid dated items");
+let old;try{old=JSON.parse(await readFile(target,"utf8"))}catch(error){if(error.code!=="ENOENT")throw error}
+let registry={version:1,identities:{}};
+let events;
+try{
+ try{registry=JSON.parse(await readFile(IDENTITIES,"utf8"))}catch(error){if(error.code!=="ENOENT")throw error}
+ if(registry.version!==1||!registry.identities||typeof registry.identities!=="object"||Array.isArray(registry.identities))throw Error("Invalid Berlin identity registry");
+ const previous=(old?.events||[]).filter(e=>String(e.id||"").startsWith("berlin-"));
+ if(previous.some(e=>String(e.id).startsWith("berlin-v2-")&&!Object.hasOwn(registry.identities,e.id)))throw Error("Missing stable Berlin identity history");
+ const prior=JSON.stringify(registry);
+ events=reconcileBerlin(previous,incoming,registry.identities);
+ if(prior!==JSON.stringify(registry)){await mkdir("data",{recursive:true});await writeFile(IDENTITIES,JSON.stringify(registry)+"\n")}
+}catch(error){
+ await report("unavailable",null,"Berlin identity reconciliation: "+error);
+ if(Array.isArray(old?.events)&&old.events.length){console.warn("Berlin identity error; preserving verified events:",String(error));process.exit(0)}
+ throw error
+}
 await report("ok",events.length);
 events.sort((a,b)=>a.date.localeCompare(b.date)||a.start.localeCompare(b.start)||a.id.localeCompare(b.id));
-let old;try{old=JSON.parse(await readFile(target,"utf8"))}catch{}
-const previousOther=(old?.events||[]).filter(e=>e.country==="DE"&&e.state!=="Berlin");
+const previousOther=(old?.events||[]).filter(e=>e.country==="DE"&&!String(e.id||"").startsWith("berlin-"));
 const combined=[...events,...previousOther].sort((a,b)=>a.date.localeCompare(b.date)||a.start.localeCompare(b.start)||a.id.localeCompare(b.id));
 const snapshot={source_url:SOURCE,source_name:"Polizei Berlin – Versammlungsbehörde",license_note:"Lizenzbedingungen der Originalquelle prüfen; keine CC-Freigabe behaupten",updated_at:new Date().toISOString(),count:combined.length,events:combined};
 if(old&&JSON.stringify(old.events)===JSON.stringify(combined)){console.log("No changes");process.exit(0)}

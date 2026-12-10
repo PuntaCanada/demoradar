@@ -57,6 +57,8 @@ on:
       - 'data/rostock-source.json'
       - 'scripts/test-rostock-source.py'
       - 'scripts/test-berlin-feed.mjs'
+      - 'scripts/berlin-identity.mjs'
+      - 'scripts/test-berlin-identity.mjs'
       - 'scripts/test-dresden-archive.py'
       - 'scripts/test-jena-archive.py'
       - 'data/leipzig-police-source.json'
@@ -152,6 +154,7 @@ jobs:
           node scripts/check-source-admission.mjs
           node scripts/test-rejected-candidates.mjs
           node scripts/test-berlin-feed.mjs
+          node scripts/test-berlin-identity.mjs
           python3 scripts/test-rostock-source.py
           python3 scripts/test-dresden-archive.py
           python3 scripts/test-jena-archive.py

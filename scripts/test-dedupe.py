@@ -19,6 +19,14 @@ class TestDedup(unittest.TestCase):
  def test_different_time_remains(self):
   x,_=d([entry("a"),entry("b",start="18:00")])
   self.assertEqual(len(x),2)
+ def test_distinct_berlin_id_never_merged(self):
+  a=entry("berlin-v2-"+"a"*32,city="Berlin")
+  b=entry("berlin-v2-"+"b"*32,city="Berlin")
+  x,_=d([a,b]);self.assertEqual(len(x),2)
+ def test_stable_berlin_id_wins_cross_source(self):
+  a=entry("berlin-v2-"+"a"*32,city="Berlin")
+  b=entry("other",city="Berlin");b["organizer"]="Example"
+  x,_=d([b,a]);self.assertEqual([e["id"] for e in x],[a["id"]])
  def test_similar_but_not_same_title_remains(self):
   x,_=d([entry("a"),entry("b",title="Mahnwache für Frieden und Demokratie")])
   self.assertEqual(len(x),2)

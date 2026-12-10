@@ -93,7 +93,7 @@ function buildTodayPages(){
  const unique=new Map();
  for(const e of official.events.filter(e=>safeRecord(e,current))){
   const norm=value=>String(value||"").normalize("NFKC").toLocaleLowerCase("de").replace(/\s+/g," ").trim();
-  const key=[e.date,e.city,e.start||"",e.title].map(norm).join("|");
+  const key=/^berlin-v2-[0-9a-f]{32}$/.test(e.id)?e.id:[e.date,e.city,e.start||"",e.title].map(norm).join("|");
   if(!unique.has(key))unique.set(key,e);
  }
  const items=selectTodayEntries([...unique.values()],60);

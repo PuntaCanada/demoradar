@@ -19,6 +19,8 @@ assert.ok(!html.includes("Frankfurt"));
 assert.ok(!html.includes("2026-11-22"));
 assert.ok(!html.includes("application/ld+json"));
 assert.ok(!html.includes("all.json"));
+const stableParallel=render([{...base,id:"berlin-v2-"+"a".repeat(32)},{...base,id:"berlin-v2-"+"b".repeat(32),location:"Another venue"}],day);
+assert.ok(stableParallel.includes("2 unterschiedliche kommende Quelleneinträge"));
 const unsafe=render([{...base,source_url:"javascript:alert(1)"}],day);
 assert.ok(unsafe.includes("Amtliche Quelle"));
 assert.ok(!unsafe.includes("javascript:"));

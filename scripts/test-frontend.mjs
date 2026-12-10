@@ -15,9 +15,9 @@ const berlinPage="https://www.berlin.de/polizei/service/versammlungsbehoerde/ver
 const dresdenPage="https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php";
 const demosPage="https://demonstrations.org/en/data";
 const official=[
- {id:"berlin-1",country:"DE",state:"Berlin",city:"Berlin",date:today,start:"12:00",title:"Kundgebung für Frieden",location:"Alexanderplatz",source:"Berlin",source_url:berlinPage+"index.php/index/all.json?q="},
+ {id:"berlin-v2-00000000000000000000000000000001",country:"DE",state:"Berlin",city:"Berlin",date:today,start:"12:00",title:"Kundgebung für Frieden",location:"Alexanderplatz",source:"Berlin",source_url:berlinPage+"index.php/index/all.json?q="},
  {id:"dresden-1",country:"DE",state:"Sachsen",city:"Dresden",date:today,start:"16:00",title:"Mahnwache für Demokratie",location:"Altmarkt",source:"Dresden",source_url:"https://www.dresden.de/data_ext/versammlungsuebersicht/Versammlungen.json"},
- {id:"berlin-2",country:"DE",state:"Berlin",city:"Berlin",date:tomorrow,start:"14:00",title:"Klimastreik am Rathaus",location:"Rathaus",source:"Berlin",source_url:berlinPage+"index.php/index/all.json?q="}
+ {id:"berlin-v2-00000000000000000000000000000002",country:"DE",state:"Berlin",city:"Berlin",date:tomorrow,start:"14:00",title:"Klimastreik am Rathaus",location:"Rathaus",source:"Berlin",source_url:berlinPage+"index.php/index/all.json?q="}
 ];
 const community=[
  {id:"demos-1",country:"DE",state:"",city:"Dresden",date:today,start:"18:00",title:"Mahnwache für Demokratie",location:"Altmarkt",source:"Demos Berlin e.V.",source_url:"https://api.demonstrations.org/v1/event/1"},
@@ -29,12 +29,12 @@ const dataMap={
  "/data/source-status.json":{sources:[{city:"Dresden",status:"ok"}]},
  "/data/news-matches.json":{matches:{}},
  "/data/stream-discoveries.json":{version:1,candidates:[{
-  event_id:"berlin-1",reviewed:false,auto_match:true,status:"recording",channel:"Testkanal",
+  event_id:"berlin-v2-00000000000000000000000000000001",reviewed:false,auto_match:true,status:"recording",channel:"Testkanal",
   title:"Demo Berlin Frieden <img src=x onerror=alert(1)>",url:"https://www.youtube.com/watch?v=TEST123",
   checked_at:new Date().toISOString()
  }]}
 };
-async function mount(path,{failed=false,withReviewed=false,detail=false,historical=false,previewFixture=false}={}){
+async function mount(path,{failed=false,withReviewed=false,detail=false,legacyDetail=false,historical=false,previewFixture=false}={}){
  const all=new Map();
  function el(id){
   if(all.has(id))return all.get(id);
@@ -63,11 +63,11 @@ async function mount(path,{failed=false,withReviewed=false,detail=false,historic
   addEventListener(event,cb){this.listeners[event]=cb},
   dispatchEvent(event){this.listeners[event.type]?.(event)}
  };
- const location={pathname:path,search:detail?"?event=berlin-1":"",hash:"#demo-kalender",assigned:null,assign(url){this.assigned=url}};
+ const location={pathname:path,search:legacyDetail?"?event=berlin-1":detail?"?event=berlin-v2-00000000000000000000000000000001":"",hash:"#demo-kalender",assigned:null,assign(url){this.assigned=url}};
  const window={location};
  const localStorage={getItem(){return null},setItem(){}};
  const reviewed={streams:[{
- event_id:"berlin-1",reviewed:true,evidence_url:"https://www.youtube.com/watch?v=LIVE123",
+ event_id:"berlin-v2-00000000000000000000000000000001",reviewed:true,evidence_url:"https://www.youtube.com/watch?v=LIVE123",
  url:"https://www.youtube.com/watch?v=LIVE123",channel:"Geprüfter Kanal",
  valid_until:new Date(Date.now()+86400000).toISOString(),live_status:"live",
  live_checked_at:new Date().toISOString(),
@@ -76,7 +76,7 @@ async function mount(path,{failed=false,withReviewed=false,detail=false,historic
  const fetch=url=>failed&&url==="/data/events.json"?Promise.reject(new Error("network failure")):Promise.resolve({
  ok:(withReviewed&&url==="/data/live-streams.json")||dataMap[url]!==undefined,
  status:(withReviewed&&url==="/data/live-streams.json")||dataMap[url]!==undefined?200:404,
- json:async()=>structuredClone(previewFixture&&url==="/data/events.json"?{events:[...official,{id:"berlin-74",country:"DE",state:"Berlin",city:"Berlin",date:today,start:"15:00",end:"17:00",title:"Sichere KI",location:"Johannisstr.",source:"Berlin",source_url:berlinPage},...Array.from({length:5},(_,i)=>({id:"preview-"+i,country:"DE",state:"Berlin",city:"Berlin",date:today,start:"11:00",title:"Testveranstaltung "+i,location:"Testplatz",source:"Berlin",source_url:berlinPage}))],updated_at:new Date().toISOString()}:previewFixture&&url==="/data/demos-events.json"?{license:"CC BY-SA 4.0",events:[...community,{id:"demos-65021",country:"DE",city:"Berlin",date:today,start:"15:00",end:"17:00",title:"Sichere KI",location:"Johannisstr."}]}:historical&&url==="/data/events.json"?{events:[...official,{id:"police-frankfurt-archive-1",country:"DE",state:"Hessen",city:"Frankfurt am Main",date:"2026-11-14",start:"12:30",title:"Gen Z regelt",location:"Hauptwache",source:"Polizeipräsidium Frankfurt am Main",source_url:"https://www.presseportal.de/blaulicht/pm/4970/6390267"}],updated_at:new Date().toISOString()}:withReviewed&&url==="/data/live-streams.json"?reviewed:dataMap[url])
+ json:async()=>structuredClone(legacyDetail&&url==="/data/events.json"?{events:[{...official[0],id:"berlin-1",title:"WRONG LEGACY EVENT"},...official],updated_at:new Date().toISOString()}:previewFixture&&url==="/data/events.json"?{events:[...official,{id:"berlin-v2-00000000000000000000000000000074",country:"DE",state:"Berlin",city:"Berlin",date:today,start:"15:00",end:"17:00",title:"Sichere KI",location:"Johannisstr.",source:"Berlin",source_url:berlinPage},...Array.from({length:5},(_,i)=>({id:"preview-"+i,country:"DE",state:"Berlin",city:"Berlin",date:today,start:"11:00",title:"Testveranstaltung "+i,location:"Testplatz",source:"Berlin",source_url:berlinPage}))],updated_at:new Date().toISOString()}:previewFixture&&url==="/data/demos-events.json"?{license:"CC BY-SA 4.0",events:[...community,{id:"demos-65021",country:"DE",city:"Berlin",date:today,start:"15:00",end:"17:00",title:"Sichere KI",location:"Johannisstr."}]}:historical&&url==="/data/events.json"?{events:[...official,{id:"police-frankfurt-archive-1",country:"DE",state:"Hessen",city:"Frankfurt am Main",date:"2026-11-14",start:"12:30",title:"Gen Z regelt",location:"Hauptwache",source:"Polizeipräsidium Frankfurt am Main",source_url:"https://www.presseportal.de/blaulicht/pm/4970/6390267"}],updated_at:new Date().toISOString()}:withReviewed&&url==="/data/live-streams.json"?reviewed:dataMap[url])
  });
  const Option=class{constructor(text,value){this.text=text;this.value=value}};
  const ctx={window,document:doc,location,navigator:{language:path.startsWith("/en/")?"en-GB":"de-DE"},localStorage,Option,fetch,Date,Intl,URL,URLSearchParams,console,CustomEvent:class{constructor(type,config){this.type=type;this.detail=config?.detail}}};
@@ -169,6 +169,14 @@ for(const path of ["/","/en/"]){
  assert.equal(el("todayCount").textContent,path==="/en/"?"Preview: 6 of 9 listings":"Auswahl: 6 von 9 Meldungen");
  el("search").value="Sichere KI";el("search").fire("input");
  assert.equal(el("todayCount").textContent,path==="/en/"?"1 listings":"1 Meldungen");
- assert.ok(el("list").innerHTML.includes("berlin-74"));
+ assert.ok(el("list").innerHTML.includes("berlin-v2-00000000000000000000000000000074"));
  assert.ok(!el("list").innerHTML.includes("demos-65021"));
 }
+
+for(const path of ["/","/en/"]){
+ const stale=await mount(path,{legacyDetail:true});
+ const rendered=stale.el("eventDetailContent").innerHTML;
+ assert.ok(rendered.includes(path==="/en/"?"older Berlin link is ambiguous":"ältere Berlin-Link ist nicht eindeutig"));
+ assert.ok(!rendered.includes("WRONG LEGACY EVENT"));
+}
+console.log("Legacy Berlin direct links rejected in both languages even with stale data");

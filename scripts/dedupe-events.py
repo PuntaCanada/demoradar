@@ -9,22 +9,27 @@ def norm(s):
  return re.sub(r"[^a-z0-9]+"," ",s).strip()
 def dedupe(events):
  seen={}; removed=[]
+ def stable(e):return bool(re.fullmatch(r"berlin-v2-[0-9a-f]{32}",str(e.get("id",""))))
+ def compatible(a,b):
+  if stable(a) and stable(b) and a["id"]!=b["id"]:return False
+  for field in ("location","route","end"):
+   x,y=norm(a.get(field)),norm(b.get(field))
+   if x and y and x!=y:return False
+  return True
  for e in events:
-  # Topic alone is not enough: require same city, date, title, start time,
-  # and (when both exist) same location. Distinct parallel rallies survive.
   key=(norm(e.get("city")),e.get("date"),norm(e.get("title")),e.get("start",""))
   if not all(key[:3]):continue
-  original=seen.get(key)
-  if original is None:seen[key]=e;continue
-  place_a=norm(original.get("location"))
-  place_b=norm(e.get("location"))
-  if place_a and place_b and place_a!=place_b:continue
-  # Prefer city/authority source, preserve all additional origin links.
-  priority=lambda x:(int("behörd" in x.get("source_status","").lower()),int(bool(x.get("location"))),int(bool(x.get("organizer"))),int(bool(x.get("route"))))
+  bucket=seen.setdefault(key,[])
+  matches=[original for original in bucket if compatible(original,e)]
+  if len(matches)!=1:
+   bucket.append(e);continue
+  original=matches[0]
+  # Retain the persistent official Berlin ID if a second source duplicates it.
+  priority=lambda x:(int(stable(x)),int("behörd" in x.get("source_status","").lower()),int(bool(x.get("location"))),int(bool(x.get("organizer"))),int(bool(x.get("route"))))
   winner,loser=(e,original) if priority(e)>priority(original) else (original,e)
   origins=list(dict.fromkeys([winner.get("source_url",""),loser.get("source_url","")]+winner.get("additional_sources",[])+loser.get("additional_sources",[])))
   winner["additional_sources"]=[u for u in origins if u and u!=winner.get("source_url")]
-  if winner is e:seen[key]=e
+  if winner is e:bucket[bucket.index(original)]=e
   removed.append(loser["id"])
  return [e for e in events if e["id"] not in removed],removed
 

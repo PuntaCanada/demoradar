@@ -47,8 +47,8 @@ def changes(before,now):
  for eid,e in before.items():old_index.setdefault(key(e),[]).append(eid)
  for eid,e in now.items():new_index.setdefault(key(e),[]).append(eid)
  for eid,cur in now.items():
-  old=before.get(eid)
-  if old is None:
+  old=before.get(eid) if not eid.startswith("berlin-") or re.fullmatch(r"berlin-v2-[0-9a-f]{32}",eid) else None
+  if old is None and not eid.startswith("berlin-"):
    k=key(cur)
    if len(old_index.get(k,[]))==1 and len(new_index.get(k,[]))==1:
     old=before[old_index[k][0]]

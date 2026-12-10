@@ -33,7 +33,8 @@ for(const scenario of ["success","network","http","invalid","empty","schema","mi
   if(scenario==="success"){
    assert.equal(check.status,"ok");
    assert.equal(check.count,1);
-   assert.ok(file.events.some(e=>e.id==="berlin-valid-1"));
+   assert.ok(file.events.some(e=>/^berlin-v2-[0-9a-f]{32}$/.test(e.id)));
+   assert.equal(Object.keys(JSON.parse(readFileSync(join(folder,"data/berlin-identities.json"),"utf8")).identities).length,1);
   }else{
    assert.equal(check.status,"unavailable",scenario);
    assert.deepEqual(file,previous,scenario+": cached real events must not be overwritten");

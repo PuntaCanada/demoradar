@@ -31,6 +31,12 @@ class Changes(unittest.TestCase):
   old={k:{**e} for k in ("a","b")}
   new={"c":{**e,"start":"14:00"}}
   self.assertEqual(tracker["changes"](old,new),[])
+ def test_legacy_and_distinct_berlin_ids_not_reassociated(self):
+  date=(dt.datetime.now(dt.timezone.utc).date()+dt.timedelta(days=1)).isoformat()
+  a={"city":"Berlin","date":date,"title":"Test","start":"10:00"}
+  b={**a,"start":"11:00"}
+  self.assertEqual(tracker["changes"]({"berlin-1":a},{"berlin-1":b}),[])
+  self.assertEqual(tracker["changes"]({"berlin-v2-"+"a"*32:a},{"berlin-v2-"+"b"*32:b}),[])
  def test_missing_entry_not_cancelled(self):
   date=(dt.datetime.now(dt.timezone.utc).date()+dt.timedelta(days=1)).isoformat()
   before={"gone":{"date":date,"city":"Berlin","title":"Protest","start":"13:00"}}

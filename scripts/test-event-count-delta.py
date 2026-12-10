@@ -22,6 +22,11 @@ class Test(unittest.TestCase):
   self.assertEqual(report["delta"],0)
   self.assertEqual(report["removed_from_dataset_count"],1)
   self.assertEqual(report["added_to_dataset_count"],1)
+ def test_stable_event_edit_not_addition_or_removal(self):
+  before=M["snapshot"]([{"id":"berlin-v2-"+"a"*32,"date":"2026-12-11","start":"10:00"}])
+  after=M["snapshot"]([{"id":"berlin-v2-"+"a"*32,"date":"2026-12-11","start":"11:00"}])
+  report=M["compare"](before,after,"2026-12-09")
+  self.assertEqual((report["changed_event_count"],report["added_to_dataset_count"],report["removed_from_dataset_count"]),(1,0,0))
  def test_duplicate_ids_rejected(self):
   with self.assertRaisesRegex(ValueError,"Duplicate event"):
    M["snapshot"]([{"id":"a"},{"id":"a"}])

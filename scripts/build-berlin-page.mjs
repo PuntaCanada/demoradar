@@ -20,7 +20,7 @@ export function render(events,day){
  if(!datePattern.test(day))throw Error("Invalid Berlin date");
  const unique=new Map();
  for(const e of events.filter(e=>eligible(e,day))){
-  const key=[e.date,e.city,e.start||"",e.title].map(s=>String(s).normalize("NFKC").toLocaleLowerCase("de-DE").trim()).join("|");
+  const key=/^berlin-v2-[0-9a-f]{32}$/.test(e.id)?e.id:[e.date,e.city,e.start||"",e.title].map(s=>String(s).normalize("NFKC").toLocaleLowerCase("de-DE").trim()).join("|");
   if(!unique.has(key))unique.set(key,e);
  }
  const rows=[...unique.values()].sort((a,b)=>a.date.localeCompare(b.date)||String(a.start||"").localeCompare(String(b.start||""))||a.title.localeCompare(b.title,"de"));
