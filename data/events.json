@@ -2,8 +2,8 @@
   "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
   "source_name": "Polizei Berlin – Versammlungsbehörde",
   "license_note": "Lizenzbedingungen der Originalquelle prüfen; keine CC-Freigabe behaupten",
-  "updated_at": "2026-12-09T11:42:32.587Z",
-  "count": 1259,
+  "updated_at": "2026-12-10T03:21:23.146Z",
+  "count": 1313,
   "events": [
     {
       "id": "police-frankfurt-archive-f2561a6477cb26e0",
@@ -1115,199 +1115,6 @@
       "source_status": "behördlich veröffentlicht"
     },
     {
-      "id": "berlin-v2-6d7468fdcf51b41c4d2fba7125e50ea3",
-      "country": "DE",
-      "state": "Berlin",
-      "city": "Berlin",
-      "date": "2026-12-08",
-      "start": "00:00",
-      "end": "23:59",
-      "title": "Sitzstreik und Mahnwache für Menschenrechte im Iran, sowie für eine Neubewertung der diplomatischen Beziehungen (vom 02.10. bis 30.12.2026 - täglich)",
-      "postal_code": "10557",
-      "location": "Platz der Republik 1",
-      "route": "",
-      "source": "Polizei Berlin – Versammlungsbehörde",
-      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt"
-    },
-    {
-      "id": "berlin-v2-da5c67612e08eca5f5c24ed66caf1602",
-      "country": "DE",
-      "state": "Berlin",
-      "city": "Berlin",
-      "date": "2026-12-08",
-      "start": "08:00",
-      "end": "16:00",
-      "title": "Solidarische Prozessbegleitung",
-      "postal_code": "10559",
-      "location": "Turmstr. 91",
-      "route": "",
-      "source": "Polizei Berlin – Versammlungsbehörde",
-      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt"
-    },
-    {
-      "id": "berlin-v2-4197943002d92650a489f4de34f8fe1d",
-      "country": "DE",
-      "state": "Berlin",
-      "city": "Berlin",
-      "date": "2026-12-08",
-      "start": "10:00",
-      "end": "20:00",
-      "title": "Empty Beds – Mahnwache mit Installation für die von Russland verschleppten ukrainischen Kinder. Aufruf an Entscheidungsträger*innen, sich für ihre Rückkehr einzusetzen (vom 03.12. bis 11.12.2026 - täglich)",
-      "postal_code": "10117",
-      "location": "Unter den Linden 63",
-      "route": "",
-      "source": "Polizei Berlin – Versammlungsbehörde",
-      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt"
-    },
-    {
-      "id": "berlin-v2-b86509d02b8e869931abb390f6303c96",
-      "country": "DE",
-      "state": "Berlin",
-      "city": "Berlin",
-      "date": "2026-12-08",
-      "start": "10:30",
-      "end": "13:00",
-      "title": "Die Verfolgung von FALUN DAFA / FALUN-GONG Praktizierenden in China beenden, Gerechtigkeit und Wiedergutmachung für alle von der KP Verfolgte (vom 01.01. bis 31.12.2026 - jeweils Mo., Di., Mi., Do., Fr., Sa., So.)",
-      "postal_code": "10179",
-      "location": "Jannowitzbrücke",
-      "route": "",
-      "source": "Polizei Berlin – Versammlungsbehörde",
-      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt"
-    },
-    {
-      "id": "berlin-v2-ca6572f12bf1bb65304b4760895a7e20",
-      "country": "DE",
-      "state": "Berlin",
-      "city": "Berlin",
-      "date": "2026-12-08",
-      "start": "11:00",
-      "end": "15:00",
-      "title": "Nein zur Hinrichtung im Iran, insbesondere der Todesstrafen gegen junge Menschen / Gedenken an die hingerichteten jungen Menschen („Tempel der Hinrichtungen“) (vom 01.10. bis 25.12.2026 - jeweils Mo., Di., Mi., Do., Fr., Sa., So.)",
-      "postal_code": "14195",
-      "location": "Podbielskiallee 67",
-      "route": "",
-      "source": "Polizei Berlin – Versammlungsbehörde",
-      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt"
-    },
-    {
-      "id": "berlin-v2-3be81c68b12867063e8877932f9a2ec9",
-      "country": "DE",
-      "state": "Berlin",
-      "city": "Berlin",
-      "date": "2026-12-08",
-      "start": "11:30",
-      "end": "13:30",
-      "title": "Für den Frieden in der Welt und das Ende aller Kriege - Frieden schaffen ohne Waffen -",
-      "postal_code": "10178",
-      "location": "Alexanderplatz 1",
-      "route": "",
-      "source": "Polizei Berlin – Versammlungsbehörde",
-      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt"
-    },
-    {
-      "id": "berlin-v2-8501592f0aa28270fd2f6215cffc3506",
-      "country": "DE",
-      "state": "Berlin",
-      "city": "Berlin",
-      "date": "2026-12-08",
-      "start": "13:00",
-      "end": "17:00",
-      "title": "Falun Dafa ist gut! – Wahrhaftigkeit, Güte, Nachsicht sind gut! Stoppt die Verfolgung von Falun Gong in China durch die bösartige Kommunistische Partei Chinas! Stoppt den staatlich organisierten Organraub an Falun- Gong-Praktiziere- nden! Tuidang – Schnell austreten aus allen Organisationen der KP-Chinas! (vom 07.11. bis 28.12.2026 - jeweils Mo.,Di.,Mi.,Do.,Fr.,Sa.)",
-      "postal_code": "12435",
-      "location": "S-Bhf. Treptower Park",
-      "route": "",
-      "source": "Polizei Berlin – Versammlungsbehörde",
-      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt"
-    },
-    {
-      "id": "berlin-v2-3df966d4c797043adabdea56a930eff4",
-      "country": "DE",
-      "state": "Berlin",
-      "city": "Berlin",
-      "date": "2026-12-08",
-      "start": "17:00",
-      "end": "18:00",
-      "title": "Licht an, Hass aus!",
-      "postal_code": "10117",
-      "location": "",
-      "route": "Marienstr./Luisenstr",
-      "source": "Polizei Berlin – Versammlungsbehörde",
-      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt"
-    },
-    {
-      "id": "berlin-v2-9ab6fa4bf514cc440d6e5c67f1b53e94",
-      "country": "DE",
-      "state": "Berlin",
-      "city": "Berlin",
-      "date": "2026-12-08",
-      "start": "17:00",
-      "end": "18:00",
-      "title": "Freiheit für Alparslan Kuytul",
-      "postal_code": "13357",
-      "location": "Badstr.",
-      "route": "",
-      "source": "Polizei Berlin – Versammlungsbehörde",
-      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt"
-    },
-    {
-      "id": "berlin-v2-abf10134d83059eda5caffb962a9c404",
-      "country": "DE",
-      "state": "Berlin",
-      "city": "Berlin",
-      "date": "2026-12-08",
-      "start": "17:00",
-      "end": "18:30",
-      "title": "Demonstration OMAS GEGEN RECHTS Süd/West gegen Querdenker, Verschwörungstheoretiker und rechte Populisten auf dem Mittelstreifen der Schlossstraße",
-      "postal_code": "12163",
-      "location": "Schloßstr.",
-      "route": "",
-      "source": "Polizei Berlin – Versammlungsbehörde",
-      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
-    },
-    {
-      "id": "berlin-v2-dc4119b2297efd1df3bcb4bf19b35682",
-      "country": "DE",
-      "state": "Berlin",
-      "city": "Berlin",
-      "date": "2026-12-08",
-      "start": "17:00",
-      "end": "18:00",
-      "title": "Verkehrsberuhigung im Stephankiez",
-      "postal_code": "",
-      "location": "",
-      "route": "Stephanplatz (AK) - Stendaler Str. - Rathenower Str. - Stephanstr. - Stephanplatz (EK)",
-      "source": "Polizei Berlin – Versammlungsbehörde",
-      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt"
-    },
-    {
-      "id": "berlin-v2-f98e4043fe6fd404c2fd0c22d89886a7",
-      "country": "DE",
-      "state": "Berlin",
-      "city": "Berlin",
-      "date": "2026-12-08",
-      "start": "17:00",
-      "end": "18:30",
-      "title": "Menschen mit Schildern stehen wegen der aktuellen Lage, der Gesundheitsdiktatur, der Berichterstattungen der Medien, der Kriegstreiberei, der Politik, der Verfolgung Unschuldiger, der Korruption der unkontrollierten Migration und der NGO´s ... (vom 06.01. bis 29.12.2026 - jeweils Di.)",
-      "postal_code": "12163",
-      "location": "Schloßstr. 90",
-      "route": "Mittelstreifen zwischen den Hausnummern 90- 96",
-      "source": "Polizei Berlin – Versammlungsbehörde",
-      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt"
-    },
-    {
       "id": "dresden-1d9ab93d5a17f3b5",
       "country": "DE",
       "state": "Sachsen",
@@ -1325,102 +1132,6 @@
       "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
       "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
       "source_status": "behördlich veröffentlicht"
-    },
-    {
-      "id": "berlin-v2-214bd9ebb83b6ba7c0409ebf1c341a1f",
-      "country": "DE",
-      "state": "Berlin",
-      "city": "Berlin",
-      "date": "2026-12-08",
-      "start": "17:30",
-      "end": "19:00",
-      "title": "Haltung zeigen, Demokratie schützen - Reinickendorf steht an der Seite eines bunten Magdeburgs",
-      "postal_code": "13465",
-      "location": "Zeltinger Platz 17",
-      "route": "",
-      "source": "Polizei Berlin – Versammlungsbehörde",
-      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt"
-    },
-    {
-      "id": "berlin-v2-848679d9e4de013026af84d80d3db5fc",
-      "country": "DE",
-      "state": "Berlin",
-      "city": "Berlin",
-      "date": "2026-12-08",
-      "start": "17:30",
-      "end": "18:30",
-      "title": "Versammlung für Frieden und Toleranz - Chanukka",
-      "postal_code": "10243",
-      "location": "Frankfurter Tor 5",
-      "route": "",
-      "source": "Polizei Berlin – Versammlungsbehörde",
-      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt"
-    },
-    {
-      "id": "berlin-v2-ba5ed98c1ea9192d59efaa802d758c8d",
-      "country": "DE",
-      "state": "Berlin",
-      "city": "Berlin",
-      "date": "2026-12-08",
-      "start": "17:30",
-      "end": "19:00",
-      "title": "Chanukka Zermonie am Hermann-Ehlers-Platz",
-      "postal_code": "12165",
-      "location": "Hermann-Ehlers-Platz",
-      "route": "",
-      "source": "Polizei Berlin – Versammlungsbehörde",
-      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt"
-    },
-    {
-      "id": "berlin-v2-5c6e6d1e6017fd92a1f49c6a220119ee",
-      "country": "DE",
-      "state": "Berlin",
-      "city": "Berlin",
-      "date": "2026-12-08",
-      "start": "18:00",
-      "end": "19:30",
-      "title": "Spontanversammlung: Ministerpräsidentenwahl",
-      "postal_code": "10785",
-      "location": "Klingelhöferstr. 8",
-      "route": "AP: Landesvertretung Sachsen Anhalt.......- EP: -Klingelhöflerstr.",
-      "source": "Polizei Berlin – Versammlungsbehörde",
-      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt"
-    },
-    {
-      "id": "berlin-v2-17a05fb50c095eaed2f7870c554ced84",
-      "country": "DE",
-      "state": "Berlin",
-      "city": "Berlin",
-      "date": "2026-12-08",
-      "start": "18:40",
-      "end": "19:15",
-      "title": "Wir pfeifen auf Stuttgart 21 (vom 13.01. bis 22.12.2026 - jeweils Di.)",
-      "postal_code": "10785",
-      "location": "Potsdamer Platz",
-      "route": "",
-      "source": "Polizei Berlin – Versammlungsbehörde",
-      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt"
-    },
-    {
-      "id": "berlin-v2-487ff9dd7ebe3dc9f795c504267e6d42",
-      "country": "DE",
-      "state": "Berlin",
-      "city": "Berlin",
-      "date": "2026-12-08",
-      "start": "19:00",
-      "end": "20:30",
-      "title": "Solidarität mit den Menschen in Sachsen Anhalt!",
-      "postal_code": "10785",
-      "location": "Klingelhöferstr. 8",
-      "route": "",
-      "source": "Polizei Berlin – Versammlungsbehörde",
-      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-8f8500195b5fcc8e10543e732f2c7a48",
@@ -1663,6 +1374,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-c885179c7934e8ffe7467410f782ee95",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2026-12-09",
+      "start": "17:30",
+      "end": "20:00",
+      "title": "Veganismus/Tierrechte",
+      "postal_code": "10178",
+      "location": "Alexanderplatz 1",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-ee209cefc97ed83b783e584c0d250ef0",
       "country": "DE",
       "state": "Berlin",
@@ -1780,7 +1507,7 @@
       "state": "Berlin",
       "city": "Berlin",
       "date": "2026-12-10",
-      "start": "10:00",
+      "start": "10:30",
       "end": "17:00",
       "title": "Keine Diskriminierung: Gemeinsames Sorgerecht auch für nichteheliche Väter",
       "postal_code": "10117",
@@ -1903,6 +1630,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-b4c547b1554b12e7597531ab0d484a53",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2026-12-10",
+      "start": "15:00",
+      "end": "18:00",
+      "title": "Öffentlicher Dialog für die Werte der FDGO – Gemeinsam für das Grundgesetz am Internationalen Tag der Menschenrechte eintreten",
+      "postal_code": "10117",
+      "location": "Pariser Platz 1",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-38723c8496bfa25feec6eae005473cb7",
       "country": "DE",
       "state": "Berlin",
@@ -1913,6 +1656,22 @@
       "title": "Friedliche und freundliche Unterstützung des Nachbarschaftsdialogs. Entgegenwirken von Spaltung und Diskriminierung jeder Art, durch Förderung von friedlicher Kommunikation miteinander, Gleichberechtigung und fundiertem Verständnis für alle Mitmenschen. (vom 08.01. bis 31.12.2026 - jeweils Do.)",
       "postal_code": "10627",
       "location": "Wilmersdorfer Str.",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-a0cdc3186cdb2cd1e03d23457b0e4693",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2026-12-10",
+      "start": "16:00",
+      "end": "17:30",
+      "title": "Kundgebung aus Anlass der Wahl der Bezirksstadträt*inn- en. Wir rufen die Bezirksverordneten auf, ihr Stimmrecht wahrzunehmen, keine AfD-Kandidaten zu wählen und damit eine klare antifaschistische Haltung einzunehmen. Wir stehen für Demokratie, Toleranz und Antifaschismus. Unsere Solidarität gehört den Menschen in Sachsen-Anhalt, die für Vielfalt und Einhaltung der Menschenrechte einstehen.",
+      "postal_code": "12435",
+      "location": "Neue Krugallee 4",
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
@@ -2010,6 +1769,22 @@
       "source_status": "behördlich veröffentlicht"
     },
     {
+      "id": "berlin-v2-ed6378ba5d97f9fa85af042655f37f94",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2026-12-10",
+      "start": "18:30",
+      "end": "23:30",
+      "title": "Gegen Relativierung des Hamas-Terrors, antisemitische Narrative und israel-dämonisierende Hetze durch Francesca Albanese im Kino Babylon.",
+      "postal_code": "10178",
+      "location": "Rosa-Luxemburg-Str. 30",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-dfdc497388d3a113c2ee12681c07e984",
       "country": "DE",
       "state": "Berlin",
@@ -2053,6 +1828,22 @@
       "postal_code": "",
       "location": "",
       "route": "Neumannstr. Ecke Kissingenstraße (AK) - Neumannstr. (in südlicher Richtung) - Neumannstr. Ecke Arnold-Zweig- Str. (ZK) - Neumannstr. (in südlicher Richtung) - Eschengraben (südlicher Arm!) - Eschengraben 56 (EK)",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-5f2cb81649fedb23e23600350c003735",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2026-12-11",
+      "start": "09:00",
+      "end": "11:00",
+      "title": "Streikdemo der Charité-Beschäftigten",
+      "postal_code": "10117",
+      "location": "",
+      "route": "Luisenstr. 64 (AK - auf dem Platz vor dem Bettenhochaus der Charité) - Luisenstr. - auf das Gelände der Charité Bonhoefferweg - Virchowweg - Virchowweg 6 (EK - vor dem CCO)",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
@@ -2138,6 +1929,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-601ce523be1709d3adfe70640ada48f1",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2026-12-11",
+      "start": "12:30",
+      "end": "17:00",
+      "title": "Menschenrechtslage im Iran – Protest gegen Hinrichtungen im Iran",
+      "postal_code": "14199",
+      "location": "Berkaer Str. 1",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-9bc327cc2a8fcaf90c03c758fc27a01c",
       "country": "DE",
       "state": "Berlin",
@@ -2190,7 +1997,7 @@
       "source_status": "behördlich veröffentlicht"
     },
     {
-      "id": "berlin-v2-34348a8ea2b869cee42a1a1d43132bf1",
+      "id": "berlin-v2-558badc6a75c1f3f3aa6ffeefbb8c4b2",
       "country": "DE",
       "state": "Berlin",
       "city": "Berlin",
@@ -2199,7 +2006,7 @@
       "end": "19:00",
       "title": "Für freien Kulturaustausch und die Freiheit der Kunst – für Begegnung über politische Grenzen hinweg",
       "postal_code": "10117",
-      "location": "Friedrichstr. 176",
+      "location": "Taubenstr. 39",
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
@@ -2254,6 +2061,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-2b2cc9bdcbcbeba72a00e4afca7f3252",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2026-12-11",
+      "start": "17:00",
+      "end": "21:00",
+      "title": "Versammlung mit politischen und Sozialen Hintergrund. Zur Erinnerung und Klarstellung der christlichen Werte. Der Weg zur Ewigkeit welche nur durch Jesus Christus kommt.",
+      "postal_code": "12627",
+      "location": "Fritz-Lang-Platz 1",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-902a975df7b0d181365560316dc19bad",
       "country": "DE",
       "state": "Berlin",
@@ -2280,6 +2103,22 @@
       "title": "Stoppt den Handel mit Pelz, Kein Handel mit Tierkörperteilen",
       "postal_code": "10719",
       "location": "Kurfürstendamm 200",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-a49306d7d99a76b0850cbd73fe49b0fb",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2026-12-11",
+      "start": "17:10",
+      "end": "17:50",
+      "title": "Wir stehen ein für die Freiheit den christlichen Glauben zu verkünden und ausleben zu dürfen. Dabei ermutigen wir zur Nächstenliebe, Frieden und gegenseitiger Unterstützung",
+      "postal_code": "13051",
+      "location": "Prerower Platz 1",
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
@@ -2350,25 +2189,6 @@
       "route": "",
       "organizer": "",
       "registered_participants": "500",
-      "event_status": "angemeldet",
-      "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
-      "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
-      "source_status": "behördlich veröffentlicht"
-    },
-    {
-      "id": "dresden-e24b35a8e6005692",
-      "country": "DE",
-      "state": "Sachsen",
-      "city": "Dresden",
-      "date": "2026-12-12",
-      "start": "",
-      "end": "",
-      "title": "Tiere raus aus dem Zirkus",
-      "location": "",
-      "postal_code": "",
-      "route": "",
-      "organizer": "",
-      "registered_participants": "50",
       "event_status": "angemeldet",
       "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
       "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
@@ -2650,6 +2470,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-d23d770ed74019cc3bd3de288b5efec4",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2026-12-12",
+      "start": "13:00",
+      "end": "16:00",
+      "title": "Hoffnung in konfliktreichen Zeit: Ist es möglich, Hoffnung und Lösungspunkte für die Konflikte in unserer Gesellschaft zu finden?",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "dresden-59a424c172949921",
       "country": "DE",
       "state": "Sachsen",
@@ -2856,6 +2692,41 @@
       "postal_code": "10999",
       "location": "Adalbertstr. 2",
       "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "dresden-0e784f559be9b276",
+      "country": "DE",
+      "state": "Sachsen",
+      "city": "Dresden",
+      "date": "2026-12-12",
+      "start": "16:30",
+      "end": "19:00",
+      "title": "Tiere raus aus dem Zirkus",
+      "location": "Washingtonstraße",
+      "postal_code": "",
+      "route": "",
+      "organizer": "",
+      "registered_participants": "50",
+      "event_status": "beschieden",
+      "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
+      "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
+      "source_status": "behördlich veröffentlicht"
+    },
+    {
+      "id": "berlin-v2-26f0e0fef6b8b9b33da09b5c210927f5",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2026-12-12",
+      "start": "18:00",
+      "end": "22:00",
+      "title": "Flood the System.",
+      "postal_code": "13086",
+      "location": "",
+      "route": "Senefelderplatz - Schönhauser Allee, Torstr. - Rosa-Luxemburg-Str. - Memhardtstr. - Alexanderstr. - Karl-Marx-Allee - Strausberger Platz",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
@@ -3309,7 +3180,7 @@
       "source_status": "behördlich angezeigt"
     },
     {
-      "id": "berlin-v2-b4246c10d3b24f6ba1c6fe022fd83419",
+      "id": "berlin-v2-bee5aa20a04a34786dadf4e83227ea6d",
       "country": "DE",
       "state": "Berlin",
       "city": "Berlin",
@@ -3319,7 +3190,7 @@
       "title": "TEGEL steht AUF - für die bedingungslose Einhaltung aller Grundrechte, - für sofortigen Waffenstillstand und Diplomatie statt Waffenlieferungen und Kriegstreiberei, - für das Grundrecht auf Barzahlung und das Recht auf ein analoges Leben, - für die Bewahrung des Mittelstands vor Zerschlagung und Deindustriealisierung, - für eine Politik frei von Lobbyismus und Korruption, - für die vollständige und unabhängige Aufarbeitung der Corona-Maßnahmen - Für echte Mitbestimmung der Bevölkerung und eine rechtlich konsequente Politikerhaftung (vom 19.10.2026 bis 29.03.2027 - jeweils Mo.)",
       "postal_code": "",
       "location": "",
-      "route": "Alt- Tegel 2 (Am Schinkelbrunnen) (wöche- ntlich wechselnde Aufzugsstrecken)",
+      "route": "Alt-Tegel 2 (am Schinkelbrunnen AK) - Alt-Tegel - Medebacher Weg - Am Tegeler Hafen - Berliner Straße - Gorkistr (Fußgängerzone) - Buddestr - Grußdorfstr - Berliner Straße - Brunowstr - Buddestr - Schlieperstr - Berliner Straße (bis Veitstr) - (zurück) Berliner Straße - Alt-Tegel 2 (am Schinkelbrunnen EK)",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
@@ -3479,6 +3350,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-6a735799f05e8040e46544a8c373b6b3",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2026-12-15",
+      "start": "11:00",
+      "end": "17:00",
+      "title": "Habersaathstraße Bleibt! Kein Abriss! Häuser denen die sie brauchen!",
+      "postal_code": "10179",
+      "location": "Littenstr. 12",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-93ad9d93e1e240024017276a18e8db1e",
       "country": "DE",
       "state": "Berlin",
@@ -3505,22 +3392,6 @@
       "title": "Internationales Jahr der Weidelandschaften und des Hirtentums - Forderungen an die Politik",
       "postal_code": "10557",
       "location": "Platz der Republik 1",
-      "route": "",
-      "source": "Polizei Berlin – Versammlungsbehörde",
-      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt"
-    },
-    {
-      "id": "berlin-v2-7372a7915cd8c774be9a0eb3162833a1",
-      "country": "DE",
-      "state": "Berlin",
-      "city": "Berlin",
-      "date": "2026-12-15",
-      "start": "12:00",
-      "end": "16:00",
-      "title": "Habersaathstraße Bleibt! Kein Abriss! Häuser denen die sie brauchen!",
-      "postal_code": "10179",
-      "location": "Littenstr. 12",
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
@@ -3787,6 +3658,38 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-8ecafe51ba612979701b1b397fc19730",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2026-12-16",
+      "start": "16:00",
+      "end": "17:00",
+      "title": "Wahlen für Demokratie",
+      "postal_code": "12043",
+      "location": "Karl-Marx-Str. 83",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-f2ed7401422452bd8100a8ee6b4e09a4",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2026-12-16",
+      "start": "16:30",
+      "end": "17:30",
+      "title": "Protest gegen die Schließung von Sportstätten (z.B. Robert- Havemann-Gymnas- ium) wegen Personalmangel.",
+      "postal_code": "10405",
+      "location": "Fröbelstr. 16",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "dresden-013a7f8dc29672be",
       "country": "DE",
       "state": "Sachsen",
@@ -3873,8 +3776,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-ce5f93dea905b97f94b7785317db80d2",
@@ -4197,6 +4099,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-fed4c496c6e855cce8a517ca421fc540",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2026-12-18",
+      "start": "13:00",
+      "end": "16:00",
+      "title": "Hoffnung in konfliktreichen Zeit: Ist es möglich, Hoffnung und Lösungspunkte für die Konflikte in unserer Gesellschaft zu finden?",
+      "postal_code": "13357",
+      "location": "Hanne-Sobek-Platz",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-59100087c093a3ef88afed4ec34d9f18",
       "country": "DE",
       "state": "Berlin",
@@ -4255,6 +4173,38 @@
       "title": "Solidarisch gegen Antisemitismus. Mahnwache zum Schutz jüdischen Lebens. (vom 30.10.2026 bis 26.03.2027 - jeweils Fr.)",
       "postal_code": "10999",
       "location": "Fraenkelufer 10",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-741aea0a6969db507a756a33d5e2fee9",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2026-12-18",
+      "start": "18:00",
+      "end": "20:00",
+      "title": "Bässe-statt-Kettensägen-X- mas-BaumRave auf der Torstraße - Demo für den Erhalt unserer Bäume – mit feurigen politischen Reden und heißer Weihnachtsstimmung",
+      "postal_code": "10119",
+      "location": "Torstr.",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-f3a70805f20624371c5693dd9e99028d",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "end": "20:00",
+      "title": "Eine Stehdemonstration von etwa 30 Personen aus Solidarität mit den Bühnenarbeitern der 36 Stage XL GmbH in ihrem Kampf für bessere und sicherere Arbeitsbedingungen. Das Konzert in der Uber Eats Music Hall an diesem Abend (No Angels) wird von Mitarbeitern der 36 Stage XL aufgebaut, und das Ziel der Demonstration ist es, den Veranstaltungsort und dessen Publikum auf den andauernden Arbeitskonflikt aufmerksam zu machen.",
+      "postal_code": "10243",
+      "location": "Uber-Platz",
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
@@ -4571,6 +4521,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-7b16de4f6ed72317fdfe6c829a213e54",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2026-12-19",
+      "start": "14:00",
+      "end": "14:30",
+      "title": "Mahnwache für eine im Berliner Straßenverkehr getötete 63jährige Fußgängerin https://www.berlin.de/pol- izei/polizeimeldungen/202- 6/pressemitteilung.174814- 5.php",
+      "postal_code": "12587",
+      "location": "Jastrower Weg",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-b61169c4bac213b7c2c33ecd91658355",
       "country": "DE",
       "state": "Berlin",
@@ -4677,6 +4643,22 @@
       "title": "Bedeutung von christlichen Werten und Grundrechten für unsere Gesellschaft“",
       "postal_code": "10178",
       "location": "Alexanderplatz",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-3ad2ac77787e650801de149d8a4295f6",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2026-12-19",
+      "start": "16:15",
+      "end": "16:45",
+      "title": "Mahnwache für eine im Berliner Straßenverkehr getötete 70jährige Fußgängerin https://www- .berlin.de/polizei/polize- imeldungen/2026/pressemit- teilung.1744427.php",
+      "postal_code": "10367",
+      "location": "Weißenseer Weg",
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
@@ -5094,22 +5076,6 @@
       "postal_code": "",
       "location": "",
       "route": "John-F.-Kennedy-Platz (Rathaus Schöneberg) - Belziger Str. - Heinrich-Lassen-Park - Hauptstr. - Akazienstr. - Apostel-Paulus-Kirche (ZK) - Goltzstr. - Winterfeldplatz - Maaßenstr. (ZK) - Nollendorfplatz - Winterfeldplatz",
-      "source": "Polizei Berlin – Versammlungsbehörde",
-      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt"
-    },
-    {
-      "id": "berlin-v2-eb08cc08cfdeaf15c09851d15a0d41e5",
-      "country": "DE",
-      "state": "Berlin",
-      "city": "Berlin",
-      "date": "2026-12-21",
-      "start": "18:00",
-      "end": "20:30",
-      "title": "TEGEL steht AUF - für die bedingungslose Einhaltung aller Grundrechte, - für sofortigen Waffenstillstand und Diplomatie statt Waffenlieferungen und Kriegstreiberei, - für das Grundrecht auf Barzahlung und das Recht auf ein analoges Leben, - für die Bewahrung des Mittelstands vor Zerschlagung und Deindustriealisierung, - für eine Politik frei von Lobbyismus und Korruption, - für die vollständige und unabhängige Aufarbeitung der Corona-Maßnahmen - Für echte Mitbestimmung der Bevölkerung und eine rechtlich konsequente Politikerhaftung (vom 19.10.2026 bis 29.03.2027 - jeweils Mo.)",
-      "postal_code": "",
-      "location": "",
-      "route": "Alt- Tegel 2 (Am Schinkelbrunnen) (wöche- ntlich wechselnde Aufzugsstrecken)",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
@@ -6132,22 +6098,6 @@
       "source_status": "behördlich angezeigt"
     },
     {
-      "id": "berlin-v2-7c89661a795374875c36c032edca8950",
-      "country": "DE",
-      "state": "Berlin",
-      "city": "Berlin",
-      "date": "2026-12-28",
-      "start": "18:00",
-      "end": "20:30",
-      "title": "TEGEL steht AUF - für die bedingungslose Einhaltung aller Grundrechte, - für sofortigen Waffenstillstand und Diplomatie statt Waffenlieferungen und Kriegstreiberei, - für das Grundrecht auf Barzahlung und das Recht auf ein analoges Leben, - für die Bewahrung des Mittelstands vor Zerschlagung und Deindustriealisierung, - für eine Politik frei von Lobbyismus und Korruption, - für die vollständige und unabhängige Aufarbeitung der Corona-Maßnahmen - Für echte Mitbestimmung der Bevölkerung und eine rechtlich konsequente Politikerhaftung (vom 19.10.2026 bis 29.03.2027 - jeweils Mo.)",
-      "postal_code": "",
-      "location": "",
-      "route": "Alt- Tegel 2 (Am Schinkelbrunnen) (wöche- ntlich wechselnde Aufzugsstrecken)",
-      "source": "Polizei Berlin – Versammlungsbehörde",
-      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt"
-    },
-    {
       "id": "berlin-v2-d65e6e6e15ee58af1a9e0af11b6331a9",
       "country": "DE",
       "state": "Berlin",
@@ -6641,6 +6591,22 @@
       "title": "Nein zu Hinrichtungen im Iran – Solidarität mit dem Aufstand der iranischen Bevölkerung und Gedenken an die unschuldig getöteten Menschen, insbesondere an die jungen Opfer. (vom 01.01. bis 28.02.2027 - jeweils Mo., Di., Mi., Do., Fr., Sa., So.)",
       "postal_code": "14195",
       "location": "Podbielskiallee 67",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-17938a685b8ea1580f99b82bc5662c1a",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-01-03",
+      "start": "15:00",
+      "end": "16:30",
+      "title": "Mahnwache gegen die Baumfällungen in der Torstraße - Baumfällstopp jetzt",
+      "postal_code": "10115",
+      "location": "Torstr.",
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
@@ -7335,6 +7301,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-8b71ffdf93ddc3c64770f6d60d732eda",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-01-10",
+      "start": "14:00",
+      "end": "15:00",
+      "title": "Aufbäumen2027-Demonstration als Tannenbaum-Flashmob auf der Stadtglatze Gendarmenmarkt der Berliner Umweltverbände und Nachbarschaftsinitiativen zum Erhalt unsere Bäume und dem Neupflanzen als Hitzeschutz",
+      "postal_code": "10117",
+      "location": "Gendarmenmarkt",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-27ee4335927e05bebd82d17d1ea82ec0",
       "country": "DE",
       "state": "Berlin",
@@ -7703,6 +7685,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-12fffea1c8555c0eafb5f371eb72e2a4",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-01-15",
+      "start": "16:00",
+      "end": "17:00",
+      "title": "Schluss mit Sanktionen gegen Journalisten",
+      "postal_code": "10117",
+      "location": "Pariser Platz",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-f3f589e05381631c3b1bc46e4446fcf0",
       "country": "DE",
       "state": "Berlin",
@@ -7831,6 +7829,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-41659b3aa3fcc5c1c830c6e5c5dad53a",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-01-16",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-bf36f634a294d475660c461f0afa824a",
       "country": "DE",
       "state": "Berlin",
@@ -7860,8 +7874,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-22576c71c5f47d9198dd0986c1ae3736",
@@ -8344,6 +8357,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-a3c1a38e8c4b1b690a89fc48616993be",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-01-23",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-ac6873988fdfb30806c154f25c97ff9b",
       "country": "DE",
       "state": "Berlin",
@@ -8373,8 +8402,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-ecffff396a78dce65674606d00b1f44f",
@@ -8793,6 +8821,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-22298bf5351acd6908c51a280a9d3556",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-01-30",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-c61cd357aaf4610828322a00313ab336",
       "country": "DE",
       "state": "Berlin",
@@ -8806,8 +8850,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-d54db09d6a08a3336a9fa4da53149113",
@@ -9194,6 +9237,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-7fa0c4dfcca488bd1678d6423fb589c2",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-02-05",
+      "start": "16:00",
+      "end": "17:00",
+      "title": "Schluss mit Sanktionen gegen Journalisten",
+      "postal_code": "10117",
+      "location": "Pariser Platz",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-4955500c955339d5c8aca8cc95874838",
       "country": "DE",
       "state": "Berlin",
@@ -9325,6 +9384,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-48849fe905c0a28a7ddc600fbc8945cc",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-02-06",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-79753e2eb1eb090a6a8f3f64a98f1f91",
       "country": "DE",
       "state": "Berlin",
@@ -9354,8 +9429,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-92af8e531829790af0b62c3a06dd497f",
@@ -9942,8 +10016,23 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-7957479e14fcd943aff65f57ca1137d6",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-02-13",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-a2780cd799bb34ba4d5517ddaf2ef20d",
@@ -10314,6 +10403,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-553106e1c4341ef93bc56ddab1584479",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-02-19",
+      "start": "16:00",
+      "end": "17:00",
+      "title": "Schluss mit Sanktionen gegen Journalisten",
+      "postal_code": "10117",
+      "location": "Pariser Platz",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-4be9716b953d75bd373c288947239439",
       "country": "DE",
       "state": "Berlin",
@@ -10407,8 +10512,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-be7d54d0ae8f95a28f10a466800339c5",
@@ -10421,6 +10525,22 @@
       "title": "Falun Dafa ist gut! – Wahrhaftigkeit, Barmherzigkeit, Nachsicht sind gut! Stoppt die Verfolgung von Falun Gong in China durch die bösartige Kommunistische Partei Chinas! Stoppt den staatlich organisierten Organraub an Falun Gong-Praktizierenden! Tuidang – Schnell austreten aus allen Organisationen der KP-Chinas! (vom 01.01. bis 31.12.2027 - jeweils Mo., Di., Mi., Do., Fr., Sa., So.)",
       "postal_code": "10179",
       "location": "Jannowitzbrücke",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-da5321e75ae17f2ce6ef843b8c817ce8",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-02-20",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
@@ -10808,8 +10928,23 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-c93547ea246e6ec6d23ce62da61d1ab3",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-02-27",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-a86c8606186118e7c64cdfbdb6721a94",
@@ -11052,6 +11187,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-882bde600519dd02a1ed00ba1135a321",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-03-05",
+      "start": "16:00",
+      "end": "17:00",
+      "title": "Schluss mit Sanktionen gegen Journalisten",
+      "postal_code": "10117",
+      "location": "Pariser Platz",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-a21e2dc5c8a3f1c38b80f947ef9cb171",
       "country": "DE",
       "state": "Berlin",
@@ -11161,8 +11312,23 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-dfa214c18d83d2a08d2397dd09e45f57",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-03-06",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-9a2a514f807fbb995853d85c48b3caa3",
@@ -11421,6 +11587,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-232387f68e9149ce4ed32724d0412305",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-03-13",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-d2d41ac622260487ed4f74b771b491a5",
       "country": "DE",
       "state": "Berlin",
@@ -11434,8 +11616,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-f43ec742880aab472fd20d8d6f10b6f0",
@@ -11678,6 +11859,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-bd1cfd08f7fb83b3d788352fd35264ca",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-03-19",
+      "start": "16:00",
+      "end": "17:00",
+      "title": "Schluss mit Sanktionen gegen Journalisten",
+      "postal_code": "10117",
+      "location": "Pariser Platz",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-bb4d022a1cb857a786c54f006efe5810",
       "country": "DE",
       "state": "Berlin",
@@ -11710,6 +11907,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-7867aafd5d97ba770bac4fc7b7eefbaf",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-03-20",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-916039e39a479b0d458cfcba67ebeb13",
       "country": "DE",
       "state": "Berlin",
@@ -11723,8 +11936,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-9a505e3bd3467cdb7c1fd251ec6b28ca",
@@ -11964,8 +12176,23 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-d92bc9c7d9562c7f28725dbd234c32fc",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-03-27",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-338ffe66b53b4d98b2b0639978dc8ef4",
@@ -12208,6 +12435,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-2079eaad598b45bd33f47e0c0646aa77",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-04-03",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-7c9335a1c15a48c53cbdb14e831902b2",
       "country": "DE",
       "state": "Berlin",
@@ -12237,8 +12480,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-66b58089bb87c18154866fc0d8505089",
@@ -12430,8 +12672,23 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-6778c77f43258e4fc1a05c89861351b3",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-04-10",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-c26972023510d27144e72cf191c4f6d6",
@@ -12671,8 +12928,23 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-7896a17c79989eb5d652fa976c77b3e8",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-04-17",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-b040bc5a5fe9298a6629f82d0835c0c5",
@@ -12867,6 +13139,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-36d6d678a295f1255ec5827165450eba",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-04-24",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-423379cff7e3b4e63b8be29739ed09e2",
       "country": "DE",
       "state": "Berlin",
@@ -12880,8 +13168,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-7962369e117adf3c18b6a7948159c26f",
@@ -13108,6 +13395,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-b132f9a818d0eeb322eb5a02fa867766",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-05-01",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-c1359f3baff650d31851c36353379983",
       "country": "DE",
       "state": "Berlin",
@@ -13137,8 +13440,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-ae8671a55c6fcc4a216cfd084314ceb5",
@@ -13522,8 +13824,23 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-f78d5c3e6956432ec59f1c0953369f8f",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-05-08",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-8575ff130a1ad745ed5d6f4c3f13912f",
@@ -13811,8 +14128,23 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-4d1e753d1567cc162efeb9f7ac330c19",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-05-15",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-a4c2e167cd83da89434b97d0da84bbbc",
@@ -14052,8 +14384,23 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-d50ac54fc88f48c9ca8ae7483352035b",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-05-22",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-3df871b070c387cca2e6f09132bece0e",
@@ -14229,8 +14576,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-8758d5cd234dda537c6076df02135c59",
@@ -14243,6 +14589,22 @@
       "title": "Falun Dafa ist gut! – Wahrhaftigkeit, Barmherzigkeit, Nachsicht sind gut! Stoppt die Verfolgung von Falun Gong in China durch die bösartige Kommunistische Partei Chinas! Stoppt den staatlich organisierten Organraub an Falun Gong-Praktizierenden! Tuidang – Schnell austreten aus allen Organisationen der KP-Chinas! (vom 01.01. bis 31.12.2027 - jeweils Mo., Di., Mi., Do., Fr., Sa., So.)",
       "postal_code": "10179",
       "location": "Jannowitzbrücke",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-fe4e6ca21746ab8dcfaa960075698254",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-05-29",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
@@ -14473,6 +14835,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-1a49d2d2381ce34cc86b1c2d3afce4ef",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-06-05",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-bc1184b6bf91c8bd46332e635a918f53",
       "country": "DE",
       "state": "Berlin",
@@ -14486,8 +14864,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-5396d93cdd63e3b44e5140fa2d7dc510",
@@ -14666,6 +15043,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-06b5b733561efc7f2c014133d5770dd3",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-06-12",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-437927822c08d5c619a9df27f1c4366f",
       "country": "DE",
       "state": "Berlin",
@@ -14679,8 +15072,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-c511df748f96ad88d5bea273b3a34df6",
@@ -14923,6 +15315,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-42931795372c96af23103ae9368597fc",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-06-19",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-f7dd67f6408dc5897732230606df65a8",
       "country": "DE",
       "state": "Berlin",
@@ -14936,8 +15344,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-fd39caada96e51c959547b14f7099021",
@@ -15100,6 +15507,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-86c3a57fd552f60a7048b589134f3916",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-06-26",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-c2f5755ed8a1683fbec128312a64a1f6",
       "country": "DE",
       "state": "Berlin",
@@ -15113,8 +15536,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-dc2d12e04126a9ca453b4e6d91061053",
@@ -15338,8 +15760,23 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-b8289e888b5754324b7a73fb365ba2be",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-07-03",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-d0ad653bfd841d159b5cfe72e390de9b",
@@ -15486,6 +15923,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-369086ef3427063249b591dadf8f4456",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-07-10",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-adfaac7136d7e46a860624a1f786f236",
       "country": "DE",
       "state": "Berlin",
@@ -15499,8 +15952,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-f992a240d7ad0d40ff3b4e5ada0d7013",
@@ -15724,8 +16176,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-6deb6a4ee49d9817054550cc7a78fca8",
@@ -15738,6 +16189,22 @@
       "title": "Falun Dafa ist gut! – Wahrhaftigkeit, Barmherzigkeit, Nachsicht sind gut! Stoppt die Verfolgung von Falun Gong in China durch die bösartige Kommunistische Partei Chinas! Stoppt den staatlich organisierten Organraub an Falun Gong-Praktizierenden! Tuidang – Schnell austreten aus allen Organisationen der KP-Chinas! (vom 01.01. bis 31.12.2027 - jeweils Mo., Di., Mi., Do., Fr., Sa., So.)",
       "postal_code": "10179",
       "location": "Jannowitzbrücke",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-d039158643cb9f5e4533b98c4ec01e9d",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-07-17",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
@@ -15949,8 +16416,23 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-e749fe7ef4fa9f296ab8145307bb37bf",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-07-24",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-af3caccdc82cadf7d8034296b0b4e24b",
@@ -16110,8 +16592,23 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-ff61eef78449bd8fcd838a6495782009",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-07-31",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-e35e171ec1a054aa56f7f0b48e68b268",
@@ -16322,6 +16819,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-0d571c7174d8637de493c9d5c3fe7fa7",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-08-07",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-323b4b3b3000c5e0b226bcff8989d94b",
       "country": "DE",
       "state": "Berlin",
@@ -16335,8 +16848,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-bd08aeeb2e55a899c80fdff760242a02",
@@ -16512,8 +17024,23 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-9af4eb389c7f15155b0c5eece007824b",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-08-14",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-c7eaced0e02e9ea49acc97c6c60d1e1b",
@@ -16785,8 +17312,23 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-dc0fda311bc673be2b9e39564190a50b",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-08-21",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-44cc6bfd9d4630103720f20fa579b261",
@@ -16962,8 +17504,23 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-cb19c3b4cc1252fc0c4798a50cc5c3f2",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-08-28",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-ca309e23661cb28e7aeb2560c1871d36",
@@ -17142,6 +17699,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-bb634466f9041444c8eb2b4d9f5665e7",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-09-04",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-f86733a4ce6c6ba1480fdf1a1745a1c2",
       "country": "DE",
       "state": "Berlin",
@@ -17171,8 +17744,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-5f51b6f5f0886bd72688ddb2f30c2b93",
@@ -17220,8 +17792,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-3538e881abe3cfecfab7992be0e813f2",
@@ -17304,6 +17875,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-044d45e037aea75e2b05d9793cbdac31",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-09-11",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-593a706793849740fbbd18e8b9353314",
       "country": "DE",
       "state": "Berlin",
@@ -17333,8 +17920,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-05d0928c704caface4b9807209762513",
@@ -17561,6 +18147,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-9241db9a93945fff01165fcbdf0bac50",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-09-18",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-dd1a82de83faf42f1c5ddbfa79a83a04",
       "country": "DE",
       "state": "Berlin",
@@ -17574,8 +18176,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-68e7e86693258b5884922dd0ad248650",
@@ -17706,6 +18307,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-76f735599c101c73babf8eea506d6584",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-09-25",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-a8892020b17117656c4e8c900f989670",
       "country": "DE",
       "state": "Berlin",
@@ -17719,8 +18336,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-c7e4fcdb3af289844e3af8324f886569",
@@ -17899,6 +18515,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-5c33a334c1daa00b35e7213187b4a38b",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-10-02",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-9165c1511ab15e3ed0846860288ddb47",
       "country": "DE",
       "state": "Berlin",
@@ -17912,8 +18544,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-5d3030e4b11b8dbbed7e39e7301f911f",
@@ -18041,8 +18672,23 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-c967c1150441161e2e007372bfc72fc4",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-10-09",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-e43e21b4c0747d9ff810acf8175e9d29",
@@ -18205,6 +18851,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-44da863d472f9f6df51b484abd0b0a58",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-10-16",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-ff4b055b1c843f81373cf569f820392c",
       "country": "DE",
       "state": "Berlin",
@@ -18218,8 +18880,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-b3c161eeef6bea8be20cb7e275af1454",
@@ -18334,6 +18995,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-15cf13c76d6e8b7e89c238dc3a0a8498",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-10-23",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-6bf8ef2533552a19ff3e186dc9ded16c",
       "country": "DE",
       "state": "Berlin",
@@ -18347,8 +19024,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-e920276bfd760d074e1d425d13d382d5",
@@ -18476,8 +19152,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-86d5ae6497cd4cdd044426834c452d51",
@@ -18490,6 +19165,22 @@
       "title": "Falun Dafa ist gut! – Wahrhaftigkeit, Barmherzigkeit, Nachsicht sind gut! Stoppt die Verfolgung von Falun Gong in China durch die bösartige Kommunistische Partei Chinas! Stoppt den staatlich organisierten Organraub an Falun Gong-Praktizierenden! Tuidang – Schnell austreten aus allen Organisationen der KP-Chinas! (vom 01.01. bis 31.12.2027 - jeweils Mo., Di., Mi., Do., Fr., Sa., So.)",
       "postal_code": "10179",
       "location": "Jannowitzbrücke",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-eef8f3d279c79815a895cb0289204c0c",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-10-30",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
@@ -18624,6 +19315,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-8bfba34ed1d466d1832a2940eac10184",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-11-06",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-d4da17a41a33819807a6163fc6e23270",
       "country": "DE",
       "state": "Berlin",
@@ -18637,8 +19344,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-f5755fcb712f3dd62ee4d6118e450169",
@@ -18817,6 +19523,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-a63b447fb3df1e2a65fe518afd13e3ee",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-11-13",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-ef7113557b7c7675ce39d762c4338b2e",
       "country": "DE",
       "state": "Berlin",
@@ -18830,8 +19552,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-968b0149579a0cfb78b9e71897125cc5",
@@ -18962,6 +19683,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-3a696c552a13938d346779c9e13fcb00",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-11-20",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-43ac719a9f683f8522247c4e82846ad4",
       "country": "DE",
       "state": "Berlin",
@@ -18975,8 +19712,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-d5255150482c00ee2f672be8f7b321dd",
@@ -19107,6 +19843,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-a7452ec6a2229c8fe02199f4824ad7cb",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-11-27",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-b38bf2ed5b849e29f9cc7dab36a05587",
       "country": "DE",
       "state": "Berlin",
@@ -19120,8 +19872,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-1a95710a1859716164e1cc3904a07065",
@@ -19268,6 +20019,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-28481c7ba698c6f23f55750d5d78dc17",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-12-04",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-53d8bd61efa671e4816358834e3a5f1b",
       "country": "DE",
       "state": "Berlin",
@@ -19281,8 +20048,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-b33965919ac0eb1eddd0b484f6de66d2",
@@ -19410,8 +20176,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-c93bd9f809521a143e910054565e10a4",
@@ -19424,6 +20189,22 @@
       "title": "Falun Dafa ist gut! – Wahrhaftigkeit, Barmherzigkeit, Nachsicht sind gut! Stoppt die Verfolgung von Falun Gong in China durch die bösartige Kommunistische Partei Chinas! Stoppt den staatlich organisierten Organraub an Falun Gong-Praktizierenden! Tuidang – Schnell austreten aus allen Organisationen der KP-Chinas! (vom 01.01. bis 31.12.2027 - jeweils Mo., Di., Mi., Do., Fr., Sa., So.)",
       "postal_code": "10179",
       "location": "Jannowitzbrücke",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-fd9cdb079c6687ffd9417da473b5ff21",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-12-11",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
@@ -19590,6 +20371,22 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "berlin-v2-28752f778cb0789bd334c0cf58785300",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-12-18",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
+    },
+    {
       "id": "berlin-v2-86cfa50c3b5df9351266d9ec7dd5b2d4",
       "country": "DE",
       "state": "Berlin",
@@ -19603,8 +20400,7 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-c741df7f065162ede07faf6f458d981c",
@@ -19732,8 +20528,23 @@
       "route": "",
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-      "source_status": "behördlich angezeigt",
-      "additional_sources": []
+      "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "berlin-v2-eda5bd7fe00e6dead9f78893664643b4",
+      "country": "DE",
+      "state": "Berlin",
+      "city": "Berlin",
+      "date": "2027-12-25",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Ohne JESUS kein Frieden (vom 16.01. bis 31.12.2027 - jeweils Sa.)",
+      "postal_code": "",
+      "location": "",
+      "route": "",
+      "source": "Polizei Berlin – Versammlungsbehörde",
+      "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
+      "source_status": "behördlich angezeigt"
     },
     {
       "id": "berlin-v2-b19f0a73339da1ae2e970c5106e72286",
@@ -20374,16 +21185,6 @@
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
-    }
-  ],
-  "sources": [
-    {
-      "name": "Polizei Berlin",
-      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
-    },
-    {
-      "name": "Stadt Rostock",
-      "url": "https://rathaus.rostock.de/de/versammlungen/343356?r=artikellink"
     }
   ]
 }
