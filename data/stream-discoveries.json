@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T18:12:47.076Z",
+  "updated_at": "2026-12-10T07:37:13.098Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,7 +11,7 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 236,
+    "youtube_streams_seen": 238,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
@@ -20,7 +20,7 @@
       "title": "Rainer Rothfuß AfD stellt sich Marcant \"Sie sind die ungerechteste Partei!\" MP-Wahl Magdeburg8.12.26",
       "url": "https://www.youtube.com/watch?v=0QOu6ivZM8U",
       "date": "2026-12-09T18:00:09Z",
-      "status": "live",
+      "status": "recording",
       "match_count": 0
     },
     {
@@ -116,7 +116,7 @@
       "title": "🔴LIVE: Kiez vor Profit! Berlin wehrt sich gegen Mietenwahn & Verdrängung – Demonstration🏘",
       "url": "https://www.youtube.com/watch?v=sPcWNMLyFRo",
       "date": "2026-12-09T17:09:50Z",
-      "status": "live",
+      "status": "recording",
       "match_count": 1
     },
     {
@@ -137,6 +137,14 @@
     },
     {
       "channel": "Schmidtkes Welt",
+      "title": "Stream am Abend: Siegmund Ministerpräsidentenwahl - Rückblick auf den Wahltag | 09.12.2026",
+      "url": "https://www.youtube.com/watch?v=J65r3ipGY4w",
+      "date": "2026-12-09T19:28:23Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Schmidtkes Welt",
       "title": "Eskalation nach Ulrich Siegmund Wahl - Antifa will Staatskanzlei stürmen | 08.12.2026 Magdeburg",
       "url": "https://www.youtube.com/watch?v=0CwxiiMuR0A",
       "date": "2026-12-08T19:00:21Z",
@@ -148,14 +156,6 @@
       "title": "❗LIVE❗in Magdeburg: Antifa-Proteste gegen Ulrich Siegmund-Wahl | 08.12.2026",
       "url": "https://www.youtube.com/watch?v=2kOC7cv3tfk",
       "date": "2026-12-08T05:48:42Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Schmidtkes Welt",
-      "title": "Linksextremisten zerstören Immelmann-Denkmal in Staufenberg komplett | 07.12.2026",
-      "url": "https://www.youtube.com/watch?v=zDxSMMvVNk0",
-      "date": "2026-12-07T19:15:08Z",
       "status": "recording",
       "match_count": 0
     },
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-09T18:12:47.076Z",
+      "checked_at": "2026-12-10T07:37:13.098Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
@@ -227,6 +227,29 @@
         "mann"
       ],
       "confidence_terms": 4,
+      "reviewed": false,
+      "auto_match": true,
+      "note": "AUTOMATIC CANDIDATE ONLY: unique city, event-day proximity and two distinctive topic terms matched. Verify independently before publishing."
+    },
+    {
+      "platform": "YouTube",
+      "channel": "Eskalabe",
+      "title": "🔴LIVE: Kiez vor Profit! Berlin wehrt sich gegen Mietenwahn & Verdrängung – Demonstration🏘",
+      "url": "https://www.youtube.com/watch?v=sPcWNMLyFRo",
+      "date": "2026-12-09",
+      "published_at": "2026-12-09T20:50:53Z",
+      "broadcast_started_at": "2026-12-09T17:09:50Z",
+      "status": "recording",
+      "checked_at": "2026-12-10T07:37:13.098Z",
+      "evidence_url": "https://www.youtube.com/watch?v=sPcWNMLyFRo",
+      "event_id": "berlin-v2-1361bd535fd980115c784fa0311cf805",
+      "city": "Berlin",
+      "matched_terms": [
+        "kiez",
+        "profit",
+        "sich"
+      ],
+      "confidence_terms": 6,
       "reviewed": false,
       "auto_match": true,
       "note": "AUTOMATIC CANDIDATE ONLY: unique city, event-day proximity and two distinctive topic terms matched. Verify independently before publishing."

@@ -2,10 +2,10 @@
   "version": 1,
   "method": "Read-only diagnostic; only imported, attributable event IDs are counted. Title samples are not evidence of official registration.",
   "window": {
-    "from": "2026-11-09",
-    "to": "2026-12-16"
+    "from": "2026-11-10",
+    "to": "2026-12-17"
   },
-  "event_records": 399,
+  "event_records": 422,
   "diagnostic_video_samples": 24,
   "cities": [
     {
@@ -18,14 +18,14 @@
       "source_status": [
         {
           "type": "official_police_historical_notice",
-          "status": "reachable_archive_only",
+          "status": "transport_unverified",
           "reuse_rights_verified": false
         }
       ]
     },
     {
       "city": "Berlin",
-      "event_count": 299,
+      "event_count": 317,
       "days_with_events": 9,
       "observed_video_title_samples": 4,
       "observed_city_and_date_samples": 3,
@@ -96,7 +96,7 @@
       "source_status": [
         {
           "type": "official_police_historical_notice",
-          "status": "transport_unverified",
+          "status": "reachable_archive_only",
           "reuse_rights_verified": false
         }
       ]
@@ -151,6 +151,21 @@
       "source_status": [
         {
           "type": "official_assembly_authority_guidance",
+          "status": "reachable_monitor_only_not_a_feed",
+          "reuse_rights_verified": false
+        }
+      ]
+    },
+    {
+      "city": "Landsberg am Lech",
+      "event_count": 0,
+      "days_with_events": 0,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
+      "source_count": 1,
+      "source_status": [
+        {
+          "type": "official_assembly_list_html",
           "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         }
@@ -262,15 +277,6 @@
       ]
     },
     {
-      "city": "Bonn",
-      "event_count": 1,
-      "days_with_events": 1,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 0,
-      "source_status": []
-    },
-    {
       "city": "Dortmund",
       "event_count": 1,
       "days_with_events": 1,
@@ -281,21 +287,6 @@
         {
           "type": "official_municipal_publications",
           "status": "reachable_monitor_only_not_a_feed",
-          "reuse_rights_verified": false
-        }
-      ]
-    },
-    {
-      "city": "Landsberg am Lech",
-      "event_count": 1,
-      "days_with_events": 1,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 1,
-      "source_status": [
-        {
-          "type": "official_assembly_list_html",
-          "status": "transport_unverified",
           "reuse_rights_verified": false
         }
       ]
@@ -323,6 +314,21 @@
       "observed_city_and_date_samples": 0,
       "source_count": 0,
       "source_status": []
+    },
+    {
+      "city": "Frankfurt am Main",
+      "event_count": 2,
+      "days_with_events": 1,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
+      "source_count": 1,
+      "source_status": [
+        {
+          "type": "official_city_press",
+          "status": "http_restricted",
+          "reuse_rights_verified": false
+        }
+      ]
     },
     {
       "city": "Leipzig",
@@ -354,19 +360,13 @@
       "source_status": []
     },
     {
-      "city": "Frankfurt am Main",
+      "city": "Bonn",
       "event_count": 3,
-      "days_with_events": 2,
+      "days_with_events": 3,
       "observed_video_title_samples": 0,
       "observed_city_and_date_samples": 0,
-      "source_count": 1,
-      "source_status": [
-        {
-          "type": "official_city_press",
-          "status": "http_restricted",
-          "reuse_rights_verified": false
-        }
-      ]
+      "source_count": 0,
+      "source_status": []
     },
     {
       "city": "Jena",
@@ -376,21 +376,6 @@
       "observed_city_and_date_samples": 0,
       "source_count": 0,
       "source_status": []
-    },
-    {
-      "city": "Weimar",
-      "event_count": 6,
-      "days_with_events": 5,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 1,
-      "source_status": [
-        {
-          "type": "official_assembly_upcoming_html",
-          "status": "reachable_upcoming_list_research_only",
-          "reuse_rights_verified": false
-        }
-      ]
     },
     {
       "city": "Köln",
@@ -403,6 +388,21 @@
         {
           "type": "official_city_traffic_calendar",
           "status": "reachable_parser_configured",
+          "reuse_rights_verified": false
+        }
+      ]
+    },
+    {
+      "city": "Weimar",
+      "event_count": 8,
+      "days_with_events": 7,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
+      "source_count": 1,
+      "source_status": [
+        {
+          "type": "official_assembly_upcoming_html",
+          "status": "reachable_upcoming_list_research_only",
           "reuse_rights_verified": false
         }
       ]
