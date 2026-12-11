@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T07:37:13.098Z",
+  "updated_at": "2026-12-11T00:39:24.723Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,10 +11,18 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 238,
+    "youtube_streams_seen": 234,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
+    {
+      "channel": "Weichreite",
+      "title": "Undercover Antifa! Sturm auf Staatskanzlei Magdeburg 8.12.26 Ulrich Siegmund AfD Ministerpräsident",
+      "url": "https://www.youtube.com/watch?v=JaWLrZx2rk4",
+      "date": "2026-12-10T17:00:06Z",
+      "status": "recording",
+      "match_count": 0
+    },
     {
       "channel": "Weichreite",
       "title": "Rainer Rothfuß AfD stellt sich Marcant \"Sie sind die ungerechteste Partei!\" MP-Wahl Magdeburg8.12.26",
@@ -28,14 +36,6 @@
       "title": "\"GEZ-Schweigegeld\" der Kaiser & \"Nicht das Ende, sondern Anfang\" Luisa Neubauer Magdeburg 8.12.26",
       "url": "https://www.youtube.com/watch?v=HkE43Fp8lMA",
       "date": "2026-12-09T14:00:09Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Weichreite",
-      "title": "Sturm auf Staatskanzlei! Antifa Gegendemo Ministerpräsident Ulrich Siegmund AfD Magdeburg 8.12.26",
-      "url": "https://www.youtube.com/watch?v=6OsGnImcz9Q",
-      "date": "2026-12-08T19:20:18Z",
       "status": "recording",
       "match_count": 0
     },
@@ -65,6 +65,14 @@
     },
     {
       "channel": "AktivistMann",
+      "title": "LIVE: Ulrich Siegmund bei Friedrich Merz",
+      "url": "https://www.youtube.com/watch?v=-LXwW8splWc",
+      "date": "2026-12-10T13:49:55Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "AktivistMann",
       "title": "LIVE: Siegmund ist Chef von Sachsen-Anhalt!",
       "url": "https://www.youtube.com/watch?v=cW0gSarsyFA",
       "date": "2026-12-08T12:47:02Z",
@@ -80,26 +88,10 @@
       "match_count": 0
     },
     {
-      "channel": "AktivistMann",
-      "title": "Live: DIE GROẞE WAHL von Sachsen-Anhalt mit Ulrich Siegmund",
-      "url": "https://www.youtube.com/watch?v=3j7P2FRfoR4",
-      "date": "2026-12-08T05:28:03Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
       "channel": "Weichreite TV Uncut",
-      "title": "🔴LIVE Magdeburg Sachsen-Anhalt & Antifa Gegendemos 9.12.26",
+      "title": "🔴LIVE Magdeburg nach der Veidigung Ministerpräsident Ullrich Siegmund Sachsenanhalt & Antifa 9.12.26",
       "url": "https://www.youtube.com/watch?v=iwrcmGrL6Bk",
       "date": "2026-12-09T16:02:41Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Weichreite TV Uncut",
-      "title": "🔴LIVE Magdeburg Ministerpräsidentenwahl Sachsen-Anhalt & Antifa Gegendemos 8.12.26",
-      "url": "https://www.youtube.com/watch?v=sAB9mrpMq34",
-      "date": "2026-12-08T05:55:57Z",
       "status": "recording",
       "match_count": 0
     },
@@ -108,6 +100,14 @@
       "title": "🔴LIVE Montagsprotest Bitterfeld & Antifa Gegendemos 7.12.26",
       "url": "https://www.youtube.com/watch?v=WkXsINi9pKU",
       "date": "2026-12-07T16:53:11Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Weichreite TV Uncut",
+      "title": "🔴LIVE \"Gegen das Kopftuchverbot in Aserbaidschan!\" Berlin 6.12.26",
+      "url": "https://www.youtube.com/watch?v=V02b9JZ93fA",
+      "date": "2026-12-06T13:27:34Z",
       "status": "recording",
       "match_count": 0
     },
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-10T07:37:13.098Z",
+      "checked_at": "2026-12-11T00:39:24.723Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
@@ -240,7 +240,7 @@
       "published_at": "2026-12-09T20:50:53Z",
       "broadcast_started_at": "2026-12-09T17:09:50Z",
       "status": "recording",
-      "checked_at": "2026-12-10T07:37:13.098Z",
+      "checked_at": "2026-12-11T00:39:24.723Z",
       "evidence_url": "https://www.youtube.com/watch?v=sPcWNMLyFRo",
       "event_id": "berlin-v2-1361bd535fd980115c784fa0311cf805",
       "city": "Berlin",

@@ -2,17 +2,17 @@
   "version": 1,
   "method": "Read-only diagnostic; only imported, attributable event IDs are counted. Title samples are not evidence of official registration.",
   "window": {
-    "from": "2026-11-10",
-    "to": "2026-12-17"
+    "from": "2026-11-11",
+    "to": "2026-12-18"
   },
-  "event_records": 422,
+  "event_records": 452,
   "diagnostic_video_samples": 24,
   "cities": [
     {
       "city": "Magdeburg",
       "event_count": 0,
       "days_with_events": 0,
-      "observed_video_title_samples": 13,
+      "observed_video_title_samples": 12,
       "observed_city_and_date_samples": 0,
       "source_count": 1,
       "source_status": [
@@ -25,9 +25,9 @@
     },
     {
       "city": "Berlin",
-      "event_count": 317,
-      "days_with_events": 9,
-      "observed_video_title_samples": 4,
+      "event_count": 347,
+      "days_with_events": 10,
+      "observed_video_title_samples": 5,
       "observed_city_and_date_samples": 3,
       "source_count": 0,
       "source_status": []
