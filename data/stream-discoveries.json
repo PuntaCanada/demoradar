@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T00:39:24.723Z",
+  "updated_at": "2026-12-11T15:46:05.945Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,10 +11,18 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 234,
+    "youtube_streams_seen": 232,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
+    {
+      "channel": "Weichreite",
+      "title": "Angriffe auf Weichreite! Magdeburg Antifa Gegendemos Wahl Ulrich Siegmund Ministerpräsident 8.12.26",
+      "url": "https://www.youtube.com/watch?v=ynULa0Yp4aE",
+      "date": "2026-12-11T11:00:07Z",
+      "status": "recording",
+      "match_count": 0
+    },
     {
       "channel": "Weichreite",
       "title": "Undercover Antifa! Sturm auf Staatskanzlei Magdeburg 8.12.26 Ulrich Siegmund AfD Ministerpräsident",
@@ -28,14 +36,6 @@
       "title": "Rainer Rothfuß AfD stellt sich Marcant \"Sie sind die ungerechteste Partei!\" MP-Wahl Magdeburg8.12.26",
       "url": "https://www.youtube.com/watch?v=0QOu6ivZM8U",
       "date": "2026-12-09T18:00:09Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Weichreite",
-      "title": "\"GEZ-Schweigegeld\" der Kaiser & \"Nicht das Ende, sondern Anfang\" Luisa Neubauer Magdeburg 8.12.26",
-      "url": "https://www.youtube.com/watch?v=HkE43Fp8lMA",
-      "date": "2026-12-09T14:00:09Z",
       "status": "recording",
       "match_count": 0
     },
@@ -117,7 +117,7 @@
       "url": "https://www.youtube.com/watch?v=sPcWNMLyFRo",
       "date": "2026-12-09T17:09:50Z",
       "status": "recording",
-      "match_count": 1
+      "match_count": 0
     },
     {
       "channel": "Eskalabe",
@@ -185,6 +185,14 @@
     },
     {
       "channel": "DauerwelleDemoReport",
+      "title": "Mahnwache vor der Imam-Ali-Moschee in Frankfurt Rödelheim",
+      "url": "https://www.youtube.com/watch?v=W8JWGREYx8Y",
+      "date": "2026-12-11T12:04:50Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "DauerwelleDemoReport",
       "title": "Livebericht Teil 1 aus Magdeburg zur Wahl des Ministerpräsidenten in Sachsen-Anhalt",
       "url": "https://www.youtube.com/watch?v=DP751jAJoF4",
       "date": "2026-12-08T05:49:29Z",
@@ -196,14 +204,6 @@
       "title": "Livebericht Teil 2 aus Magdeburg zur Wahl des Ministerpräsidenten in Sachsen-Anhalt",
       "url": "https://www.youtube.com/watch?v=d--gAs3DOiU",
       "date": "2026-12-08T10:31:38Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "DauerwelleDemoReport",
-      "title": "Bericht aus Magdeburg am Vorabend der Ministerpräsidentenwahl in Sachsen-Anhalt",
-      "url": "https://www.youtube.com/watch?v=Lt-IS6WFQeo",
-      "date": "2026-12-07T18:55:51Z",
       "status": "recording",
       "match_count": 0
     }
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-11T00:39:24.723Z",
+      "checked_at": "2026-12-11T15:46:05.945Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
@@ -227,29 +227,6 @@
         "mann"
       ],
       "confidence_terms": 4,
-      "reviewed": false,
-      "auto_match": true,
-      "note": "AUTOMATIC CANDIDATE ONLY: unique city, event-day proximity and two distinctive topic terms matched. Verify independently before publishing."
-    },
-    {
-      "platform": "YouTube",
-      "channel": "Eskalabe",
-      "title": "🔴LIVE: Kiez vor Profit! Berlin wehrt sich gegen Mietenwahn & Verdrängung – Demonstration🏘",
-      "url": "https://www.youtube.com/watch?v=sPcWNMLyFRo",
-      "date": "2026-12-09",
-      "published_at": "2026-12-09T20:50:53Z",
-      "broadcast_started_at": "2026-12-09T17:09:50Z",
-      "status": "recording",
-      "checked_at": "2026-12-11T00:39:24.723Z",
-      "evidence_url": "https://www.youtube.com/watch?v=sPcWNMLyFRo",
-      "event_id": "berlin-v2-1361bd535fd980115c784fa0311cf805",
-      "city": "Berlin",
-      "matched_terms": [
-        "kiez",
-        "profit",
-        "sich"
-      ],
-      "confidence_terms": 6,
       "reviewed": false,
       "auto_match": true,
       "note": "AUTOMATIC CANDIDATE ONLY: unique city, event-day proximity and two distinctive topic terms matched. Verify independently before publishing."

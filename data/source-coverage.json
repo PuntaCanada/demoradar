@@ -5,32 +5,47 @@
     "from": "2026-11-11",
     "to": "2026-12-18"
   },
-  "event_records": 452,
+  "event_records": 437,
   "diagnostic_video_samples": 24,
   "cities": [
     {
       "city": "Magdeburg",
       "event_count": 0,
       "days_with_events": 0,
-      "observed_video_title_samples": 12,
+      "observed_video_title_samples": 11,
       "observed_city_and_date_samples": 0,
       "source_count": 1,
       "source_status": [
         {
           "type": "official_police_historical_notice",
-          "status": "transport_unverified",
+          "status": "reachable_archive_only",
           "reuse_rights_verified": false
         }
       ]
     },
     {
       "city": "Berlin",
-      "event_count": 347,
-      "days_with_events": 10,
+      "event_count": 323,
+      "days_with_events": 9,
       "observed_video_title_samples": 5,
-      "observed_city_and_date_samples": 3,
+      "observed_city_and_date_samples": 1,
       "source_count": 0,
       "source_status": []
+    },
+    {
+      "city": "Frankfurt am Main",
+      "event_count": 2,
+      "days_with_events": 1,
+      "observed_video_title_samples": 1,
+      "observed_city_and_date_samples": 0,
+      "source_count": 1,
+      "source_status": [
+        {
+          "type": "official_city_press",
+          "status": "http_restricted",
+          "reuse_rights_verified": false
+        }
+      ]
     },
     {
       "city": "Bielefeld",
@@ -151,21 +166,6 @@
       "source_status": [
         {
           "type": "official_assembly_authority_guidance",
-          "status": "reachable_monitor_only_not_a_feed",
-          "reuse_rights_verified": false
-        }
-      ]
-    },
-    {
-      "city": "Landsberg am Lech",
-      "event_count": 0,
-      "days_with_events": 0,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 1,
-      "source_status": [
-        {
-          "type": "official_assembly_list_html",
           "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         }
@@ -316,16 +316,16 @@
       "source_status": []
     },
     {
-      "city": "Frankfurt am Main",
+      "city": "Landsberg am Lech",
       "event_count": 2,
-      "days_with_events": 1,
+      "days_with_events": 2,
       "observed_video_title_samples": 0,
       "observed_city_and_date_samples": 0,
       "source_count": 1,
       "source_status": [
         {
-          "type": "official_city_press",
-          "status": "http_restricted",
+          "type": "official_assembly_list_html",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         }
       ]
@@ -351,18 +351,18 @@
       ]
     },
     {
-      "city": "Münster",
-      "event_count": 2,
-      "days_with_events": 1,
+      "city": "Bonn",
+      "event_count": 3,
+      "days_with_events": 3,
       "observed_video_title_samples": 0,
       "observed_city_and_date_samples": 0,
       "source_count": 0,
       "source_status": []
     },
     {
-      "city": "Bonn",
+      "city": "Münster",
       "event_count": 3,
-      "days_with_events": 3,
+      "days_with_events": 2,
       "observed_video_title_samples": 0,
       "observed_city_and_date_samples": 0,
       "source_count": 0,
