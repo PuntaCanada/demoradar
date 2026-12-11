@@ -7,10 +7,13 @@ const js=readFileSync("live.js","utf8");
 const i18n=readFileSync("i18n.js","utf8");
 const html=readFileSync("index.html","utf8");
 const english=readFileSync("en/index.html","utf8");
-const iso=(date)=>{const y=date.getFullYear(),m=String(date.getMonth()+1).padStart(2,"0"),d=String(date.getDate()).padStart(2,"0");return y+"-"+m+"-"+d};
-const now=new Date();
-const today=iso(now);
-const tomorrow=iso(new Date(now.getFullYear(),now.getMonth(),now.getDate()+1));
+// Match the calendar and today's highlights in live.js, regardless of the CI host timezone.
+const dateParts=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Berlin",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date());
+const part=type=>dateParts.find(item=>item.type===type).value;
+const today=part("year")+"-"+part("month")+"-"+part("day");
+const nextDay=new Date(today+"T12:00:00Z");
+nextDay.setUTCDate(nextDay.getUTCDate()+1);
+const tomorrow=nextDay.toISOString().slice(0,10);
 const berlinPage="https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/";
 const dresdenPage="https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php";
 const demosPage="https://demonstrations.org/en/data";
@@ -141,9 +144,7 @@ for(const path of ["/","/en/"]){
 for(const path of ["/","/en/"]){
  const {el}=await mount(path,{historical:true});
  el("search").value="Hauptwache";el("search").fire("input");
- const currentMonth=new Date();
- const targetMonth=new Date(2026,10,1);
- const offset=(currentMonth.getFullYear()-targetMonth.getFullYear())*12+currentMonth.getMonth()-targetMonth.getMonth();
+ const offset=(Number(part("year"))-2026)*12+Number(part("month"))-11;
  for(let i=0;i<Math.abs(offset);i++)el(offset>0?"prev":"next").onclick();
  assert.ok(el("calendar").innerHTML.includes('data-date="2026-11-14"'),"Historical Frankfurt date remains navigable");
  assert.ok(el("calendar").innerHTML.includes('event-day-past'),"Historical day visibly classified as past");
