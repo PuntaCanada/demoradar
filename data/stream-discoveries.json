@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T15:46:05.945Z",
+  "updated_at": "2026-12-12T07:55:42.347Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -17,6 +17,14 @@
   "diagnostic_sample": [
     {
       "channel": "Weichreite",
+      "title": "\"Marcant ist ein Liberaler wie du! Hast du keinen Verstand?\" Antifa am Tag danach Magdeburg 9.12.26",
+      "url": "https://www.youtube.com/watch?v=aWbzzQX-N_A",
+      "date": "2026-12-11T16:00:07Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Weichreite",
       "title": "Angriffe auf Weichreite! Magdeburg Antifa Gegendemos Wahl Ulrich Siegmund Ministerpräsident 8.12.26",
       "url": "https://www.youtube.com/watch?v=ynULa0Yp4aE",
       "date": "2026-12-11T11:00:07Z",
@@ -28,14 +36,6 @@
       "title": "Undercover Antifa! Sturm auf Staatskanzlei Magdeburg 8.12.26 Ulrich Siegmund AfD Ministerpräsident",
       "url": "https://www.youtube.com/watch?v=JaWLrZx2rk4",
       "date": "2026-12-10T17:00:06Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Weichreite",
-      "title": "Rainer Rothfuß AfD stellt sich Marcant \"Sie sind die ungerechteste Partei!\" MP-Wahl Magdeburg8.12.26",
-      "url": "https://www.youtube.com/watch?v=0QOu6ivZM8U",
-      "date": "2026-12-09T18:00:09Z",
       "status": "recording",
       "match_count": 0
     },
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-11T15:46:05.945Z",
+      "checked_at": "2026-12-12T07:55:42.347Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",

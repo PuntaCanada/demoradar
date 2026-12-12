@@ -2,10 +2,10 @@
   "version": 1,
   "method": "Read-only diagnostic; only imported, attributable event IDs are counted. Title samples are not evidence of official registration.",
   "window": {
-    "from": "2026-11-11",
-    "to": "2026-12-18"
+    "from": "2026-11-12",
+    "to": "2026-12-19"
   },
-  "event_records": 437,
+  "event_records": 492,
   "diagnostic_video_samples": 24,
   "cities": [
     {
@@ -25,8 +25,8 @@
     },
     {
       "city": "Berlin",
-      "event_count": 323,
-      "days_with_events": 9,
+      "event_count": 375,
+      "days_with_events": 10,
       "observed_video_title_samples": 5,
       "observed_city_and_date_samples": 1,
       "source_count": 0,
