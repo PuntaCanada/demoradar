@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T07:55:42.347Z",
+  "updated_at": "2026-12-12T23:30:03.176Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,7 +11,7 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 232,
+    "youtube_streams_seen": 233,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
@@ -65,25 +65,33 @@
     },
     {
       "channel": "AktivistMann",
-      "title": "LIVE: Ulrich Siegmund bei Friedrich Merz",
-      "url": "https://www.youtube.com/watch?v=-LXwW8splWc",
-      "date": "2026-12-10T13:49:55Z",
+      "title": "LIVE: Martin Sellner beim A-WEF",
+      "url": "https://www.youtube.com/watch?v=JEorLk30DOY",
+      "date": "2026-12-12T20:19:09Z",
       "status": "recording",
       "match_count": 0
     },
     {
       "channel": "AktivistMann",
-      "title": "LIVE: Siegmund ist Chef von Sachsen-Anhalt!",
-      "url": "https://www.youtube.com/watch?v=cW0gSarsyFA",
-      "date": "2026-12-08T12:47:02Z",
+      "title": "LIVE aus Prag: A-WEF von Auf1 2026",
+      "url": "https://www.youtube.com/watch?v=dQREd9fzP08",
+      "date": "2026-12-12T10:36:46Z",
       "status": "recording",
       "match_count": 0
     },
     {
       "channel": "AktivistMann",
-      "title": "LIVE: Ulrich Siegmund ist Ministerpräsident!",
-      "url": "https://www.youtube.com/watch?v=ZtW6alqBYXU",
-      "date": "2026-12-08T12:25:57Z",
+      "title": "LIVE aus Prag: Der Megastream vom A-WEF 2026!",
+      "url": "https://www.youtube.com/watch?v=idhF_PpBo3M",
+      "date": "2026-12-12T10:28:43Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Weichreite TV Uncut",
+      "title": "🔴LIVE \"Zeit zum Handeln!\" Antifa Demo & Gen Z Leipzig 12.12.26",
+      "url": "https://www.youtube.com/watch?v=bocXsTyiV7M",
+      "date": "2026-12-12T14:27:27Z",
       "status": "recording",
       "match_count": 0
     },
@@ -104,10 +112,10 @@
       "match_count": 0
     },
     {
-      "channel": "Weichreite TV Uncut",
-      "title": "🔴LIVE \"Gegen das Kopftuchverbot in Aserbaidschan!\" Berlin 6.12.26",
-      "url": "https://www.youtube.com/watch?v=V02b9JZ93fA",
-      "date": "2026-12-06T13:27:34Z",
+      "channel": "Eskalabe",
+      "title": "🔴 LIVE: 1312-Demo in Berlin – „Flood the Streets“ [2K]",
+      "url": "https://www.youtube.com/watch?v=LozBY4zVLxE",
+      "date": "2026-12-12T16:43:53Z",
       "status": "recording",
       "match_count": 0
     },
@@ -124,14 +132,6 @@
       "title": "🔴LIVE: „Free the Ulm5 – Shut Elbit Down!“ | Demonstration am Mehringplatz",
       "url": "https://www.youtube.com/watch?v=FW4aNGtiWL4",
       "date": "2026-12-05T14:09:10Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Eskalabe",
-      "title": "🔴LIVE: Demonstration zum Nahostkonflikt in Berlin [2K]",
-      "url": "https://www.youtube.com/watch?v=2GaPE55Z-7A",
-      "date": "2026-12-02T12:38:56Z",
       "status": "recording",
       "match_count": 0
     },
@@ -161,6 +161,14 @@
     },
     {
       "channel": "Beobachter Live",
+      "title": "🔴 Live: Hamburg | Zeit zum Handeln – Großdemo",
+      "url": "https://www.youtube.com/watch?v=rsPiJR1pRTk",
+      "date": "2026-12-12T12:22:36Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Beobachter Live",
       "title": "🔵 INFO: Berlin | Demo vor der CDU-Parteizentrale",
       "url": "https://www.youtube.com/watch?v=qvg8SCQBp0c",
       "date": "2026-12-08T21:15:08Z",
@@ -176,10 +184,10 @@
       "match_count": 0
     },
     {
-      "channel": "Beobachter Live",
-      "title": "🔴Live: Magdeburg | Reaktionen zur Ministerpräsidentenwahl",
-      "url": "https://www.youtube.com/watch?v=0a--rogqDq8",
-      "date": "2026-12-08T08:58:24Z",
+      "channel": "DauerwelleDemoReport",
+      "title": "Gen Z Demo in Frankfurt - Friedlich oder eskaliert es wieder?",
+      "url": "https://www.youtube.com/watch?v=EYpqxxHigds",
+      "date": "2026-12-12T13:11:17Z",
       "status": "recording",
       "match_count": 0
     },
@@ -198,14 +206,6 @@
       "date": "2026-12-08T05:49:29Z",
       "status": "recording",
       "match_count": 0
-    },
-    {
-      "channel": "DauerwelleDemoReport",
-      "title": "Livebericht Teil 2 aus Magdeburg zur Wahl des Ministerpräsidenten in Sachsen-Anhalt",
-      "url": "https://www.youtube.com/watch?v=d--gAs3DOiU",
-      "date": "2026-12-08T10:31:38Z",
-      "status": "recording",
-      "match_count": 0
     }
   ],
   "candidates": [
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-12T07:55:42.347Z",
+      "checked_at": "2026-12-12T23:30:03.176Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
