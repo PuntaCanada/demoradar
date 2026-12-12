@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "reviewed_on": "2026-12-11",
+  "reviewed_on": "2026-12-12",
   "scope": "Events dated today or later, not necessarily still upcoming at the current hour; source-provenance classification, NOT formal assembly registration, legal licence or completeness",
-  "all_event_records": 1322,
-  "dated_today_or_later": 1255,
-  "old_event_records": 67,
+  "all_event_records": 1323,
+  "dated_today_or_later": 1234,
+  "old_event_records": 89,
   "invalid_dates": 0,
   "unmapped_state_records": 0,
   "source_categories": {
-    "official_structured_source": 1255,
+    "official_structured_source": 1231,
     "official_individual_notice": 0,
     "municipal_event_listing_registration_unconfirmed": 0,
     "nongovernment_organizer_notice": 0,
-    "unclassified_source": 0
+    "unclassified_source": 3
   },
   "states_with_official_structured_future_events": 3,
   "states_with_any_future_official_notice": 3,
@@ -37,8 +37,8 @@
     },
     {
       "state": "Berlin",
-      "future_records": 1223,
-      "official_structured": 1223,
+      "future_records": 1199,
+      "official_structured": 1199,
       "official_one_off": 0,
       "municipal_calendar_unregistered": 0,
       "organizer_only": 0,
@@ -82,8 +82,8 @@
     },
     {
       "state": "Mecklenburg-Vorpommern",
-      "future_records": 4,
-      "official_structured": 4,
+      "future_records": 3,
+      "official_structured": 3,
       "official_one_off": 0,
       "municipal_calendar_unregistered": 0,
       "organizer_only": 0,
@@ -100,12 +100,12 @@
     },
     {
       "state": "Nordrhein-Westfalen",
-      "future_records": 0,
+      "future_records": 3,
       "official_structured": 0,
       "official_one_off": 0,
       "municipal_calendar_unregistered": 0,
       "organizer_only": 0,
-      "unclassified": 0
+      "unclassified": 3
     },
     {
       "state": "Rheinland-Pfalz",
@@ -127,8 +127,8 @@
     },
     {
       "state": "Sachsen",
-      "future_records": 28,
-      "official_structured": 28,
+      "future_records": 29,
+      "official_structured": 29,
       "official_one_off": 0,
       "municipal_calendar_unregistered": 0,
       "organizer_only": 0,
