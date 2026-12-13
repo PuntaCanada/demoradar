@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T23:30:03.176Z",
+  "updated_at": "2026-12-13T10:10:48.796Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,10 +11,18 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 233,
+    "youtube_streams_seen": 234,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
+    {
+      "channel": "Weichreite",
+      "title": "\"AfD ist nicht unsere Zukunft\" Antifa Demo am Tag nach der Wahl Ulrich Siegmunds Magdeburg 9.12.26",
+      "url": "https://www.youtube.com/watch?v=5kt65KeE4Bs",
+      "date": "2026-12-13T09:00:17Z",
+      "status": "recording",
+      "match_count": 0
+    },
     {
       "channel": "Weichreite",
       "title": "\"Marcant ist ein Liberaler wie du! Hast du keinen Verstand?\" Antifa am Tag danach Magdeburg 9.12.26",
@@ -28,14 +36,6 @@
       "title": "Angriffe auf Weichreite! Magdeburg Antifa Gegendemos Wahl Ulrich Siegmund Ministerpräsident 8.12.26",
       "url": "https://www.youtube.com/watch?v=ynULa0Yp4aE",
       "date": "2026-12-11T11:00:07Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Weichreite",
-      "title": "Undercover Antifa! Sturm auf Staatskanzlei Magdeburg 8.12.26 Ulrich Siegmund AfD Ministerpräsident",
-      "url": "https://www.youtube.com/watch?v=JaWLrZx2rk4",
-      "date": "2026-12-10T17:00:06Z",
       "status": "recording",
       "match_count": 0
     },
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-12T23:30:03.176Z",
+      "checked_at": "2026-12-13T10:10:48.796Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
