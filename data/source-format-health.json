@@ -7,13 +7,13 @@
       "city": "Berlin",
       "source": "Polizei Berlin",
       "status": "ok",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_success": {
-        "count": 1166,
-        "checked_on": "2026-12-13"
+        "count": 1159,
+        "checked_on": "2026-12-14"
       },
-      "baseline_count": 1166,
-      "observed_count": 1166,
+      "baseline_count": 1159,
+      "observed_count": 1159,
       "issues": [],
       "note": "Observation only. No conclusion about actual protests, cancellations or state-wide completeness."
     },
@@ -22,10 +22,10 @@
       "city": "Dresden",
       "source": "Stadt Dresden",
       "status": "ok",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_success": {
         "count": 24,
-        "checked_on": "2026-12-13"
+        "checked_on": "2026-12-14"
       },
       "baseline_count": 24,
       "observed_count": 24,
@@ -37,10 +37,10 @@
       "city": "Rostock",
       "source": "Stadt Rostock",
       "status": "ok",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_success": {
         "count": 3,
-        "checked_on": "2026-12-13"
+        "checked_on": "2026-12-14"
       },
       "baseline_count": 3,
       "observed_count": 3,
