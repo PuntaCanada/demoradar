@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T10:10:48.796Z",
+  "updated_at": "2026-12-14T01:52:10.508Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,10 +11,18 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 234,
+    "youtube_streams_seen": 236,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
+    {
+      "channel": "Weichreite",
+      "title": "Angriffe auf Weichreite! 129 Prozent Antifa Demo Zwickau 13.12.26 Juliane Nagel Die Linke",
+      "url": "https://www.youtube.com/watch?v=yONmNg_0E0Y",
+      "date": "2026-12-13T18:00:07Z",
+      "status": "recording",
+      "match_count": 0
+    },
     {
       "channel": "Weichreite",
       "title": "\"AfD ist nicht unsere Zukunft\" Antifa Demo am Tag nach der Wahl Ulrich Siegmunds Magdeburg 9.12.26",
@@ -32,10 +40,10 @@
       "match_count": 0
     },
     {
-      "channel": "Weichreite",
-      "title": "Angriffe auf Weichreite! Magdeburg Antifa Gegendemos Wahl Ulrich Siegmund Ministerpräsident 8.12.26",
-      "url": "https://www.youtube.com/watch?v=ynULa0Yp4aE",
-      "date": "2026-12-11T11:00:07Z",
+      "channel": "Utopia TV Deutschland",
+      "title": "WEICHREITE in Zwickau brutal angegriffen! 😱 Antifa Demo gegen § 129-Verfahren Sachsen I Reaction",
+      "url": "https://www.youtube.com/watch?v=4QOTr2BRyvg",
+      "date": "2026-12-13T15:42:26Z",
       "status": "recording",
       "match_count": 0
     },
@@ -52,14 +60,6 @@
       "title": "LIVE ❗ Landtag Magdeburg: Ulrich SIEGMUND ist Ministerpräsident von Sachsen-Anhalt! AfD Interviews",
       "url": "https://www.youtube.com/watch?v=9Hcgsek1qyU",
       "date": "2026-12-08T14:03:31Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Utopia TV Deutschland",
-      "title": "LIVE ❗ Landtag Magdeburg: Wird Ulrich SIEGMUND Ministerpräsident von Sachsen-Anhalt? AfD Interviews",
-      "url": "https://www.youtube.com/watch?v=pfxWAAE-kdQ",
-      "date": "2026-12-08T08:04:18Z",
       "status": "recording",
       "match_count": 0
     },
@@ -89,6 +89,14 @@
     },
     {
       "channel": "Weichreite TV Uncut",
+      "title": "🔴LIVE \"129 Prozent Antifa!\" Zwickau 13.12.26",
+      "url": "https://www.youtube.com/watch?v=IbDSqAGOvFQ",
+      "date": "2026-12-13T11:19:53Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Weichreite TV Uncut",
       "title": "🔴LIVE \"Zeit zum Handeln!\" Antifa Demo & Gen Z Leipzig 12.12.26",
       "url": "https://www.youtube.com/watch?v=bocXsTyiV7M",
       "date": "2026-12-12T14:27:27Z",
@@ -104,10 +112,10 @@
       "match_count": 0
     },
     {
-      "channel": "Weichreite TV Uncut",
-      "title": "🔴LIVE Montagsprotest Bitterfeld & Antifa Gegendemos 7.12.26",
-      "url": "https://www.youtube.com/watch?v=WkXsINi9pKU",
-      "date": "2026-12-07T16:53:11Z",
+      "channel": "Eskalabe",
+      "title": "🔴LIVE: RIGA94 BLEIBT! – Demonstration gegen Verdrängung [2K]🏚",
+      "url": "https://www.youtube.com/watch?v=KjtdXopkEsQ",
+      "date": "2026-12-13T12:04:29Z",
       "status": "recording",
       "match_count": 0
     },
@@ -128,10 +136,18 @@
       "match_count": 0
     },
     {
-      "channel": "Eskalabe",
-      "title": "🔴LIVE: „Free the Ulm5 – Shut Elbit Down!“ | Demonstration am Mehringplatz",
-      "url": "https://www.youtube.com/watch?v=FW4aNGtiWL4",
-      "date": "2026-12-05T14:09:10Z",
+      "channel": "Schmidtkes Welt",
+      "title": "Telefonat mit Weichreite - Das ist der aktuelle Stand nach dem Angriff | Zwickau Antifa @weichreite",
+      "url": "https://www.youtube.com/watch?v=i6vKJ17suVE",
+      "date": "2026-12-13T21:12:09Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Schmidtkes Welt",
+      "title": "Weichreite von Antifa bewusstlos geschlagen @weichreite @Außendienstlerin @AnsarTV_IRL | Zwickau",
+      "url": "https://www.youtube.com/watch?v=fhr6PgwM20I",
+      "date": "2026-12-13T16:00:13Z",
       "status": "recording",
       "match_count": 0
     },
@@ -140,22 +156,6 @@
       "title": "Stream am Abend: Siegmund Ministerpräsidentenwahl - Rückblick auf den Wahltag | 09.12.2026",
       "url": "https://www.youtube.com/watch?v=J65r3ipGY4w",
       "date": "2026-12-09T19:28:23Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Schmidtkes Welt",
-      "title": "Eskalation nach Ulrich Siegmund Wahl - Antifa will Staatskanzlei stürmen | 08.12.2026 Magdeburg",
-      "url": "https://www.youtube.com/watch?v=0CwxiiMuR0A",
-      "date": "2026-12-08T19:00:21Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Schmidtkes Welt",
-      "title": "❗LIVE❗in Magdeburg: Antifa-Proteste gegen Ulrich Siegmund-Wahl | 08.12.2026",
-      "url": "https://www.youtube.com/watch?v=2kOC7cv3tfk",
-      "date": "2026-12-08T05:48:42Z",
       "status": "recording",
       "match_count": 0
     },
@@ -185,6 +185,14 @@
     },
     {
       "channel": "DauerwelleDemoReport",
+      "title": "Antifa Demo in #Frankfurt gegen Polizeigewalt",
+      "url": "https://www.youtube.com/watch?v=UKee2TJ-nRA",
+      "date": "2026-12-13T14:54:41Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "DauerwelleDemoReport",
       "title": "Gen Z Demo in Frankfurt - Friedlich oder eskaliert es wieder?",
       "url": "https://www.youtube.com/watch?v=EYpqxxHigds",
       "date": "2026-12-12T13:11:17Z",
@@ -196,14 +204,6 @@
       "title": "Mahnwache vor der Imam-Ali-Moschee in Frankfurt Rödelheim",
       "url": "https://www.youtube.com/watch?v=W8JWGREYx8Y",
       "date": "2026-12-11T12:04:50Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "DauerwelleDemoReport",
-      "title": "Livebericht Teil 1 aus Magdeburg zur Wahl des Ministerpräsidenten in Sachsen-Anhalt",
-      "url": "https://www.youtube.com/watch?v=DP751jAJoF4",
-      "date": "2026-12-08T05:49:29Z",
       "status": "recording",
       "match_count": 0
     }
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-13T10:10:48.796Z",
+      "checked_at": "2026-12-14T01:52:10.508Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
