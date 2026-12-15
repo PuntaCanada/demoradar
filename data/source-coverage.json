@@ -2,25 +2,25 @@
   "version": 1,
   "method": "Read-only diagnostic; only imported, attributable event IDs are counted. Title samples are not evidence of official registration.",
   "window": {
-    "from": "2026-11-14",
-    "to": "2026-12-21"
+    "from": "2026-11-15",
+    "to": "2026-12-22"
   },
-  "event_records": 416,
+  "event_records": 430,
   "diagnostic_video_samples": 24,
   "cities": [
     {
       "city": "Berlin",
-      "event_count": 307,
-      "days_with_events": 9,
-      "observed_video_title_samples": 4,
-      "observed_city_and_date_samples": 1,
+      "event_count": 323,
+      "days_with_events": 10,
+      "observed_video_title_samples": 5,
+      "observed_city_and_date_samples": 3,
       "source_count": 0,
       "source_status": []
     },
     {
       "city": "Frankfurt am Main",
-      "event_count": 2,
-      "days_with_events": 1,
+      "event_count": 0,
+      "days_with_events": 0,
       "observed_video_title_samples": 3,
       "observed_city_and_date_samples": 0,
       "source_count": 1,
@@ -63,6 +63,21 @@
         {
           "type": "official_open_data_research",
           "status": "reachable_monitor_only_not_a_feed",
+          "reuse_rights_verified": false
+        }
+      ]
+    },
+    {
+      "city": "Halle (Saale)",
+      "event_count": 0,
+      "days_with_events": 0,
+      "observed_video_title_samples": 1,
+      "observed_city_and_date_samples": 0,
+      "source_count": 1,
+      "source_status": [
+        {
+          "type": "official_police_historical_notice",
+          "status": "reachable_archive_only",
           "reuse_rights_verified": false
         }
       ]
@@ -142,21 +157,6 @@
         {
           "type": "official_police_assembly_authority",
           "status": "reachable_monitor_only_not_a_feed",
-          "reuse_rights_verified": false
-        }
-      ]
-    },
-    {
-      "city": "Halle (Saale)",
-      "event_count": 0,
-      "days_with_events": 0,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 1,
-      "source_status": [
-        {
-          "type": "official_police_historical_notice",
-          "status": "reachable_archive_only",
           "reuse_rights_verified": false
         }
       ]
