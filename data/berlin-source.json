@@ -1,7 +1,8 @@
 {
   "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
-  "status": "ok",
-  "checked_on": "2026-12-14",
-  "count": 1159,
-  "scope": "Official Berlin state assembly JSON; not a federal protest feed"
+  "status": "unavailable",
+  "checked_on": "2026-12-15",
+  "count": null,
+  "scope": "Official Berlin state assembly JSON; not a federal protest feed",
+  "error": "HTTP 403"
 }
