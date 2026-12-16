@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T13:00:29.805Z",
+  "updated_at": "2026-12-16T06:31:00.917Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,10 +11,18 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 237,
+    "youtube_streams_seen": 236,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
+    {
+      "channel": "Weichreite",
+      "title": "Versuchter Kameraklau! \"Mit Nazis red ich nich!\"Juliane Nagel, Linke \"GenZ regelt!\" Leipzig 12.12.26",
+      "url": "https://www.youtube.com/watch?v=kbklUEwCaKU",
+      "date": "2026-12-15T17:00:10Z",
+      "status": "recording",
+      "match_count": 0
+    },
     {
       "channel": "Weichreite",
       "title": "Abwürgen von Interviews & der ganze große Demozug \"Zeit zum Handeln\" Antifa Leipzig 12.12.26",
@@ -32,10 +40,10 @@
       "match_count": 0
     },
     {
-      "channel": "Weichreite",
-      "title": "\"AfD ist nicht unsere Zukunft\" Antifa Demo am Tag nach der Wahl Ulrich Siegmunds Magdeburg 9.12.26",
-      "url": "https://www.youtube.com/watch?v=5kt65KeE4Bs",
-      "date": "2026-12-13T09:00:17Z",
+      "channel": "Utopia TV Deutschland",
+      "title": "LIVE ❗Landtag Sachsen-Anhalt AfD Regierung Opposition Magdeburg Martin Reichardt Ulrich Siegmund",
+      "url": "https://www.youtube.com/watch?v=tnzTY0aIrgc",
+      "date": "2026-12-15T14:57:23Z",
       "status": "recording",
       "match_count": 0
     },
@@ -44,7 +52,7 @@
       "title": "LIVE ❗ Ulrich Siegmund 🇩🇪 ERSTE Regierungserklärung im Landtag Sachsen-Anhalt Magdeburg AfD 15.12",
       "url": "https://www.youtube.com/watch?v=_TM9KaddhI0",
       "date": "2026-12-15T07:08:43Z",
-      "status": "live",
+      "status": "recording",
       "match_count": 0
     },
     {
@@ -52,14 +60,6 @@
       "title": "LIVE ❗ Montags DEMO Bewegung Halle Saale Sachsen-Anhalt Umzug, Reden & Interviews zur Lage",
       "url": "https://www.youtube.com/watch?v=pAXfWDJ2T7I",
       "date": "2026-12-14T17:23:43Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Utopia TV Deutschland",
-      "title": "WEICHREITE in Zwickau brutal angegriffen! 😱 Antifa Demo gegen § 129-Verfahren Sachsen I Reaction",
-      "url": "https://www.youtube.com/watch?v=4QOTr2BRyvg",
-      "date": "2026-12-13T15:42:26Z",
       "status": "recording",
       "match_count": 0
     },
@@ -113,10 +113,18 @@
     },
     {
       "channel": "Eskalabe",
+      "title": "🔴 LIVE: Rigaer 94 – Keine Räumung! Protest [2K]",
+      "url": "https://www.youtube.com/watch?v=0pGF02u75ng",
+      "date": "2026-12-15T15:21:52Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Eskalabe",
       "title": "🔴LIVE: Rigaer 94 – Keine Räumung! Protest und Polizeipräsenz in Berlin [2K]",
       "url": "https://www.youtube.com/watch?v=9iMM04IqdOo",
       "date": "2026-12-15T03:28:43Z",
-      "status": "live",
+      "status": "recording",
       "match_count": 0
     },
     {
@@ -128,10 +136,10 @@
       "match_count": 0
     },
     {
-      "channel": "Eskalabe",
-      "title": "🔴 LIVE: 1312-Demo in Berlin – „Flood the Streets“ [2K]",
-      "url": "https://www.youtube.com/watch?v=LozBY4zVLxE",
-      "date": "2026-12-12T16:43:53Z",
+      "channel": "Schmidtkes Welt",
+      "title": "❗LIVE❗in Berlin: Tag X Demonstration: \"Rigaer 94 verteidigen!\" | 15.12.2026",
+      "url": "https://www.youtube.com/watch?v=4hMfADwcrzU",
+      "date": "2026-12-15T17:52:02Z",
       "status": "recording",
       "match_count": 0
     },
@@ -148,14 +156,6 @@
       "title": "Telefonat mit Weichreite - Das ist der aktuelle Stand nach dem Angriff | Zwickau Antifa @weichreite",
       "url": "https://www.youtube.com/watch?v=i6vKJ17suVE",
       "date": "2026-12-13T21:12:09Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Schmidtkes Welt",
-      "title": "Weichreite von Antifa bewusstlos geschlagen @weichreite @Außendienstlerin @AnsarTV_IRL | Zwickau",
-      "url": "https://www.youtube.com/watch?v=fhr6PgwM20I",
-      "date": "2026-12-13T16:00:13Z",
       "status": "recording",
       "match_count": 0
     },
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-15T13:00:29.805Z",
+      "checked_at": "2026-12-16T06:31:00.917Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
