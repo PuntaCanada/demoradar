@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T17:34:19.559Z",
+  "updated_at": "2026-12-16T23:33:09.110Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,7 +11,7 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 235,
+    "youtube_streams_seen": 234,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
@@ -125,7 +125,7 @@
       "url": "https://www.youtube.com/watch?v=9iMM04IqdOo",
       "date": "2026-12-15T03:28:43Z",
       "status": "recording",
-      "match_count": 0
+      "match_count": 1
     },
     {
       "channel": "Eskalabe",
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-16T17:34:19.559Z",
+      "checked_at": "2026-12-16T23:33:09.110Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
@@ -227,6 +227,29 @@
         "mann"
       ],
       "confidence_terms": 4,
+      "reviewed": false,
+      "auto_match": true,
+      "note": "AUTOMATIC CANDIDATE ONLY: unique city, event-day proximity and two distinctive topic terms matched. Verify independently before publishing."
+    },
+    {
+      "platform": "YouTube",
+      "channel": "Eskalabe",
+      "title": "🔴LIVE: Rigaer 94 – Keine Räumung! Protest und Polizeipräsenz in Berlin [2K]",
+      "url": "https://www.youtube.com/watch?v=9iMM04IqdOo",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T15:38:19Z",
+      "broadcast_started_at": "2026-12-15T03:28:43Z",
+      "status": "recording",
+      "checked_at": "2026-12-16T23:33:09.110Z",
+      "evidence_url": "https://www.youtube.com/watch?v=9iMM04IqdOo",
+      "event_id": "demos-65732",
+      "city": "Berlin",
+      "matched_terms": [
+        "keine",
+        "raumung",
+        "rigaer"
+      ],
+      "confidence_terms": 6,
       "reviewed": false,
       "auto_match": true,
       "note": "AUTOMATIC CANDIDATE ONLY: unique city, event-day proximity and two distinctive topic terms matched. Verify independently before publishing."
