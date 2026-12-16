@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T14:12:41.922043+00:00",
+  "checked_at": "2026-12-16T08:43:34.960158+00:00",
   "sources": [
     {
       "city": "Dresden",
@@ -12,7 +12,7 @@
       "city": "Jena",
       "url": "https://rathaus.jena.de/de/auflagen-aktueller-veranstaltungen",
       "status": "ok",
-      "imported": 0,
+      "imported": 2,
       "note": "Only explicitly labelled assembly entries are imported; absence is not proof of no demonstrations."
     }
   ]
