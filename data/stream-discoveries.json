@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T06:31:00.917Z",
+  "updated_at": "2026-12-16T17:34:19.559Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,7 +11,7 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 236,
+    "youtube_streams_seen": 235,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
@@ -41,25 +41,25 @@
     },
     {
       "channel": "Utopia TV Deutschland",
+      "title": "LIVE ❗ Ulrich SIEGMUND Kündigung Rundfunkstaatsverträge GEZ AfD Landtag Sachsen-Anhalt Magdeburg",
+      "url": "https://www.youtube.com/watch?v=0V8IuXoFmgs",
+      "date": "2026-12-16T12:06:27Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Utopia TV Deutschland",
+      "title": "LIVE ❗ Ulrich SIEGMUND Kündigung Rundfunkstaatsverträge GEZ AfD Landtag Sachsen-Anhalt Magdeburg",
+      "url": "https://www.youtube.com/watch?v=IBALZfUvhak",
+      "date": "2026-12-16T08:04:22Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Utopia TV Deutschland",
       "title": "LIVE ❗Landtag Sachsen-Anhalt AfD Regierung Opposition Magdeburg Martin Reichardt Ulrich Siegmund",
       "url": "https://www.youtube.com/watch?v=tnzTY0aIrgc",
       "date": "2026-12-15T14:57:23Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Utopia TV Deutschland",
-      "title": "LIVE ❗ Ulrich Siegmund 🇩🇪 ERSTE Regierungserklärung im Landtag Sachsen-Anhalt Magdeburg AfD 15.12",
-      "url": "https://www.youtube.com/watch?v=_TM9KaddhI0",
-      "date": "2026-12-15T07:08:43Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Utopia TV Deutschland",
-      "title": "LIVE ❗ Montags DEMO Bewegung Halle Saale Sachsen-Anhalt Umzug, Reden & Interviews zur Lage",
-      "url": "https://www.youtube.com/watch?v=pAXfWDJ2T7I",
-      "date": "2026-12-14T17:23:43Z",
       "status": "recording",
       "match_count": 0
     },
@@ -137,6 +137,14 @@
     },
     {
       "channel": "Schmidtkes Welt",
+      "title": "Tag X Antifa-Demo \"Rigaer94 verteidigen\" | 15.12.2026 Berlin",
+      "url": "https://www.youtube.com/watch?v=qQKuBHWcBVQ",
+      "date": "2026-12-16T17:00:10Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Schmidtkes Welt",
       "title": "❗LIVE❗in Berlin: Tag X Demonstration: \"Rigaer 94 verteidigen!\" | 15.12.2026",
       "url": "https://www.youtube.com/watch?v=4hMfADwcrzU",
       "date": "2026-12-15T17:52:02Z",
@@ -148,14 +156,6 @@
       "title": "❗LIVE❗in Berlin: Räumung Rigaer Straße 94 \"Rigaer 94 verteidigen!\" | 15.12.2026",
       "url": "https://www.youtube.com/watch?v=FBtAfOZ-13U",
       "date": "2026-12-15T03:23:38Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Schmidtkes Welt",
-      "title": "Telefonat mit Weichreite - Das ist der aktuelle Stand nach dem Angriff | Zwickau Antifa @weichreite",
-      "url": "https://www.youtube.com/watch?v=i6vKJ17suVE",
-      "date": "2026-12-13T21:12:09Z",
       "status": "recording",
       "match_count": 0
     },
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-16T06:31:00.917Z",
+      "checked_at": "2026-12-16T17:34:19.559Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",

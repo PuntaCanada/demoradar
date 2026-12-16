@@ -5,15 +5,15 @@
     "from": "2026-11-16",
     "to": "2026-12-23"
   },
-  "event_records": 434,
+  "event_records": 414,
   "diagnostic_video_samples": 24,
   "cities": [
     {
       "city": "Berlin",
-      "event_count": 332,
+      "event_count": 312,
       "days_with_events": 10,
-      "observed_video_title_samples": 5,
-      "observed_city_and_date_samples": 3,
+      "observed_video_title_samples": 6,
+      "observed_city_and_date_samples": 4,
       "source_count": 0,
       "source_status": []
     },
@@ -28,6 +28,21 @@
         {
           "type": "official_city_press",
           "status": "http_restricted",
+          "reuse_rights_verified": false
+        }
+      ]
+    },
+    {
+      "city": "Magdeburg",
+      "event_count": 0,
+      "days_with_events": 0,
+      "observed_video_title_samples": 3,
+      "observed_city_and_date_samples": 0,
+      "source_count": 1,
+      "source_status": [
+        {
+          "type": "official_police_historical_notice",
+          "status": "transport_unverified",
           "reuse_rights_verified": false
         }
       ]
@@ -53,36 +68,6 @@
       ]
     },
     {
-      "city": "Magdeburg",
-      "event_count": 0,
-      "days_with_events": 0,
-      "observed_video_title_samples": 2,
-      "observed_city_and_date_samples": 0,
-      "source_count": 1,
-      "source_status": [
-        {
-          "type": "official_police_historical_notice",
-          "status": "transport_unverified",
-          "reuse_rights_verified": false
-        }
-      ]
-    },
-    {
-      "city": "Halle (Saale)",
-      "event_count": 0,
-      "days_with_events": 0,
-      "observed_video_title_samples": 1,
-      "observed_city_and_date_samples": 0,
-      "source_count": 1,
-      "source_status": [
-        {
-          "type": "official_police_historical_notice",
-          "status": "reachable_archive_only",
-          "reuse_rights_verified": false
-        }
-      ]
-    },
-    {
       "city": "Hamburg",
       "event_count": 0,
       "days_with_events": 0,
@@ -97,7 +82,7 @@
         },
         {
           "type": "official_police_operational_notice",
-          "status": "reachable_monitor_only_not_a_feed",
+          "status": "transport_unverified",
           "reuse_rights_verified": false
         },
         {
@@ -162,6 +147,21 @@
       ]
     },
     {
+      "city": "Halle (Saale)",
+      "event_count": 0,
+      "days_with_events": 0,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
+      "source_count": 1,
+      "source_status": [
+        {
+          "type": "official_police_historical_notice",
+          "status": "reachable_archive_only",
+          "reuse_rights_verified": false
+        }
+      ]
+    },
+    {
       "city": "Karlsruhe",
       "event_count": 0,
       "days_with_events": 0,
@@ -171,7 +171,7 @@
       "source_status": [
         {
           "type": "official_city_press",
-          "status": "transport_unverified",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         }
       ]
@@ -291,7 +291,7 @@
       "source_status": [
         {
           "type": "official_municipal_publications",
-          "status": "transport_unverified",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         }
       ]
@@ -306,7 +306,7 @@
       "source_status": [
         {
           "type": "official_assembly_list_html",
-          "status": "transport_unverified",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         }
       ]
@@ -369,28 +369,28 @@
       "source_status": []
     },
     {
-      "city": "Jena",
+      "city": "Weimar",
       "event_count": 5,
       "days_with_events": 5,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 0,
-      "source_status": []
-    },
-    {
-      "city": "Weimar",
-      "event_count": 6,
-      "days_with_events": 6,
       "observed_video_title_samples": 0,
       "observed_city_and_date_samples": 0,
       "source_count": 1,
       "source_status": [
         {
           "type": "official_assembly_upcoming_html",
-          "status": "reachable_upcoming_list_research_only",
+          "status": "reachable_without_upcoming_dates",
           "reuse_rights_verified": false
         }
       ]
+    },
+    {
+      "city": "Jena",
+      "event_count": 7,
+      "days_with_events": 6,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
+      "source_count": 0,
+      "source_status": []
     },
     {
       "city": "Köln",
