@@ -51,12 +51,16 @@
       "parser": null,
       "data_rights": "Official listing of confirmed upcoming assembly registrations; no source-specific open machine reuse licence or structured JSON/CSV/RSS endpoint verified. Research and link only, never automated import.",
       "scope": "Weimar city official list of confirmed assembly registrations. Actual dated forthcoming entries are checked in the page body; not a statewide register.",
-      "status": "reachable_without_upcoming_dates",
+      "status": "reachable_upcoming_list_research_only",
       "checked_on": "2026-12-16",
-      "bytes_checked": 431902,
-      "future_announcement_rows_verified": 0,
-      "future_dates_verified": [],
-      "future_date_count": 0,
+      "bytes_checked": 436110,
+      "future_announcement_rows_verified": 3,
+      "future_dates_verified": [
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-27"
+      ],
+      "future_date_count": 3,
       "date_conflicts": []
     },
     {
@@ -67,9 +71,8 @@
       "parser": null,
       "data_rights": "Single police after-action report, no verified open event-data reuse licence; retain as original link only",
       "scope": "Official police retrospective report from 4 September 2026 about assemblies in Magdeburg; not a future calendar or RSS/API event feed",
-      "status": "transport_unverified",
-      "checked_on": "2026-12-16",
-      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+      "status": "reachable_archive_only",
+      "checked_on": "2026-12-16"
     },
     {
       "city": "Halle (Saale)",
@@ -135,17 +138,9 @@
       "parser": null,
       "data_rights": "Published under Art. 13 BayVersG; factual listings are public but no verified open bulk reuse licence or maintained structured API; monitor and link only until rights and individual-date validation are confirmed",
       "scope": "Landkreis Landsberg am Lech official HTML table of notified assemblies; can include recurring series and internally inconsistent weekday/date; not an automated import",
-      "status": "reachable_monitor_only_not_a_feed",
+      "status": "transport_unverified",
       "checked_on": "2026-12-16",
-      "bytes_checked": 70211,
-      "date_conflicts": [],
-      "documented_date_discrepancy": {
-        "observed_on": "2026-11-20",
-        "published_date": "2026-11-16",
-        "published_weekday": "Mittwoch",
-        "actual_weekday": "Montag",
-        "reproduced_in_latest_fetch": false
-      }
+      "error": "TimeoutError: The read operation timed out"
     },
     {
       "city": "Potsdam",
@@ -267,8 +262,9 @@
       "parser": null,
       "data_rights": "Official authority contact and application guidance, not an event feed or reuse permission",
       "scope": "Contact route to official assembly authority; do not import registrations without permission",
-      "status": "reachable_monitor_only_not_a_feed",
-      "checked_on": "2026-12-16"
+      "status": "transport_unverified",
+      "checked_on": "2026-12-16",
+      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "city": "Hamburg",
@@ -278,9 +274,8 @@
       "parser": null,
       "data_rights": "Official notice used as a citation only; no confirmed complete licensed event calendar",
       "scope": "Police confirms several assemblies on 20 Nov 2026 but not unique event titles/time/place; never import events from a drone restriction window",
-      "status": "transport_unverified",
-      "checked_on": "2026-12-16",
-      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+      "status": "reachable_monitor_only_not_a_feed",
+      "checked_on": "2026-12-16"
     },
     {
       "city": "Bremen",
@@ -302,8 +297,9 @@
       "parser": null,
       "data_rights": "Not an event feed; no bulk licence applicable",
       "scope": "Registration rules and contacts only; not a future event source",
-      "status": "reachable_monitor_only_not_a_feed",
-      "checked_on": "2026-12-16"
+      "status": "transport_unverified",
+      "checked_on": "2026-12-16",
+      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
     }
   ]
 }

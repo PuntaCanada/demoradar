@@ -5,14 +5,6 @@
   "checked_research_pages": 25,
   "alerts": [
     {
-      "city": "Berlin",
-      "state": "Berlin",
-      "source": "Polizei Berlin",
-      "condition": "unavailable",
-      "last_checked": "2026-12-16",
-      "note": "This is a monitoring warning, not evidence that demonstrations were cancelled or did not occur. A missing or stale audit date is not proof of no demonstrations."
-    },
-    {
       "city": "Stuttgart",
       "state": "Baden-Württemberg",
       "source": "Landeshauptstadt Stuttgart (Einzeltermin)",
@@ -47,21 +39,21 @@
       "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
     },
     {
-      "city": "Magdeburg",
-      "state": "Sachsen-Anhalt",
-      "source": "Research-only official page",
-      "condition": "monitor_transport_unverified",
-      "last_checked": "2026-12-16",
-      "url": "https://polizei.sachsen-anhalt.de/das-sind-wir/presse/pi-magdeburg?tx_tsarssinclude_pi1%5Baction%5D=single&tx_tsarssinclude_pi1%5Bcontroller%5D=Base&tx_tsarssinclude_pi1%5Buid%5D=681821",
-      "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
-    },
-    {
       "city": "Schwerin",
       "state": "Mecklenburg-Vorpommern",
       "source": "Research-only official page",
       "condition": "monitor_unavailable",
       "last_checked": "2026-12-16",
       "url": "https://www.schwerin.de/mein-schwerin/leben/ordnung-sicherheit-verkehr/ordnung-sicherheit/Versammlungsbehoerde/index.html",
+      "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
+    },
+    {
+      "city": "Landsberg am Lech",
+      "state": "Bayern",
+      "source": "Research-only official page",
+      "condition": "monitor_transport_unverified",
+      "last_checked": "2026-12-16",
+      "url": "https://www.landkreis-landsberg.de/versammlungen/",
       "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
     },
     {
@@ -88,7 +80,7 @@
       "source": "Research-only official page",
       "condition": "monitor_transport_unverified",
       "last_checked": "2026-12-16",
-      "url": "https://www.polizei.hamburg/polizeilicher-einsatzraum-hamburg-mit-drohnenflugbeschraenkung-1239648",
+      "url": "https://www.polizei.hamburg/versammlungsbehoerde-kontakt-791244",
       "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
     },
     {
@@ -98,6 +90,15 @@
       "condition": "monitor_http_restricted",
       "last_checked": "2026-12-16",
       "url": "https://www.polizei.bremen.de/news/pressestelle/pressearchiv-5034",
+      "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
+    },
+    {
+      "city": "Hamburg",
+      "state": "Hamburg",
+      "source": "Research-only official page",
+      "condition": "monitor_transport_unverified",
+      "last_checked": "2026-12-16",
+      "url": "https://www.hamburg.de/service/info/111097758/",
       "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
     }
   ]

@@ -6,17 +6,15 @@
       "id": "berlin",
       "city": "Berlin",
       "source": "Polizei Berlin",
-      "status": "unverified",
+      "status": "ok",
       "last_checked": "2026-12-16",
       "last_success": {
-        "count": 1159,
-        "checked_on": "2026-12-14"
+        "count": 1168,
+        "checked_on": "2026-12-16"
       },
-      "baseline_count": 1159,
-      "observed_count": null,
-      "issues": [
-        "unavailable"
-      ],
+      "baseline_count": 1168,
+      "observed_count": 1168,
+      "issues": [],
       "note": "Observation only. No conclusion about actual protests, cancellations or state-wide completeness."
     },
     {
@@ -50,5 +48,5 @@
       "note": "Observation only. No conclusion about actual protests, cancellations or state-wide completeness."
     }
   ],
-  "warning_count": 1
+  "warning_count": 0
 }
