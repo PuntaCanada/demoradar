@@ -39,7 +39,7 @@ fakeWindow.DemoRadarI18n.setLanguage("en");
 assert.equal(t("today.title"),"Important today");
 assert.equal(t("calendar.count",{count:5}),"5 reported events this month");
 assert.equal(t("state.Bayern"),"Bavaria");
-assert.equal(doc.title,"DemoRadar — Demonstrations and protests in Germany");
+assert.equal(doc.title,"Demonstrations today and upcoming protests in Germany | DemoRadar");
 assert.ok(meta.content.includes("Germany"));
 assert.ok(html.includes('data-language="de"')&&html.includes('data-language="en"'));
 assert.ok(html.indexOf('src="/i18n.js"')<html.indexOf('src="/live.js"'));

@@ -23,6 +23,8 @@ function addSeo(html,lang){
  html=html.replace(/<meta name="description" content="[^"]*">/,'<meta name="description" content="'+translations[lang]["page.description"]+'">');
  html=html.replace("</title>","</title>"+links(lang));
  const title=translations[lang]["page.title"],desc=translations[lang]["page.description"],image=origin+"/social-card.png";
+ html=html.replace(/<script type="application\/ld\+json" data-demo-seo>[\s\S]*?<\/script>/g,"");
+ html=html.replace("</head>",'<script type="application/ld+json" data-demo-seo>'+JSON.stringify({"@context":"https://schema.org","@type":"WebSite",name:"DemoRadar",url:origin+"/",inLanguage:["de","en"],description:desc})+'</script></head>');
  const social={"og:type":"website","og:site_name":"DemoRadar","og:title":title,"og:description":desc,"og:url":canonical(lang),"og:image":image,"og:image:type":"image/png","og:image:width":"1200","og:image:height":"630","og:image:alt":"DemoRadar","twitter:card":"summary_large_image","twitter:title":title,"twitter:description":desc,"twitter:image":image,"twitter:image:alt":"DemoRadar"};
  html=html.replace(/<meta\b[^>]*>/g,tag=>{const m=tag.match(/(?:property|name)="([^"]+)"/);return m&&Object.hasOwn(social,m[1])?"":tag});
  html=html.replace("</title>","</title>"+Object.entries(social).map(([k,v])=>'<meta '+(k.startsWith("og:")?"property":"name")+'="'+k+'" content="'+escapeAttr(v)+'">').join(""));
