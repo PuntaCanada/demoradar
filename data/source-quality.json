@@ -19,7 +19,7 @@
       "source": "Stadt Dresden",
       "status": "observed_data",
       "origin_type": "government_source",
-      "count": 21,
+      "count": 20,
       "scope": "Dresden city JSON, not all of Saxony",
       "last_checked": "2026-12-17",
       "check_freshness": "recent"
