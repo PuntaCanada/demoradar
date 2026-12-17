@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T10:30:23.617Z",
+  "updated_at": "2026-12-17T16:55:11.275Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,7 +11,7 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 234,
+    "youtube_streams_seen": 233,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
@@ -68,7 +68,7 @@
       "title": "LIVE aus Hamm: Gericht und Streit gegen GEZ-ZDF!",
       "url": "https://www.youtube.com/watch?v=W7hv05NJMc0",
       "date": "2026-12-17T10:02:45Z",
-      "status": "live",
+      "status": "recording",
       "match_count": 0
     },
     {
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-17T10:30:23.617Z",
+      "checked_at": "2026-12-17T16:55:11.275Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
