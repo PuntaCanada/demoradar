@@ -3,7 +3,7 @@
   "source_name": "Polizei Berlin – Versammlungsbehörde",
   "license_note": "Lizenzbedingungen der Originalquelle prüfen; keine CC-Freigabe behaupten",
   "updated_at": "2026-12-16T21:15:30.806Z",
-  "count": 1269,
+  "count": 1267,
   "events": [
     {
       "id": "police-dortmund-5eec8dad0e7e223a",
@@ -1534,26 +1534,6 @@
       "source_status": "behördlich angezeigt"
     },
     {
-      "id": "rostock-4204db0d427f544d",
-      "country": "DE",
-      "state": "Mecklenburg-Vorpommern",
-      "city": "Rostock",
-      "date": "2026-12-16",
-      "start": "15:00",
-      "end": "18:00",
-      "title": "Kundgebung: Solidarität mit Gaza! Für den Wiederaufbau der Al-Awda-Klinik!",
-      "postal_code": "",
-      "location": "öffentliche Gehwegfläche auf dem Margaretenplatz",
-      "route": "",
-      "kind": "Angezeigte Teilnehmerzahl: Kundgebung",
-      "organizer": "",
-      "registered_participants": "Kundgebung",
-      "event_status": "beschieden",
-      "source": "Hanse- und Universitätsstadt Rostock",
-      "source_url": "https://rathaus.rostock.de/de/versammlungen/343356?r=artikellink",
-      "source_status": "behördlich veröffentlicht"
-    },
-    {
       "id": "berlin-v2-2992510810c5afa3f7e87487b1f4684b",
       "country": "DE",
       "state": "Berlin",
@@ -2457,26 +2437,6 @@
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
-    },
-    {
-      "id": "rostock-f8856bfe7fce251a",
-      "country": "DE",
-      "state": "Mecklenburg-Vorpommern",
-      "city": "Rostock",
-      "date": "2026-12-19",
-      "start": "11:30",
-      "end": "16:00",
-      "title": "Kundgebung: Solidarität mit Gaza! Für den Wiederaufbau der Al-Awda-Klinik!",
-      "postal_code": "",
-      "location": "öffentliche Fläche im östlichen Bereich der Bahnhofsbrücke",
-      "route": "",
-      "kind": "Kundgebung",
-      "organizer": "",
-      "registered_participants": "ca. 3 Personen",
-      "event_status": "beschieden",
-      "source": "Hanse- und Universitätsstadt Rostock",
-      "source_url": "https://rathaus.rostock.de/de/versammlungen/343356?r=artikellink",
-      "source_status": "behördlich veröffentlicht"
     },
     {
       "id": "berlin-v2-4b92570807da2bc63252564b3f573c3b",
