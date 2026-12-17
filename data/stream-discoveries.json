@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T16:55:11.275Z",
+  "updated_at": "2026-12-17T20:51:28.444Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -17,6 +17,14 @@
   "diagnostic_sample": [
     {
       "channel": "Weichreite",
+      "title": "Ricarda Lang geht Esssen und Ich muss 2000€ bezahlen! Das Urteil und wie Ihr mich unterstüzten könnt",
+      "url": "https://www.youtube.com/watch?v=D86RMEudKKA",
+      "date": "2026-12-17T17:00:06Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Weichreite",
       "title": "Versuchter Kameraklau! \"Mit Nazis red ich nich!\"Juliane Nagel, Linke \"GenZ regelt!\" Leipzig 12.12.26",
       "url": "https://www.youtube.com/watch?v=kbklUEwCaKU",
       "date": "2026-12-15T17:00:10Z",
@@ -28,14 +36,6 @@
       "title": "Abwürgen von Interviews & der ganze große Demozug \"Zeit zum Handeln\" Antifa Leipzig 12.12.26",
       "url": "https://www.youtube.com/watch?v=E2mwZf2RfEA",
       "date": "2026-12-14T16:00:07Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Weichreite",
-      "title": "Angriffe auf Weichreite! 129 Prozent Antifa Demo Zwickau 13.12.26 Juliane Nagel Die Linke",
-      "url": "https://www.youtube.com/watch?v=yONmNg_0E0Y",
-      "date": "2026-12-13T18:00:07Z",
       "status": "recording",
       "match_count": 0
     },
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-17T16:55:11.275Z",
+      "checked_at": "2026-12-17T20:51:28.444Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
