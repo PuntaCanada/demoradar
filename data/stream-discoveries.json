@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T16:26:45.356Z",
+  "updated_at": "2026-12-18T20:41:08.207Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,7 +11,7 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 229,
+    "youtube_streams_seen": 231,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
@@ -89,6 +89,14 @@
     },
     {
       "channel": "Weichreite TV Uncut",
+      "title": "🔴LIVE \"Endzeit der Antifa!\" Nürnberg Team Menschenrechte 18.12.26",
+      "url": "https://www.youtube.com/watch?v=B3rj-B-JS34",
+      "date": "2026-12-18T17:00:42Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Weichreite TV Uncut",
       "title": "Bald wieder mehr Weichreite ❤️",
       "url": "https://www.youtube.com/watch?v=jMzf-whA0Bw",
       "date": "2026-12-14T11:21:57Z",
@@ -104,10 +112,10 @@
       "match_count": 0
     },
     {
-      "channel": "Weichreite TV Uncut",
-      "title": "🔴LIVE \"Zeit zum Handeln!\" Antifa Demo & Gen Z Leipzig 12.12.26",
-      "url": "https://www.youtube.com/watch?v=bocXsTyiV7M",
-      "date": "2026-12-12T14:27:27Z",
+      "channel": "Eskalabe",
+      "title": "🔴LIVE: Bässe statt Kettensägen! Baum-Rave & Protest [2K]🎄",
+      "url": "https://www.youtube.com/watch?v=CZXzoVh_uyI",
+      "date": "2026-12-18T17:06:51Z",
       "status": "recording",
       "match_count": 0
     },
@@ -124,14 +132,6 @@
       "title": "🔴LIVE: Rigaer 94 – Keine Räumung! Protest und Polizeipräsenz in Berlin [2K]",
       "url": "https://www.youtube.com/watch?v=9iMM04IqdOo",
       "date": "2026-12-15T03:28:43Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Eskalabe",
-      "title": "🔴LIVE: RIGA94 BLEIBT! – Demonstration gegen Verdrängung [2K]🏚",
-      "url": "https://www.youtube.com/watch?v=KjtdXopkEsQ",
-      "date": "2026-12-13T12:04:29Z",
       "status": "recording",
       "match_count": 0
     },
@@ -164,7 +164,7 @@
       "title": "🔴 Live: Leipzig | „Abolish Frontex“ – Protest gegen EU-Grenzpolitik",
       "url": "https://www.youtube.com/watch?v=0j1-1mqOooo",
       "date": "2026-12-18T14:57:21Z",
-      "status": "live",
+      "status": "recording",
       "match_count": 0
     },
     {
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-18T16:26:45.356Z",
+      "checked_at": "2026-12-18T20:41:08.207Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
