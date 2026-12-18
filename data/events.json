@@ -3,7 +3,7 @@
   "source_name": "Polizei Berlin – Versammlungsbehörde",
   "license_note": "Lizenzbedingungen der Originalquelle prüfen; keine CC-Freigabe behaupten",
   "updated_at": "2026-12-17T22:15:39.538Z",
-  "count": 1312,
+  "count": 1313,
   "events": [
     {
       "id": "police-dortmund-5eec8dad0e7e223a",
@@ -2069,6 +2069,22 @@
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "cologne-e54d4501e5bfe09a",
+      "country": "DE",
+      "state": "Nordrhein-Westfalen",
+      "city": "Köln",
+      "date": "2026-12-18",
+      "start": "18:00",
+      "end": "21:30",
+      "title": "Demonstration (Innenstadt) - Stadt Köln",
+      "postal_code": "",
+      "location": "am Bahnhofsvorplatz",
+      "route": "Bahnhofsvorplatz - Domprobst-Ketzer-Straße - Marzellenstraße - Eigelstein - Eigelsteintorburg (Zwischenkundgebung) - Ebertplatz - Neusser Straße - Roeckerathplatz/Agneskirche",
+      "source": "Stadt Köln – Verkehrskalender",
+      "source_url": "https://www.stadt-koeln.de/leben-in-koeln/verkehr/verkehrskalender/demonstration-innenstadt-3",
+      "source_status": "amtliche Verkehrsinformation (keine vollständige Versammlungsliste)"
     },
     {
       "id": "berlin-v2-9cf8eb54bbc448a3e09032683d441c62",

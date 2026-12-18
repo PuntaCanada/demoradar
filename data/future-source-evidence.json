@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "reviewed_on": "2026-12-17",
+  "reviewed_on": "2026-12-18",
   "scope": "Events dated today or later, not necessarily still upcoming at the current hour; source-provenance classification, NOT formal assembly registration, legal licence or completeness",
-  "all_event_records": 1312,
-  "dated_today_or_later": 1234,
-  "old_event_records": 78,
+  "all_event_records": 1313,
+  "dated_today_or_later": 1216,
+  "old_event_records": 97,
   "invalid_dates": 0,
   "unmapped_state_records": 0,
   "source_categories": {
-    "official_structured_source": 1234,
+    "official_structured_source": 1215,
     "official_individual_notice": 0,
     "municipal_event_listing_registration_unconfirmed": 0,
     "nongovernment_organizer_notice": 0,
-    "unclassified_source": 0
+    "unclassified_source": 1
   },
   "states_with_official_structured_future_events": 3,
   "states_with_any_future_official_notice": 3,
@@ -37,8 +37,8 @@
     },
     {
       "state": "Berlin",
-      "future_records": 1213,
-      "official_structured": 1213,
+      "future_records": 1197,
+      "official_structured": 1197,
       "official_one_off": 0,
       "municipal_calendar_unregistered": 0,
       "organizer_only": 0,
@@ -100,12 +100,12 @@
     },
     {
       "state": "Nordrhein-Westfalen",
-      "future_records": 0,
+      "future_records": 1,
       "official_structured": 0,
       "official_one_off": 0,
       "municipal_calendar_unregistered": 0,
       "organizer_only": 0,
-      "unclassified": 0
+      "unclassified": 1
     },
     {
       "state": "Rheinland-Pfalz",
@@ -127,8 +127,8 @@
     },
     {
       "state": "Sachsen",
-      "future_records": 20,
-      "official_structured": 20,
+      "future_records": 17,
+      "official_structured": 17,
       "official_one_off": 0,
       "municipal_calendar_unregistered": 0,
       "organizer_only": 0,
