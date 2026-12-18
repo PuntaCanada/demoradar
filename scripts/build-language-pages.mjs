@@ -62,6 +62,7 @@ function buildEnglish(){
   '<a class="quick-link" href="/en/today/"><span aria-hidden="true">↗</span> <span>All today\'s reports</span></a>');
 
  html=html.replace('data-language="de" aria-pressed="true"','data-language="de" aria-pressed="false"').replace('data-language="en" aria-pressed="false"','data-language="en" aria-pressed="true"');
+ html=html.replace('contact?project=demoradar&amp;lang=de" style="color:inherit;text-decoration:underline;">Werbung &amp; Kontakt','contact?project=demoradar&amp;lang=en" style="color:inherit;text-decoration:underline;">Advertising &amp; contact');
  return projectBlock(html,"en");
 }
 const de=projectBlock(addSeo(original,"de"),"de");
