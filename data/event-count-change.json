@@ -2,11 +2,11 @@
   "version": 1,
   "checked_on": "2026-12-18",
   "method": "Exactly compare persisted event IDs before and after the full import on the same runner. Source disappearance does NOT establish cancellation.",
-  "before_total": 1312,
+  "before_total": 1313,
   "after_total": 1313,
-  "delta": 1,
+  "delta": 0,
   "removed_from_dataset_count": 0,
-  "added_to_dataset_count": 1,
+  "added_to_dataset_count": 0,
   "changed_event_count": 0,
   "removed_entries_are_cancellations": false,
   "source_groups": [
@@ -36,11 +36,11 @@
     },
     {
       "group": "other_source_records",
-      "before": 77,
+      "before": 78,
       "after": 78,
-      "delta": 1,
+      "delta": 0,
       "removed_ids": 0,
-      "added_ids": 1
+      "added_ids": 0
     },
     {
       "group": "police_oneoff_notices",
@@ -76,12 +76,5 @@
     }
   ],
   "removed_samples": [],
-  "added_samples": [
-    {
-      "id": "cologne-e54d4501e5bfe09a",
-      "group": "other_source_records",
-      "city": "Köln",
-      "date": "2026-12-18"
-    }
-  ]
+  "added_samples": []
 }
