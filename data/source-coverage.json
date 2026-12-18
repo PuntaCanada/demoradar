@@ -5,17 +5,37 @@
     "from": "2026-11-18",
     "to": "2026-12-25"
   },
-  "event_records": 368,
+  "event_records": 374,
   "diagnostic_video_samples": 24,
   "cities": [
     {
       "city": "Berlin",
-      "event_count": 264,
+      "event_count": 270,
       "days_with_events": 9,
-      "observed_video_title_samples": 6,
+      "observed_video_title_samples": 5,
       "observed_city_and_date_samples": 0,
       "source_count": 0,
       "source_status": []
+    },
+    {
+      "city": "Leipzig",
+      "event_count": 2,
+      "days_with_events": 1,
+      "observed_video_title_samples": 4,
+      "observed_city_and_date_samples": 0,
+      "source_count": 2,
+      "source_status": [
+        {
+          "type": "official_police_press",
+          "status": "reachable_monitor_only_not_a_feed",
+          "reuse_rights_verified": false
+        },
+        {
+          "type": "official_open_data_research",
+          "status": "reachable_monitor_only_not_a_feed",
+          "reuse_rights_verified": false
+        }
+      ]
     },
     {
       "city": "Frankfurt am Main",
@@ -48,26 +68,6 @@
       ]
     },
     {
-      "city": "Leipzig",
-      "event_count": 2,
-      "days_with_events": 1,
-      "observed_video_title_samples": 3,
-      "observed_city_and_date_samples": 0,
-      "source_count": 2,
-      "source_status": [
-        {
-          "type": "official_police_press",
-          "status": "reachable_monitor_only_not_a_feed",
-          "reuse_rights_verified": false
-        },
-        {
-          "type": "official_open_data_research",
-          "status": "reachable_monitor_only_not_a_feed",
-          "reuse_rights_verified": false
-        }
-      ]
-    },
-    {
       "city": "Hamburg",
       "event_count": 0,
       "days_with_events": 0,
@@ -77,12 +77,12 @@
       "source_status": [
         {
           "type": "official_police_assembly_authority",
-          "status": "reachable_monitor_only_not_a_feed",
+          "status": "transport_unverified",
           "reuse_rights_verified": false
         },
         {
           "type": "official_police_operational_notice",
-          "status": "transport_unverified",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         },
         {
@@ -112,21 +112,6 @@
         {
           "type": "official_consented_assembly_list",
           "status": "reachable_monitor_only_not_a_feed",
-          "reuse_rights_verified": false
-        }
-      ]
-    },
-    {
-      "city": "Bremen",
-      "event_count": 0,
-      "days_with_events": 0,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 1,
-      "source_status": [
-        {
-          "type": "official_police_press_archive",
-          "status": "http_restricted",
           "reuse_rights_verified": false
         }
       ]
@@ -277,6 +262,21 @@
         {
           "type": "official_assembly_authority_guidance",
           "status": "unavailable",
+          "reuse_rights_verified": false
+        }
+      ]
+    },
+    {
+      "city": "Bremen",
+      "event_count": 1,
+      "days_with_events": 1,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
+      "source_count": 1,
+      "source_status": [
+        {
+          "type": "official_police_press_archive",
+          "status": "http_restricted",
           "reuse_rights_verified": false
         }
       ]

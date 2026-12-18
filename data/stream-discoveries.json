@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T10:29:33.417Z",
+  "updated_at": "2026-12-18T16:26:45.356Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,7 +11,7 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 230,
+    "youtube_streams_seen": 229,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
@@ -161,6 +161,14 @@
     },
     {
       "channel": "Beobachter Live",
+      "title": "🔴 Live: Leipzig | „Abolish Frontex“ – Protest gegen EU-Grenzpolitik",
+      "url": "https://www.youtube.com/watch?v=0j1-1mqOooo",
+      "date": "2026-12-18T14:57:21Z",
+      "status": "live",
+      "match_count": 0
+    },
+    {
+      "channel": "Beobachter Live",
       "title": "🔴 Live: Hamburg | Zeit zum Handeln – Großdemo",
       "url": "https://www.youtube.com/watch?v=rsPiJR1pRTk",
       "date": "2026-12-12T12:22:36Z",
@@ -172,14 +180,6 @@
       "title": "🔵 INFO: Berlin | Demo vor der CDU-Parteizentrale",
       "url": "https://www.youtube.com/watch?v=qvg8SCQBp0c",
       "date": "2026-12-08T21:15:08Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Beobachter Live",
-      "title": "🔴 Live: Berlin | Licht an, Hass aus!",
-      "url": "https://www.youtube.com/watch?v=jQ2gDSuiRDs",
-      "date": "2026-12-08T15:42:50Z",
       "status": "recording",
       "match_count": 0
     },
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-18T10:29:33.417Z",
+      "checked_at": "2026-12-18T16:26:45.356Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
