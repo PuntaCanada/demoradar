@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked_on": "2026-12-18",
+  "checked_on": "2026-12-19",
   "method": "Exactly compare persisted event IDs before and after the full import on the same runner. Source disappearance does NOT establish cancellation.",
   "before_total": 1313,
   "after_total": 1313,
