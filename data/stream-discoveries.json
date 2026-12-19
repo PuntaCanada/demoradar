@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T23:53:26.881Z",
+  "updated_at": "2026-12-19T14:47:03.241Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,31 +11,31 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 230,
+    "youtube_streams_seen": 231,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
     {
       "channel": "Weichreite",
+      "title": "\"Wir hassen dich!\"-\"A-loch!\" Zeit zum Handeln Antifa Demo Leipzig 12.12.26",
+      "url": "https://www.youtube.com/watch?v=52DNDpaPdfU",
+      "date": "2026-12-19T14:00:07Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Weichreite",
+      "title": "Störung & Tumult bei AfD-Bühne \"Schlüpper zu eng!\" Montagsdemo & Antifa Bitterfeld 7.12.26",
+      "url": "https://www.youtube.com/watch?v=MCborYHkVPI",
+      "date": "2026-12-19T11:00:08Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Weichreite",
       "title": "Ricarda Lang geht Esssen und Ich muss 2000€ bezahlen! Das Urteil und wie Ihr mich unterstüzten könnt",
       "url": "https://www.youtube.com/watch?v=D86RMEudKKA",
       "date": "2026-12-17T17:00:06Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Weichreite",
-      "title": "Versuchter Kameraklau! \"Mit Nazis red ich nich!\"Juliane Nagel, Linke \"GenZ regelt!\" Leipzig 12.12.26",
-      "url": "https://www.youtube.com/watch?v=kbklUEwCaKU",
-      "date": "2026-12-15T17:00:10Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Weichreite",
-      "title": "Abwürgen von Interviews & der ganze große Demozug \"Zeit zum Handeln\" Antifa Leipzig 12.12.26",
-      "url": "https://www.youtube.com/watch?v=E2mwZf2RfEA",
-      "date": "2026-12-14T16:00:07Z",
       "status": "recording",
       "match_count": 0
     },
@@ -113,6 +113,14 @@
     },
     {
       "channel": "Eskalabe",
+      "title": "🔴LIVE: Solidarität mit Rigaer 94! – Demonstration gegen die Rote Zone [2K]",
+      "url": "https://www.youtube.com/watch?v=pbyKBJrG3aw",
+      "date": "2026-12-19T14:02:45Z",
+      "status": "live",
+      "match_count": 0
+    },
+    {
+      "channel": "Eskalabe",
       "title": "🔴LIVE: Bässe statt Kettensägen! Baum-Rave & Protest [2K]🎄",
       "url": "https://www.youtube.com/watch?v=CZXzoVh_uyI",
       "date": "2026-12-18T17:06:51Z",
@@ -124,14 +132,6 @@
       "title": "🔴 LIVE: Rigaer 94 – Keine Räumung! Protest [2K]",
       "url": "https://www.youtube.com/watch?v=0pGF02u75ng",
       "date": "2026-12-15T15:21:52Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Eskalabe",
-      "title": "🔴LIVE: Rigaer 94 – Keine Räumung! Protest und Polizeipräsenz in Berlin [2K]",
-      "url": "https://www.youtube.com/watch?v=9iMM04IqdOo",
-      "date": "2026-12-15T03:28:43Z",
       "status": "recording",
       "match_count": 0
     },
@@ -161,6 +161,14 @@
     },
     {
       "channel": "Beobachter Live",
+      "title": "🔴 Live: Berlin | Protest gegen AfD-Büro – Gropiusstadt",
+      "url": "https://www.youtube.com/watch?v=CjWC8z0mBWg",
+      "date": "2026-12-19T09:42:25Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Beobachter Live",
       "title": "🔴 Live: Leipzig | „Abolish Frontex“ – Protest gegen EU-Grenzpolitik",
       "url": "https://www.youtube.com/watch?v=0j1-1mqOooo",
       "date": "2026-12-18T14:57:21Z",
@@ -176,11 +184,11 @@
       "match_count": 0
     },
     {
-      "channel": "Beobachter Live",
-      "title": "🔵 INFO: Berlin | Demo vor der CDU-Parteizentrale",
-      "url": "https://www.youtube.com/watch?v=qvg8SCQBp0c",
-      "date": "2026-12-08T21:15:08Z",
-      "status": "recording",
+      "channel": "DauerwelleDemoReport",
+      "title": "Warum ich? - Übertragung der Kundgebung in Nidda vor dem Film",
+      "url": "https://www.youtube.com/watch?v=34xO5nktlOQ",
+      "date": "2026-12-19T13:28:55Z",
+      "status": "live",
       "match_count": 0
     },
     {
@@ -198,14 +206,6 @@
       "date": "2026-12-13T14:54:41Z",
       "status": "recording",
       "match_count": 0
-    },
-    {
-      "channel": "DauerwelleDemoReport",
-      "title": "Gen Z Demo in Frankfurt - Friedlich oder eskaliert es wieder?",
-      "url": "https://www.youtube.com/watch?v=EYpqxxHigds",
-      "date": "2026-12-12T13:11:17Z",
-      "status": "recording",
-      "match_count": 0
     }
   ],
   "candidates": [
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-18T23:53:26.881Z",
+      "checked_at": "2026-12-19T14:47:03.241Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
