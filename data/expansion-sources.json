@@ -71,9 +71,8 @@
       "parser": null,
       "data_rights": "Single police after-action report, no verified open event-data reuse licence; retain as original link only",
       "scope": "Official police retrospective report from 4 September 2026 about assemblies in Magdeburg; not a future calendar or RSS/API event feed",
-      "status": "transport_unverified",
-      "checked_on": "2026-12-20",
-      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+      "status": "reachable_archive_only",
+      "checked_on": "2026-12-20"
     },
     {
       "city": "Halle (Saale)",
@@ -170,8 +169,9 @@
       "parser": null,
       "data_rights": "Individual city press notice, no recurring feed or blanket reuse permission; link only",
       "scope": "Historical official notice from 2026; do not infer future scheduled assemblies",
-      "status": "reachable_monitor_only_not_a_feed",
-      "checked_on": "2026-12-20"
+      "status": "transport_unverified",
+      "checked_on": "2026-12-20",
+      "error": "URLError: <urlopen error timed out>"
     },
     {
       "city": "Braunschweig",
@@ -282,8 +282,9 @@
       "parser": null,
       "data_rights": "Official notice used as a citation only; no confirmed complete licensed event calendar",
       "scope": "Police confirms several assemblies on 20 Nov 2026 but not unique event titles/time/place; never import events from a drone restriction window",
-      "status": "reachable_monitor_only_not_a_feed",
-      "checked_on": "2026-12-20"
+      "status": "transport_unverified",
+      "checked_on": "2026-12-20",
+      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "city": "Bremen",
@@ -293,9 +294,9 @@
       "parser": null,
       "data_rights": "Public police press archive, no verified general event-data license; link and monitor only",
       "scope": "Occasional press notices mention assemblies, but this is not an official upcoming-assemblies feed",
-      "status": "http_restricted",
+      "status": "transport_unverified",
       "checked_on": "2026-12-20",
-      "error": "HTTP 403"
+      "error": "URLError: <urlopen error timed out>"
     },
     {
       "city": "Hamburg",
