@@ -9,11 +9,11 @@
       "status": "ok",
       "last_checked": "2026-12-20",
       "last_success": {
-        "count": 1213,
+        "count": 1178,
         "checked_on": "2026-12-20"
       },
-      "baseline_count": 1213,
-      "observed_count": 1213,
+      "baseline_count": 1178,
+      "observed_count": 1178,
       "issues": [],
       "note": "Observation only. No conclusion about actual protests, cancellations or state-wide completeness."
     },
@@ -24,11 +24,11 @@
       "status": "ok",
       "last_checked": "2026-12-20",
       "last_success": {
-        "count": 17,
+        "count": 15,
         "checked_on": "2026-12-20"
       },
-      "baseline_count": 17,
-      "observed_count": 17,
+      "baseline_count": 15,
+      "observed_count": 15,
       "issues": [],
       "note": "Observation only. No conclusion about actual protests, cancellations or state-wide completeness."
     },
