@@ -27,7 +27,7 @@
       "source_status": [
         {
           "type": "official_police_historical_notice",
-          "status": "transport_unverified",
+          "status": "reachable_archive_only",
           "reuse_rights_verified": false
         }
       ]
@@ -97,7 +97,7 @@
         },
         {
           "type": "official_police_operational_notice",
-          "status": "reachable_monitor_only_not_a_feed",
+          "status": "transport_unverified",
           "reuse_rights_verified": false
         },
         {
@@ -171,7 +171,7 @@
       "source_status": [
         {
           "type": "official_city_press",
-          "status": "reachable_monitor_only_not_a_feed",
+          "status": "transport_unverified",
           "reuse_rights_verified": false
         }
       ]
@@ -354,7 +354,7 @@
       "source_status": [
         {
           "type": "official_police_press_archive",
-          "status": "http_restricted",
+          "status": "transport_unverified",
           "reuse_rights_verified": false
         }
       ]
