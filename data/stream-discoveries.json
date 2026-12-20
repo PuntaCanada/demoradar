@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T05:00:21.889Z",
+  "updated_at": "2026-12-20T10:45:37.438Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -137,6 +137,14 @@
     },
     {
       "channel": "Schmidtkes Welt",
+      "title": "❗LIVE❗in Berlin: Kundgebung: \"Weihnachtsmärkte statt Winter- oder Genußmärkte!“ | 20.12.2026",
+      "url": "https://www.youtube.com/watch?v=XFmU5JUlfKI",
+      "date": "2026-12-20T10:36:44Z",
+      "status": "live",
+      "match_count": 0
+    },
+    {
+      "channel": "Schmidtkes Welt",
       "title": "Tag X Antifa-Demo \"Rigaer94 verteidigen\" | 15.12.2026 Berlin",
       "url": "https://www.youtube.com/watch?v=qQKuBHWcBVQ",
       "date": "2026-12-16T17:00:10Z",
@@ -148,14 +156,6 @@
       "title": "❗LIVE❗in Berlin: Tag X Demonstration: \"Rigaer 94 verteidigen!\" | 15.12.2026",
       "url": "https://www.youtube.com/watch?v=4hMfADwcrzU",
       "date": "2026-12-15T17:52:02Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Schmidtkes Welt",
-      "title": "❗LIVE❗in Berlin: Räumung Rigaer Straße 94 \"Rigaer 94 verteidigen!\" | 15.12.2026",
-      "url": "https://www.youtube.com/watch?v=FBtAfOZ-13U",
-      "date": "2026-12-15T03:23:38Z",
       "status": "recording",
       "match_count": 0
     },
@@ -185,17 +185,17 @@
     },
     {
       "channel": "DauerwelleDemoReport",
-      "title": "Warum ich? - Übertragung der Kundgebung in Nidda vor dem Film",
-      "url": "https://www.youtube.com/watch?v=34xO5nktlOQ",
-      "date": "2026-12-19T13:28:55Z",
+      "title": "Diskussion nach dem Film mit dem Filmemacher Mario Nieswandt",
+      "url": "https://www.youtube.com/watch?v=hplwRylEcOg",
+      "date": "2026-12-19T17:29:28Z",
       "status": "recording",
       "match_count": 0
     },
     {
       "channel": "DauerwelleDemoReport",
-      "title": "Diskussion nach dem Film mit dem Filmemacher Mario Nieswandt",
-      "url": "https://www.youtube.com/watch?v=hplwRylEcOg",
-      "date": "2026-12-19T17:29:28Z",
+      "title": "Warum ich? - Übertragung der Kundgebung in Nidda vor dem Film",
+      "url": "https://www.youtube.com/watch?v=34xO5nktlOQ",
+      "date": "2026-12-19T13:28:55Z",
       "status": "recording",
       "match_count": 0
     },
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-20T05:00:21.889Z",
+      "checked_at": "2026-12-20T10:45:37.438Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
