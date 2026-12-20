@@ -5,13 +5,13 @@
     "from": "2026-11-20",
     "to": "2026-12-27"
   },
-  "event_records": 360,
+  "event_records": 317,
   "diagnostic_video_samples": 24,
   "cities": [
     {
       "city": "Berlin",
-      "event_count": 260,
-      "days_with_events": 11,
+      "event_count": 217,
+      "days_with_events": 9,
       "observed_video_title_samples": 4,
       "observed_city_and_date_samples": 2,
       "source_count": 0,
@@ -21,13 +21,13 @@
       "city": "Magdeburg",
       "event_count": 0,
       "days_with_events": 0,
-      "observed_video_title_samples": 3,
+      "observed_video_title_samples": 2,
       "observed_city_and_date_samples": 0,
       "source_count": 1,
       "source_status": [
         {
           "type": "official_police_historical_notice",
-          "status": "reachable_archive_only",
+          "status": "transport_unverified",
           "reuse_rights_verified": false
         }
       ]
@@ -77,17 +77,17 @@
       "source_status": [
         {
           "type": "official_police_assembly_authority",
-          "status": "transport_unverified",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         },
         {
           "type": "official_police_operational_notice",
-          "status": "transport_unverified",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         },
         {
           "type": "official_registration_information",
-          "status": "transport_unverified",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         }
       ]
@@ -156,7 +156,7 @@
       "source_status": [
         {
           "type": "official_police_historical_notice",
-          "status": "transport_unverified",
+          "status": "reachable_archive_only",
           "reuse_rights_verified": false
         }
       ]

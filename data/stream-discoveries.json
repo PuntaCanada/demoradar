@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T10:45:37.438Z",
+  "updated_at": "2026-12-20T15:54:11.771Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -41,25 +41,25 @@
     },
     {
       "channel": "Utopia TV Deutschland",
+      "title": "LIVE ❗ Magdeburg Gedenktag 🕯️ Anschlag Weihnachtsmarkt MP Ulrich Siegmund Kranzniederlegung 20.12.",
+      "url": "https://www.youtube.com/watch?v=roidfWMk4io",
+      "date": "2026-12-20T15:27:44Z",
+      "status": "live",
+      "match_count": 0
+    },
+    {
+      "channel": "Utopia TV Deutschland",
+      "title": "LIVE ❗ ESN Weihnachtsmarkt Ulrich SIEGMUND in Möser AfD Mary Khan Alexander Sell Sachsen-Anhalt",
+      "url": "https://www.youtube.com/watch?v=TApV0Bi191g",
+      "date": "2026-12-20T12:08:47Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Utopia TV Deutschland",
       "title": "LIVE ❗ Ulrich SIEGMUND Kündigung Rundfunkstaatsverträge GEZ AfD Landtag Sachsen-Anhalt Magdeburg",
       "url": "https://www.youtube.com/watch?v=0V8IuXoFmgs",
       "date": "2026-12-16T12:06:27Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Utopia TV Deutschland",
-      "title": "LIVE ❗ Ulrich SIEGMUND Kündigung Rundfunkstaatsverträge GEZ AfD Landtag Sachsen-Anhalt Magdeburg",
-      "url": "https://www.youtube.com/watch?v=IBALZfUvhak",
-      "date": "2026-12-16T08:04:22Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Utopia TV Deutschland",
-      "title": "LIVE ❗Landtag Sachsen-Anhalt AfD Regierung Opposition Magdeburg Martin Reichardt Ulrich Siegmund",
-      "url": "https://www.youtube.com/watch?v=tnzTY0aIrgc",
-      "date": "2026-12-15T14:57:23Z",
       "status": "recording",
       "match_count": 0
     },
@@ -140,7 +140,7 @@
       "title": "❗LIVE❗in Berlin: Kundgebung: \"Weihnachtsmärkte statt Winter- oder Genußmärkte!“ | 20.12.2026",
       "url": "https://www.youtube.com/watch?v=XFmU5JUlfKI",
       "date": "2026-12-20T10:36:44Z",
-      "status": "live",
+      "status": "recording",
       "match_count": 0
     },
     {
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-20T10:45:37.438Z",
+      "checked_at": "2026-12-20T15:54:11.771Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
