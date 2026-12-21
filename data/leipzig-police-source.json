@@ -1,8 +1,7 @@
 {
   "source": "https://www.polizei.sachsen.de/de/einsatz-anlaesslich-des-schuelerstreiks-und-des-protestes-der-generation-z-am-20-november-2026-44497.html",
   "mode": "strict_original_police_notice",
-  "status": "verified_notice",
-  "count": 2,
-  "rights": "Factual event fields with citation only; no press article/images republished",
-  "checked_at": "2026-12-20T21:47:37.949904+00:00"
+  "status": "outside_retention_window",
+  "count": 0,
+  "rights": "Factual event fields with citation only; no press article/images republished"
 }

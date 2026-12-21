@@ -1,13 +1,13 @@
 {
   "mode": "allowlisted_police_press_facts_only",
-  "checked_at": "2026-11-29T17:48:29.525666+00:00",
+  "checked_at": "2026-12-21T05:55:32.561982+00:00",
   "sources": [
     {
       "url": "https://www.presseportal.de/blaulicht/pm/12415/6393559",
-      "status": "verified_notice",
-      "count": 2
+      "status": "outside_retention_window",
+      "count": 0
     }
   ],
-  "imported": 2,
+  "imported": 0,
   "rights": "Only unprotected factual title/date/time/attribution extracted; no article text/images reused"
 }
