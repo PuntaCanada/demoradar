@@ -5,12 +5,12 @@
     "from": "2026-11-21",
     "to": "2026-12-28"
   },
-  "event_records": 323,
+  "event_records": 286,
   "diagnostic_video_samples": 24,
   "cities": [
     {
       "city": "Berlin",
-      "event_count": 236,
+      "event_count": 204,
       "days_with_events": 10,
       "observed_video_title_samples": 4,
       "observed_city_and_date_samples": 2,
@@ -92,12 +92,12 @@
       "source_status": [
         {
           "type": "official_police_assembly_authority",
-          "status": "reachable_monitor_only_not_a_feed",
+          "status": "transport_unverified",
           "reuse_rights_verified": false
         },
         {
           "type": "official_police_operational_notice",
-          "status": "transport_unverified",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         },
         {
@@ -180,7 +180,7 @@
       "source_status": [
         {
           "type": "official_police_historical_notice",
-          "status": "reachable_archive_only",
+          "status": "transport_unverified",
           "reuse_rights_verified": false
         }
       ]
@@ -195,7 +195,7 @@
       "source_status": [
         {
           "type": "official_city_press",
-          "status": "transport_unverified",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         }
       ]
@@ -315,6 +315,21 @@
       ]
     },
     {
+      "city": "Bremen",
+      "event_count": 1,
+      "days_with_events": 1,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
+      "source_count": 1,
+      "source_status": [
+        {
+          "type": "official_police_press_archive",
+          "status": "http_restricted",
+          "reuse_rights_verified": false
+        }
+      ]
+    },
+    {
       "city": "Landsberg am Lech",
       "event_count": 1,
       "days_with_events": 1,
@@ -352,21 +367,6 @@
       "observed_city_and_date_samples": 0,
       "source_count": 0,
       "source_status": []
-    },
-    {
-      "city": "Bremen",
-      "event_count": 2,
-      "days_with_events": 2,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 1,
-      "source_status": [
-        {
-          "type": "official_police_press_archive",
-          "status": "transport_unverified",
-          "reuse_rights_verified": false
-        }
-      ]
     },
     {
       "city": "Köln",
