@@ -3,7 +3,7 @@
   "source_name": "Polizei Berlin – Versammlungsbehörde",
   "license_note": "Lizenzbedingungen der Originalquelle prüfen; keine CC-Freigabe behaupten",
   "updated_at": "2026-12-20T12:38:44.347Z",
-  "count": 1267,
+  "count": 1271,
   "events": [
     {
       "id": "cologne-66bbdcaac04142a5",
@@ -2376,7 +2376,7 @@
       "route": "",
       "organizer": "Demokratische Montagsaktion/Montag Tag des Widerstands/Dresden",
       "registered_participants": "30",
-      "event_status": "beschieden",
+      "event_status": "abgemeldet",
       "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
       "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
       "source_status": "behördlich veröffentlicht"
@@ -2483,6 +2483,25 @@
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "dresden-66462f1d952554ae",
+      "country": "DE",
+      "state": "Sachsen",
+      "city": "Dresden",
+      "date": "2026-12-22",
+      "start": "15:00",
+      "end": "17:00",
+      "title": "Für das Leben",
+      "location": "Schloßplatz",
+      "postal_code": "",
+      "route": "",
+      "organizer": "Freie Baptisten Gemeinde Dresden n.e.v.",
+      "registered_participants": "5",
+      "event_status": "beschieden",
+      "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
+      "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
+      "source_status": "behördlich veröffentlicht"
     },
     {
       "id": "berlin-v2-21f9325e8d108b6e6f7322064a43bbe1",
@@ -3819,6 +3838,26 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "rostock-f545f0ab19f15fdc",
+      "country": "DE",
+      "state": "Mecklenburg-Vorpommern",
+      "city": "Rostock",
+      "date": "2027-01-04",
+      "start": "17:00",
+      "end": "19:00",
+      "title": "Montagskundgebung gegen Kriegspolitik, Sozial- und Arbeitsplatzabbau und Umweltkatastrophe",
+      "postal_code": "",
+      "location": "öffentliche Gehwegfläche auf der Kröpeliner Straße im Bereich des Brunnens der Lebensfreude (Universitätsplatz)",
+      "route": "",
+      "kind": "„Montagskundgebung gegen Kriegspolitik, Sozial- und Arbeitsplatzabbau und Umweltkatastrophe“",
+      "organizer": "",
+      "registered_participants": "ca. 20 Personen",
+      "event_status": "beschieden",
+      "source": "Hanse- und Universitätsstadt Rostock",
+      "source_url": "https://rathaus.rostock.de/de/versammlungen/343356?r=artikellink",
+      "source_status": "behördlich veröffentlicht"
+    },
+    {
       "id": "berlin-v2-04eed8ab2b652e4da8a42e44f99139b4",
       "country": "DE",
       "state": "Berlin",
@@ -3865,6 +3904,26 @@
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "rostock-63b80374c8679058",
+      "country": "DE",
+      "state": "Mecklenburg-Vorpommern",
+      "city": "Rostock",
+      "date": "2027-01-04",
+      "start": "18:00",
+      "end": "20:00",
+      "title": "Montagsdemo Frieden",
+      "postal_code": "",
+      "location": "öffentliche Gehwegfläche der Breite(n) Straße im Bereich des nördlichen Endes",
+      "route": "",
+      "kind": "Kundgebung",
+      "organizer": "",
+      "registered_participants": "ca. 50 Personen",
+      "event_status": "beschieden",
+      "source": "Hanse- und Universitätsstadt Rostock",
+      "source_url": "https://rathaus.rostock.de/de/versammlungen/343356?r=artikellink",
+      "source_status": "behördlich veröffentlicht"
     },
     {
       "id": "berlin-v2-8871c52bf4b9bcf4525c0d980161b3cc",
@@ -8391,6 +8450,25 @@
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "dresden-26783322ce4eaa74",
+      "country": "DE",
+      "state": "Sachsen",
+      "city": "Dresden",
+      "date": "2027-02-24",
+      "start": "",
+      "end": "",
+      "title": "5 Jahre Solidarität mit der Ukraine",
+      "location": "",
+      "postal_code": "",
+      "route": "",
+      "organizer": "",
+      "registered_participants": "1000",
+      "event_status": "angemeldet",
+      "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
+      "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
+      "source_status": "behördlich veröffentlicht"
     },
     {
       "id": "berlin-v2-e7b68a39745755f6a6422c70340cb828",
@@ -20455,6 +20533,16 @@
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Polizei Berlin",
+      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
+    },
+    {
+      "name": "Stadt Rostock",
+      "url": "https://rathaus.rostock.de/de/versammlungen/343356?r=artikellink"
     }
   ]
 }

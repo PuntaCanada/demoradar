@@ -2,12 +2,12 @@
   "version": 1,
   "checked_on": "2026-12-21",
   "method": "Exactly compare persisted event IDs before and after the full import on the same runner. Source disappearance does NOT establish cancellation.",
-  "before_total": 1278,
-  "after_total": 1267,
-  "delta": -11,
-  "removed_from_dataset_count": 11,
-  "added_to_dataset_count": 0,
-  "changed_event_count": 0,
+  "before_total": 1267,
+  "after_total": 1271,
+  "delta": 4,
+  "removed_from_dataset_count": 0,
+  "added_to_dataset_count": 4,
+  "changed_event_count": 1,
   "removed_entries_are_cancellations": false,
   "source_groups": [
     {
@@ -16,14 +16,6 @@
       "after": 1178,
       "delta": 0,
       "removed_ids": 0,
-      "added_ids": 0
-    },
-    {
-      "group": "freiburg_official_oneoffs",
-      "before": 3,
-      "after": 0,
-      "delta": -3,
-      "removed_ids": 3,
       "added_ids": 0
     },
     {
@@ -37,17 +29,17 @@
     {
       "group": "other_source_records",
       "before": 78,
-      "after": 78,
-      "delta": 0,
+      "after": 82,
+      "delta": 4,
       "removed_ids": 0,
-      "added_ids": 0
+      "added_ids": 4
     },
     {
       "group": "police_oneoff_notices",
-      "before": 9,
+      "before": 1,
       "after": 1,
-      "delta": -8,
-      "removed_ids": 8,
+      "delta": 0,
+      "removed_ids": 0,
       "added_ids": 0
     },
     {
@@ -75,73 +67,31 @@
       "added_ids": 0
     }
   ],
-  "removed_samples": [
+  "removed_samples": [],
+  "added_samples": [
     {
-      "id": "freiburg-16f54721a883b7fb",
-      "group": "freiburg_official_oneoffs",
-      "city": "Freiburg im Breisgau",
-      "date": "2026-11-20"
+      "id": "dresden-26783322ce4eaa74",
+      "group": "other_source_records",
+      "city": "Dresden",
+      "date": "2027-02-24"
     },
     {
-      "id": "freiburg-33499fbe14df0fa7",
-      "group": "freiburg_official_oneoffs",
-      "city": "Freiburg im Breisgau",
-      "date": "2026-11-20"
+      "id": "dresden-66462f1d952554ae",
+      "group": "other_source_records",
+      "city": "Dresden",
+      "date": "2026-12-22"
     },
     {
-      "id": "freiburg-65a95c33a35a1162",
-      "group": "freiburg_official_oneoffs",
-      "city": "Freiburg im Breisgau",
-      "date": "2026-11-20"
+      "id": "rostock-63b80374c8679058",
+      "group": "other_source_records",
+      "city": "Rostock",
+      "date": "2027-01-04"
     },
     {
-      "id": "police-cologne-56b73605c84b93d1",
-      "group": "police_oneoff_notices",
-      "city": "Köln",
-      "date": "2026-11-20"
-    },
-    {
-      "id": "police-cologne-f0738361372a71b2",
-      "group": "police_oneoff_notices",
-      "city": "Köln",
-      "date": "2026-11-20"
-    },
-    {
-      "id": "police-dortmund-5eec8dad0e7e223a",
-      "group": "police_oneoff_notices",
-      "city": "Dortmund",
-      "date": "2026-11-20"
-    },
-    {
-      "id": "police-leipzig-35d02c0eda686b0d",
-      "group": "police_oneoff_notices",
-      "city": "Leipzig",
-      "date": "2026-11-20"
-    },
-    {
-      "id": "police-leipzig-d5135ce498c7dcc0",
-      "group": "police_oneoff_notices",
-      "city": "Leipzig",
-      "date": "2026-11-20"
-    },
-    {
-      "id": "police-nrw-00fb7ffd992b1f7d",
-      "group": "police_oneoff_notices",
-      "city": "Münster",
-      "date": "2026-11-20"
-    },
-    {
-      "id": "police-nrw-a1170afcef4cd4f3",
-      "group": "police_oneoff_notices",
-      "city": "Münster",
-      "date": "2026-11-20"
-    },
-    {
-      "id": "police-nrw-ac5130fbcf80de25",
-      "group": "police_oneoff_notices",
-      "city": "Bonn",
-      "date": "2026-11-20"
+      "id": "rostock-f545f0ab19f15fdc",
+      "group": "other_source_records",
+      "city": "Rostock",
+      "date": "2027-01-04"
     }
-  ],
-  "added_samples": []
+  ]
 }
