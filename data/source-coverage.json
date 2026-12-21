@@ -2,20 +2,40 @@
   "version": 1,
   "method": "Read-only diagnostic; only imported, attributable event IDs are counted. Title samples are not evidence of official registration.",
   "window": {
-    "from": "2026-11-20",
-    "to": "2026-12-27"
+    "from": "2026-11-21",
+    "to": "2026-12-28"
   },
-  "event_records": 317,
+  "event_records": 323,
   "diagnostic_video_samples": 24,
   "cities": [
     {
       "city": "Berlin",
-      "event_count": 217,
-      "days_with_events": 9,
+      "event_count": 236,
+      "days_with_events": 10,
       "observed_video_title_samples": 4,
       "observed_city_and_date_samples": 2,
       "source_count": 0,
       "source_status": []
+    },
+    {
+      "city": "Leipzig",
+      "event_count": 0,
+      "days_with_events": 0,
+      "observed_video_title_samples": 2,
+      "observed_city_and_date_samples": 0,
+      "source_count": 2,
+      "source_status": [
+        {
+          "type": "official_police_press",
+          "status": "reachable_monitor_only_not_a_feed",
+          "reuse_rights_verified": false
+        },
+        {
+          "type": "official_open_data_research",
+          "status": "reachable_monitor_only_not_a_feed",
+          "reuse_rights_verified": false
+        }
+      ]
     },
     {
       "city": "Magdeburg",
@@ -43,26 +63,6 @@
         {
           "type": "official_city_press",
           "status": "http_restricted",
-          "reuse_rights_verified": false
-        }
-      ]
-    },
-    {
-      "city": "Leipzig",
-      "event_count": 2,
-      "days_with_events": 1,
-      "observed_video_title_samples": 2,
-      "observed_city_and_date_samples": 0,
-      "source_count": 2,
-      "source_status": [
-        {
-          "type": "official_police_press",
-          "status": "reachable_monitor_only_not_a_feed",
-          "reuse_rights_verified": false
-        },
-        {
-          "type": "official_open_data_research",
-          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         }
       ]
@@ -117,6 +117,15 @@
       "source_status": []
     },
     {
+      "city": "Bonn",
+      "event_count": 0,
+      "days_with_events": 0,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
+      "source_count": 0,
+      "source_status": []
+    },
+    {
       "city": "Braunschweig",
       "event_count": 0,
       "days_with_events": 0,
@@ -126,6 +135,21 @@
       "source_status": [
         {
           "type": "official_consented_assembly_list",
+          "status": "reachable_monitor_only_not_a_feed",
+          "reuse_rights_verified": false
+        }
+      ]
+    },
+    {
+      "city": "Dortmund",
+      "event_count": 0,
+      "days_with_events": 0,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
+      "source_count": 1,
+      "source_status": [
+        {
+          "type": "official_municipal_publications",
           "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         }
@@ -190,6 +214,15 @@
           "reuse_rights_verified": false
         }
       ]
+    },
+    {
+      "city": "Münster",
+      "event_count": 0,
+      "days_with_events": 0,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
+      "source_count": 0,
+      "source_status": []
     },
     {
       "city": "Polizei Hessen Meldungen",
@@ -282,30 +315,6 @@
       ]
     },
     {
-      "city": "Bonn",
-      "event_count": 1,
-      "days_with_events": 1,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 0,
-      "source_status": []
-    },
-    {
-      "city": "Dortmund",
-      "event_count": 1,
-      "days_with_events": 1,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 1,
-      "source_status": [
-        {
-          "type": "official_municipal_publications",
-          "status": "reachable_monitor_only_not_a_feed",
-          "reuse_rights_verified": false
-        }
-      ]
-    },
-    {
       "city": "Landsberg am Lech",
       "event_count": 1,
       "days_with_events": 1,
@@ -360,18 +369,24 @@
       ]
     },
     {
-      "city": "Münster",
-      "event_count": 2,
-      "days_with_events": 1,
+      "city": "Köln",
+      "event_count": 5,
+      "days_with_events": 3,
       "observed_video_title_samples": 0,
       "observed_city_and_date_samples": 0,
-      "source_count": 0,
-      "source_status": []
+      "source_count": 1,
+      "source_status": [
+        {
+          "type": "official_city_traffic_calendar",
+          "status": "reachable_parser_configured",
+          "reuse_rights_verified": false
+        }
+      ]
     },
     {
       "city": "Jena",
-      "event_count": 7,
-      "days_with_events": 6,
+      "event_count": 6,
+      "days_with_events": 5,
       "observed_video_title_samples": 0,
       "observed_city_and_date_samples": 0,
       "source_count": 0,
@@ -388,21 +403,6 @@
         {
           "type": "official_assembly_upcoming_html",
           "status": "reachable_upcoming_list_research_only",
-          "reuse_rights_verified": false
-        }
-      ]
-    },
-    {
-      "city": "Köln",
-      "event_count": 10,
-      "days_with_events": 4,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 1,
-      "source_status": [
-        {
-          "type": "official_city_traffic_calendar",
-          "status": "reachable_parser_configured",
           "reuse_rights_verified": false
         }
       ]
