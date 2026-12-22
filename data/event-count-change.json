@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "checked_on": "2026-12-21",
+  "checked_on": "2026-12-22",
   "method": "Exactly compare persisted event IDs before and after the full import on the same runner. Source disappearance does NOT establish cancellation.",
-  "before_total": 1267,
-  "after_total": 1271,
-  "delta": 4,
-  "removed_from_dataset_count": 0,
-  "added_to_dataset_count": 4,
-  "changed_event_count": 1,
+  "before_total": 1271,
+  "after_total": 1269,
+  "delta": -2,
+  "removed_from_dataset_count": 2,
+  "added_to_dataset_count": 0,
+  "changed_event_count": 0,
   "removed_entries_are_cancellations": false,
   "source_groups": [
     {
@@ -28,18 +28,18 @@
     },
     {
       "group": "other_source_records",
-      "before": 78,
-      "after": 82,
-      "delta": 4,
-      "removed_ids": 0,
-      "added_ids": 4
+      "before": 82,
+      "after": 81,
+      "delta": -1,
+      "removed_ids": 1,
+      "added_ids": 0
     },
     {
       "group": "police_oneoff_notices",
       "before": 1,
-      "after": 1,
-      "delta": 0,
-      "removed_ids": 0,
+      "after": 0,
+      "delta": -1,
+      "removed_ids": 1,
       "added_ids": 0
     },
     {
@@ -67,31 +67,19 @@
       "added_ids": 0
     }
   ],
-  "removed_samples": [],
-  "added_samples": [
+  "removed_samples": [
     {
-      "id": "dresden-26783322ce4eaa74",
-      "group": "other_source_records",
-      "city": "Dresden",
-      "date": "2027-02-24"
+      "id": "police-bad-oldesloe-4c3e5b08ea588799",
+      "group": "police_oneoff_notices",
+      "city": "Bad Oldesloe",
+      "date": "2026-11-21"
     },
     {
-      "id": "dresden-66462f1d952554ae",
-      "group": "other_source_records",
-      "city": "Dresden",
-      "date": "2026-12-22"
-    },
-    {
-      "id": "rostock-63b80374c8679058",
+      "id": "rostock-6acc7e5be12eb1d7",
       "group": "other_source_records",
       "city": "Rostock",
-      "date": "2027-01-04"
-    },
-    {
-      "id": "rostock-f545f0ab19f15fdc",
-      "group": "other_source_records",
-      "city": "Rostock",
-      "date": "2027-01-04"
+      "date": "2026-12-21"
     }
-  ]
+  ],
+  "added_samples": []
 }
