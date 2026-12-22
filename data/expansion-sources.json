@@ -72,7 +72,7 @@
       "scope": "Official police retrospective report from 4 September 2026 about assemblies in Magdeburg; not a future calendar or RSS/API event feed",
       "status": "transport_unverified",
       "checked_on": "2026-12-22",
-      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+      "error": "URLError: <urlopen error timed out>"
     },
     {
       "city": "Halle (Saale)",
@@ -84,7 +84,7 @@
       "scope": "Official police retrospective notice about November 2026 assemblies in Halle (Saale); dates must not be interpreted as upcoming",
       "status": "transport_unverified",
       "checked_on": "2026-12-22",
-      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+      "error": "URLError: <urlopen error timed out>"
     },
     {
       "city": "Schwerin",
@@ -128,8 +128,9 @@
       "parser": null,
       "data_rights": "Official online registration service listing; not an open event feed and no event-data reuse permission; monitor only",
       "scope": "State online service directory includes registering an assembly; no published calendar confirmed",
-      "status": "reachable_monitor_only_not_a_feed",
-      "checked_on": "2026-12-22"
+      "status": "transport_unverified",
+      "checked_on": "2026-12-22",
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "city": "Landsberg am Lech",
@@ -141,7 +142,7 @@
       "scope": "Landkreis Landsberg am Lech official HTML table of notified assemblies; can include recurring series and internally inconsistent weekday/date; not an automated import",
       "status": "reachable_monitor_only_not_a_feed",
       "checked_on": "2026-12-22",
-      "bytes_checked": 74962,
+      "bytes_checked": 74965,
       "date_conflicts": [],
       "documented_date_discrepancy": {
         "observed_on": "2026-11-20",
@@ -271,8 +272,9 @@
       "parser": null,
       "data_rights": "Official authority contact and application guidance, not an event feed or reuse permission",
       "scope": "Contact route to official assembly authority; do not import registrations without permission",
-      "status": "reachable_monitor_only_not_a_feed",
-      "checked_on": "2026-12-22"
+      "status": "transport_unverified",
+      "checked_on": "2026-12-22",
+      "error": "URLError: <urlopen error timed out>"
     },
     {
       "city": "Hamburg",
@@ -282,8 +284,9 @@
       "parser": null,
       "data_rights": "Official notice used as a citation only; no confirmed complete licensed event calendar",
       "scope": "Police confirms several assemblies on 20 Nov 2026 but not unique event titles/time/place; never import events from a drone restriction window",
-      "status": "reachable_monitor_only_not_a_feed",
-      "checked_on": "2026-12-22"
+      "status": "transport_unverified",
+      "checked_on": "2026-12-22",
+      "error": "URLError: <urlopen error timed out>"
     },
     {
       "city": "Bremen",
@@ -305,8 +308,9 @@
       "parser": null,
       "data_rights": "Not an event feed; no bulk licence applicable",
       "scope": "Registration rules and contacts only; not a future event source",
-      "status": "reachable_monitor_only_not_a_feed",
-      "checked_on": "2026-12-22"
+      "status": "transport_unverified",
+      "checked_on": "2026-12-22",
+      "error": "URLError: <urlopen error timed out>"
     }
   ]
 }
