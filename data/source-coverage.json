@@ -5,12 +5,12 @@
     "from": "2026-11-22",
     "to": "2026-12-29"
   },
-  "event_records": 275,
+  "event_records": 256,
   "diagnostic_video_samples": 24,
   "cities": [
     {
       "city": "Berlin",
-      "event_count": 192,
+      "event_count": 177,
       "days_with_events": 11,
       "observed_video_title_samples": 4,
       "observed_city_and_date_samples": 2,
@@ -222,6 +222,21 @@
       ]
     },
     {
+      "city": "Landsberg am Lech",
+      "event_count": 0,
+      "days_with_events": 0,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
+      "source_count": 1,
+      "source_status": [
+        {
+          "type": "official_assembly_list_html",
+          "status": "transport_unverified",
+          "reuse_rights_verified": false
+        }
+      ]
+    },
+    {
       "city": "Münster",
       "event_count": 0,
       "days_with_events": 0,
@@ -345,21 +360,6 @@
       ]
     },
     {
-      "city": "Landsberg am Lech",
-      "event_count": 1,
-      "days_with_events": 1,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 1,
-      "source_status": [
-        {
-          "type": "official_assembly_list_html",
-          "status": "reachable_monitor_only_not_a_feed",
-          "reuse_rights_verified": false
-        }
-      ]
-    },
-    {
       "city": "Potsdam",
       "event_count": 1,
       "days_with_events": 1,
@@ -384,18 +384,9 @@
       "source_status": []
     },
     {
-      "city": "Jena",
-      "event_count": 6,
-      "days_with_events": 5,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 0,
-      "source_status": []
-    },
-    {
       "city": "Weimar",
-      "event_count": 7,
-      "days_with_events": 7,
+      "event_count": 5,
+      "days_with_events": 5,
       "observed_video_title_samples": 0,
       "observed_city_and_date_samples": 0,
       "source_count": 1,
@@ -406,6 +397,15 @@
           "reuse_rights_verified": false
         }
       ]
+    },
+    {
+      "city": "Jena",
+      "event_count": 6,
+      "days_with_events": 5,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
+      "source_count": 0,
+      "source_status": []
     }
   ],
   "missing_official_feed_warning": "City count 0 does not prove no demonstrations. No stream-derived events are imported."
