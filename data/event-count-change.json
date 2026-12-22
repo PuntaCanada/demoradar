@@ -2,11 +2,11 @@
   "version": 1,
   "checked_on": "2026-12-22",
   "method": "Exactly compare persisted event IDs before and after the full import on the same runner. Source disappearance does NOT establish cancellation.",
-  "before_total": 1269,
-  "after_total": 1270,
-  "delta": 1,
-  "removed_from_dataset_count": 0,
-  "added_to_dataset_count": 1,
+  "before_total": 1270,
+  "after_total": 1269,
+  "delta": -1,
+  "removed_from_dataset_count": 1,
+  "added_to_dataset_count": 0,
   "changed_event_count": 0,
   "removed_entries_are_cancellations": false,
   "source_groups": [
@@ -28,11 +28,11 @@
     },
     {
       "group": "other_source_records",
-      "before": 81,
+      "before": 82,
       "after": 82,
-      "delta": 1,
+      "delta": 0,
       "removed_ids": 0,
-      "added_ids": 1
+      "added_ids": 0
     },
     {
       "group": "regional_organizer_oneoffs",
@@ -53,19 +53,19 @@
     {
       "group": "weimar_official_oneoffs",
       "before": 4,
-      "after": 4,
-      "delta": 0,
-      "removed_ids": 0,
+      "after": 3,
+      "delta": -1,
+      "removed_ids": 1,
       "added_ids": 0
     }
   ],
-  "removed_samples": [],
-  "added_samples": [
+  "removed_samples": [
     {
-      "id": "dresden-58d1ec348077393d",
-      "group": "other_source_records",
-      "city": "Dresden",
-      "date": "2027-01-13"
+      "id": "weimar-oneoff-6ae6b6ac3decce82",
+      "group": "weimar_official_oneoffs",
+      "city": "Weimar",
+      "date": "2026-11-22"
     }
-  ]
+  ],
+  "added_samples": []
 }

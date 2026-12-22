@@ -3,7 +3,7 @@
   "source_name": "Polizei Berlin – Versammlungsbehörde",
   "license_note": "Lizenzbedingungen der Originalquelle prüfen; keine CC-Freigabe behaupten",
   "updated_at": "2026-12-20T12:38:44.347Z",
-  "count": 1270,
+  "count": 1269,
   "events": [
     {
       "id": "cologne-66bbdcaac04142a5",
@@ -68,21 +68,6 @@
       "source": "Stadt Jena – Auflagen aktueller Versammlungen",
       "source_url": "https://rathaus.jena.de/de/auflagen-aktueller-veranstaltungen",
       "source_status": "behördlich veröffentlicht"
-    },
-    {
-      "id": "weimar-oneoff-6ae6b6ac3decce82",
-      "country": "DE",
-      "state": "Thüringen",
-      "city": "Weimar",
-      "date": "2026-11-22",
-      "start": "15:00",
-      "end": "18:00",
-      "title": "Für Frieden und Solidarität mit der Ukraine",
-      "location": "Goetheplatz",
-      "route": "",
-      "source": "Stadt Weimar – einzeln geprüfte Versammlungsanmeldung",
-      "source_url": "https://stadt.weimar.de/de/versammlungsanmeldungen.html",
-      "source_status": "Amtlich bestätigte Einzelanmeldung; keine automatische Übernahme aller Termine oder Nachnutzungslizenz für Bulk-Daten behauptet"
     },
     {
       "id": "dresden-568b83d4096c44b1",

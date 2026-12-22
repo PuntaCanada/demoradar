@@ -53,13 +53,12 @@
       "scope": "Weimar city official list of confirmed assembly registrations. Actual dated forthcoming entries are checked in the page body; not a statewide register.",
       "status": "reachable_upcoming_list_research_only",
       "checked_on": "2026-12-22",
-      "bytes_checked": 434610,
-      "future_announcement_rows_verified": 2,
+      "bytes_checked": 433346,
+      "future_announcement_rows_verified": 1,
       "future_dates_verified": [
-        "2026-12-22",
         "2026-12-27"
       ],
-      "future_date_count": 2,
+      "future_date_count": 1,
       "date_conflicts": []
     },
     {
@@ -140,17 +139,9 @@
       "parser": null,
       "data_rights": "Published under Art. 13 BayVersG; factual listings are public but no verified open bulk reuse licence or maintained structured API; monitor and link only until rights and individual-date validation are confirmed",
       "scope": "Landkreis Landsberg am Lech official HTML table of notified assemblies; can include recurring series and internally inconsistent weekday/date; not an automated import",
-      "status": "reachable_monitor_only_not_a_feed",
+      "status": "transport_unverified",
       "checked_on": "2026-12-22",
-      "bytes_checked": 74965,
-      "date_conflicts": [],
-      "documented_date_discrepancy": {
-        "observed_on": "2026-11-20",
-        "published_date": "2026-11-16",
-        "published_weekday": "Mittwoch",
-        "actual_weekday": "Montag",
-        "reproduced_in_latest_fetch": false
-      }
+      "error": "TimeoutError: The read operation timed out"
     },
     {
       "city": "Potsdam",

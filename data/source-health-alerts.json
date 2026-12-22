@@ -5,11 +5,27 @@
   "checked_research_pages": 25,
   "alerts": [
     {
+      "city": "Rostock",
+      "state": "Mecklenburg-Vorpommern",
+      "source": "Stadt Rostock",
+      "condition": "unavailable",
+      "last_checked": "2026-12-22",
+      "note": "This is a monitoring warning, not evidence that demonstrations were cancelled or did not occur. A missing or stale audit date is not proof of no demonstrations."
+    },
+    {
+      "city": "Jena",
+      "state": "Thüringen",
+      "source": "Stadt Jena",
+      "condition": "unavailable",
+      "last_checked": "2026-12-22",
+      "note": "This is a monitoring warning, not evidence that demonstrations were cancelled or did not occur. A missing or stale audit date is not proof of no demonstrations."
+    },
+    {
       "city": "Stuttgart",
       "state": "Baden-Württemberg",
       "source": "Landeshauptstadt Stuttgart (Einzeltermin)",
       "condition": "unavailable",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-23",
       "note": "This is a monitoring warning, not evidence that demonstrations were cancelled or did not occur. A missing or stale audit date is not proof of no demonstrations."
     },
     {
@@ -72,6 +88,15 @@
       "condition": "monitor_transport_unverified",
       "last_checked": "2026-12-22",
       "url": "https://shop-digitales.schleswig-holstein.de/Alle-Onlinedienste/",
+      "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
+    },
+    {
+      "city": "Landsberg am Lech",
+      "state": "Bayern",
+      "source": "Research-only official page",
+      "condition": "monitor_transport_unverified",
+      "last_checked": "2026-12-22",
+      "url": "https://www.landkreis-landsberg.de/versammlungen/",
       "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
     },
     {
