@@ -155,8 +155,8 @@
       "origin_type": "government_source",
       "count": 0,
       "scope": "Four individually reviewed factual assembly notices on 22-25 Nov; no recurring import licence",
-      "last_checked": "2026-12-23",
-      "check_freshness": "recent"
+      "last_checked": "2026-12-24",
+      "check_freshness": "unknown"
     },
     {
       "city": "Bad Oldesloe",
@@ -166,8 +166,8 @@
       "origin_type": "government_source",
       "count": 0,
       "scope": "Single police-announced assembly on 21 November 2026; time and exact venue unconfirmed; not a recurring source",
-      "last_checked": "2026-12-23",
-      "check_freshness": "recent"
+      "last_checked": "2026-12-24",
+      "check_freshness": "unknown"
     },
     {
       "city": "Stuttgart",
@@ -177,19 +177,19 @@
       "origin_type": "municipal_event_calendar_no_registration",
       "count": 0,
       "scope": "Specific city-calendar demonstration on 25 November; not a licensed assembly feed or official registration confirmation",
-      "last_checked": "2026-12-23",
-      "check_freshness": "recent"
+      "last_checked": "2026-12-24",
+      "check_freshness": "unknown"
     },
     {
       "city": "Potsdam",
       "state": "Brandenburg",
       "source": "Netzwerk der brandenburgischen Frauenhäuser (Einzelankündigung)",
-      "status": "verified_one_off",
+      "status": "unavailable",
       "origin_type": "non_government_organizer",
-      "count": 1,
+      "count": 0,
       "scope": "One non-government original event notice, no police registration confirmed and no licensed machine-readable feed",
-      "last_checked": "2026-12-23",
-      "check_freshness": "recent"
+      "last_checked": "2026-12-24",
+      "check_freshness": "unknown"
     },
     {
       "city": "Lindenberg im Allgäu",
@@ -199,8 +199,8 @@
       "origin_type": "non_government_organizer",
       "count": 1,
       "scope": "One non-government original event notice, no police registration confirmed and no licensed machine-readable feed",
-      "last_checked": "2026-12-23",
-      "check_freshness": "recent"
+      "last_checked": "2026-12-24",
+      "check_freshness": "unknown"
     },
     {
       "city": "Hannover",
@@ -210,8 +210,8 @@
       "origin_type": "non_government_organizer",
       "count": 1,
       "scope": "One organizer/union original protest notice; no police registration or licensed official feed proven",
-      "last_checked": "2026-12-23",
-      "check_freshness": "recent"
+      "last_checked": "2026-12-24",
+      "check_freshness": "unknown"
     },
     {
       "city": "Ludwigshafen",
@@ -221,8 +221,8 @@
       "origin_type": "non_government_organizer",
       "count": 1,
       "scope": "One organizer/union original protest notice; no police registration or licensed official feed proven",
-      "last_checked": "2026-12-23",
-      "check_freshness": "recent"
+      "last_checked": "2026-12-24",
+      "check_freshness": "unknown"
     },
     {
       "city": "Wiesbaden",
@@ -232,8 +232,8 @@
       "origin_type": "non_government_organizer",
       "count": 1,
       "scope": "One organizer/union original protest notice; no police registration or licensed official feed proven",
-      "last_checked": "2026-12-23",
-      "check_freshness": "recent"
+      "last_checked": "2026-12-24",
+      "check_freshness": "unknown"
     },
     {
       "city": "Frankfurt am Main",

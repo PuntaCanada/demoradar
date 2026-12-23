@@ -28,8 +28,9 @@
       "parser": null,
       "data_rights": "Government press page, not an expressly licensed structured assembly-event feed; links and research only.",
       "scope": "General police releases including the 19 Nov notice of 20 Nov assemblies, now historical; does not establish a future event calendar.",
-      "status": "reachable_monitor_only_not_a_feed",
-      "checked_on": "2026-12-23"
+      "status": "transport_unverified",
+      "checked_on": "2026-12-23",
+      "error": "TimeoutError: The read operation timed out"
     },
     {
       "city": "Polizei Rheinland-Pfalz Presse",
@@ -141,9 +142,17 @@
       "parser": null,
       "data_rights": "Published under Art. 13 BayVersG; factual listings are public but no verified open bulk reuse licence or maintained structured API; monitor and link only until rights and individual-date validation are confirmed",
       "scope": "Landkreis Landsberg am Lech official HTML table of notified assemblies; can include recurring series and internally inconsistent weekday/date; not an automated import",
-      "status": "transport_unverified",
+      "status": "reachable_monitor_only_not_a_feed",
       "checked_on": "2026-12-23",
-      "error": "TimeoutError: The read operation timed out"
+      "bytes_checked": 77355,
+      "date_conflicts": [],
+      "documented_date_discrepancy": {
+        "observed_on": "2026-11-20",
+        "published_date": "2026-11-16",
+        "published_weekday": "Mittwoch",
+        "actual_weekday": "Montag",
+        "reproduced_in_latest_fetch": false
+      }
     },
     {
       "city": "Potsdam",
@@ -164,8 +173,9 @@
       "parser": null,
       "data_rights": "Individual city press notice, no recurring feed or blanket reuse permission; link only",
       "scope": "Historical official notice from 2026; do not infer future scheduled assemblies",
-      "status": "reachable_monitor_only_not_a_feed",
-      "checked_on": "2026-12-23"
+      "status": "transport_unverified",
+      "checked_on": "2026-12-23",
+      "error": "TimeoutError: The read operation timed out"
     },
     {
       "city": "Braunschweig",

@@ -9,7 +9,15 @@
       "state": "Baden-Württemberg",
       "source": "Landeshauptstadt Stuttgart (Einzeltermin)",
       "condition": "unavailable",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
+      "note": "This is a monitoring warning, not evidence that demonstrations were cancelled or did not occur. A missing or stale audit date is not proof of no demonstrations."
+    },
+    {
+      "city": "Potsdam",
+      "state": "Brandenburg",
+      "source": "Netzwerk der brandenburgischen Frauenhäuser (Einzelankündigung)",
+      "condition": "unavailable",
+      "last_checked": "2026-12-24",
       "note": "This is a monitoring warning, not evidence that demonstrations were cancelled or did not occur. A missing or stale audit date is not proof of no demonstrations."
     },
     {
@@ -27,6 +35,15 @@
       "condition": "monitor_http_restricted",
       "last_checked": "2026-12-23",
       "url": "https://www.saarland.de/polizei/DE/aktuelles/rss-feed",
+      "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
+    },
+    {
+      "city": "Polizei Hessen Meldungen",
+      "state": "Hessen",
+      "source": "Research-only official page",
+      "condition": "monitor_transport_unverified",
+      "last_checked": "2026-12-23",
+      "url": "https://www.polizei.hessen.de/meldungen",
       "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
     },
     {
@@ -75,12 +92,12 @@
       "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
     },
     {
-      "city": "Landsberg am Lech",
-      "state": "Bayern",
+      "city": "Karlsruhe",
+      "state": "Baden-Württemberg",
       "source": "Research-only official page",
       "condition": "monitor_transport_unverified",
       "last_checked": "2026-12-23",
-      "url": "https://www.landkreis-landsberg.de/versammlungen/",
+      "url": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/versammlung-system-change-camp-2026-in-der-guenther-klotz-anlage",
       "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
     },
     {
