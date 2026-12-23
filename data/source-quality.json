@@ -10,7 +10,7 @@
       "origin_type": "government_source",
       "count": 1178,
       "scope": "Official city-wide reporting feed; completeness not guaranteed",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-23",
       "check_freshness": "recent"
     },
     {
@@ -21,18 +21,18 @@
       "origin_type": "government_source",
       "count": 15,
       "scope": "Dresden city JSON, not all of Saxony",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-23",
       "check_freshness": "recent"
     },
     {
       "city": "Rostock",
       "state": "Mecklenburg-Vorpommern",
       "source": "Stadt Rostock",
-      "status": "unavailable",
+      "status": "observed_data",
       "origin_type": "government_source",
-      "count": 0,
+      "count": 2,
       "scope": "Rostock-only list, not Mecklenburg-Vorpommern coverage",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-23",
       "check_freshness": "recent"
     },
     {
@@ -43,7 +43,7 @@
       "origin_type": "government_source",
       "count": 0,
       "scope": "Traffic calendar only; not the assembly register",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-23",
       "check_freshness": "recent"
     },
     {
@@ -129,11 +129,11 @@
       "city": "Jena",
       "state": "Thüringen",
       "source": "Stadt Jena",
-      "status": "unavailable",
+      "status": "no_matching_items",
       "origin_type": "government_source",
       "count": 0,
       "scope": "City source, only explicitly marked assemblies",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-23",
       "check_freshness": "recent"
     },
     {
@@ -144,7 +144,7 @@
       "origin_type": "government_source",
       "count": 0,
       "scope": "Single city announcement about three dated assemblies on 20 Nov 2026; not a recurring feed",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-23",
       "check_freshness": "recent"
     },
     {
@@ -156,7 +156,7 @@
       "count": 0,
       "scope": "Four individually reviewed factual assembly notices on 22-25 Nov; no recurring import licence",
       "last_checked": "2026-12-23",
-      "check_freshness": "unknown"
+      "check_freshness": "recent"
     },
     {
       "city": "Bad Oldesloe",
@@ -167,7 +167,7 @@
       "count": 0,
       "scope": "Single police-announced assembly on 21 November 2026; time and exact venue unconfirmed; not a recurring source",
       "last_checked": "2026-12-23",
-      "check_freshness": "unknown"
+      "check_freshness": "recent"
     },
     {
       "city": "Stuttgart",
@@ -178,7 +178,7 @@
       "count": 0,
       "scope": "Specific city-calendar demonstration on 25 November; not a licensed assembly feed or official registration confirmation",
       "last_checked": "2026-12-23",
-      "check_freshness": "unknown"
+      "check_freshness": "recent"
     },
     {
       "city": "Potsdam",
@@ -189,7 +189,7 @@
       "count": 1,
       "scope": "One non-government original event notice, no police registration confirmed and no licensed machine-readable feed",
       "last_checked": "2026-12-23",
-      "check_freshness": "unknown"
+      "check_freshness": "recent"
     },
     {
       "city": "Lindenberg im Allgäu",
@@ -200,7 +200,7 @@
       "count": 1,
       "scope": "One non-government original event notice, no police registration confirmed and no licensed machine-readable feed",
       "last_checked": "2026-12-23",
-      "check_freshness": "unknown"
+      "check_freshness": "recent"
     },
     {
       "city": "Hannover",
@@ -211,7 +211,7 @@
       "count": 1,
       "scope": "One organizer/union original protest notice; no police registration or licensed official feed proven",
       "last_checked": "2026-12-23",
-      "check_freshness": "unknown"
+      "check_freshness": "recent"
     },
     {
       "city": "Ludwigshafen",
@@ -222,7 +222,7 @@
       "count": 1,
       "scope": "One organizer/union original protest notice; no police registration or licensed official feed proven",
       "last_checked": "2026-12-23",
-      "check_freshness": "unknown"
+      "check_freshness": "recent"
     },
     {
       "city": "Wiesbaden",
@@ -233,7 +233,7 @@
       "count": 1,
       "scope": "One organizer/union original protest notice; no police registration or licensed official feed proven",
       "last_checked": "2026-12-23",
-      "check_freshness": "unknown"
+      "check_freshness": "recent"
     },
     {
       "city": "Frankfurt am Main",
@@ -243,7 +243,7 @@
       "origin_type": "government_source",
       "count": 0,
       "scope": "Single notice, not complete state or city coverage",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-23",
       "check_freshness": "recent"
     }
   ]

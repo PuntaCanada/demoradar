@@ -1,8 +1,7 @@
 {
   "url": "https://rathaus.rostock.de/de/versammlungen/343356?r=artikellink",
-  "status": "unavailable",
-  "checked_on": "2026-12-22",
-  "error": "<urlopen error timed out>",
-  "count": 0,
-  "coverage": "Rostock city only; previous verified events preserved"
+  "status": "ok",
+  "count": 2,
+  "checked_on": "2026-12-23",
+  "coverage": "Rostock municipal public list only; not Mecklenburg-Vorpommern"
 }
