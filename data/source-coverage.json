@@ -231,7 +231,7 @@
       "source_status": [
         {
           "type": "official_assembly_list_html",
-          "status": "transport_unverified",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         }
       ]
