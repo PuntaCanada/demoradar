@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-23T06:18:58.258709+00:00",
+  "checked_at": "2026-12-23T14:07:18.217868+00:00",
   "sources": [
     {
       "city": "Dresden",
       "url": "https://www.dresden.de/data_ext/versammlungsuebersicht/Versammlungen.json",
       "status": "ok",
-      "imported": 15,
+      "imported": 14,
       "note": "Amtliche Dresdner JSON-Schnittstelle; Einträge werden direkt importiert."
     },
     {

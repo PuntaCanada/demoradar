@@ -75,6 +75,15 @@
       "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
     },
     {
+      "city": "Landsberg am Lech",
+      "state": "Bayern",
+      "source": "Research-only official page",
+      "condition": "monitor_transport_unverified",
+      "last_checked": "2026-12-23",
+      "url": "https://www.landkreis-landsberg.de/versammlungen/",
+      "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
+    },
+    {
       "city": "Nürnberg",
       "state": "Bayern",
       "source": "Research-only official page",
