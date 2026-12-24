@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T09:19:51.765Z",
+  "updated_at": "2026-12-24T16:39:46.757Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -41,6 +41,14 @@
     },
     {
       "channel": "Utopia TV Deutschland",
+      "title": "LIVE ❗️ Heiligabend ❄️🎄🎁 Weihnachten 2026 ☃️ mit Utopia TV Deutschland 🤗 Ein besinnliches Fest 🕊",
+      "url": "https://www.youtube.com/watch?v=ReXWMQb3vyk",
+      "date": "2026-12-24T14:29:15Z",
+      "status": "live",
+      "match_count": 0
+    },
+    {
+      "channel": "Utopia TV Deutschland",
       "title": "Ulrich SIEGMUND enthüllt unfassbares! Sabotage? Pressearchiv Sozialministerium ST gelöscht! Reaction",
       "url": "https://www.youtube.com/watch?v=MWCUefm5lBA",
       "date": "2026-12-22T17:40:09Z",
@@ -52,14 +60,6 @@
       "title": "LIVE ❗ Magdeburg Gedenktag 🕯️ Anschlag Weihnachtsmarkt MP Ulrich Siegmund Kranzniederlegung 20.12.",
       "url": "https://www.youtube.com/watch?v=roidfWMk4io",
       "date": "2026-12-20T15:27:44Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Utopia TV Deutschland",
-      "title": "LIVE ❗ ESN Weihnachtsmarkt Ulrich SIEGMUND in Möser AfD Mary Khan Alexander Sell Sachsen-Anhalt",
-      "url": "https://www.youtube.com/watch?v=TApV0Bi191g",
-      "date": "2026-12-20T12:08:47Z",
       "status": "recording",
       "match_count": 0
     },
@@ -89,6 +89,14 @@
     },
     {
       "channel": "Weichreite TV Uncut",
+      "title": "🔴LIVE Weichreite Weihnachtsgrüße🎄 24.12.26",
+      "url": "https://www.youtube.com/watch?v=mQGdWiKOLmQ",
+      "date": "2026-12-24T13:53:11Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Weichreite TV Uncut",
       "title": "🔴LIVE Schildbürgerdemo Köln 21.12.26",
       "url": "https://www.youtube.com/watch?v=WjdRbkyziss",
       "date": "2026-12-21T16:09:05Z",
@@ -100,14 +108,6 @@
       "title": "🔴LIVE Gedenken Weihnachtsmarkt Anschlag 20:12:26",
       "url": "https://www.youtube.com/watch?v=lCMjf3UlOV8",
       "date": "2026-12-20T17:28:33Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Weichreite TV Uncut",
-      "title": "🔴LIVE Nikolai Binner & Antifa Gegendemo 19.12.26 Fürth",
-      "url": "https://www.youtube.com/watch?v=rAdz3M7cRoQ",
-      "date": "2026-12-19T17:02:08Z",
       "status": "recording",
       "match_count": 0
     },
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-24T09:19:51.765Z",
+      "checked_at": "2026-12-24T16:39:46.757Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
@@ -240,7 +240,7 @@
       "published_at": "2026-12-19T12:32:57Z",
       "broadcast_started_at": "2026-12-19T09:42:25Z",
       "status": "recording",
-      "checked_at": "2026-12-24T09:19:51.765Z",
+      "checked_at": "2026-12-24T16:39:46.757Z",
       "evidence_url": "https://www.youtube.com/watch?v=CjWC8z0mBWg",
       "event_id": "berlin-v2-304f11bf6d77b4dee1d6956d2f2575c6",
       "city": "Berlin",
@@ -263,7 +263,7 @@
       "published_at": "2026-12-20T12:51:58Z",
       "broadcast_started_at": "2026-12-20T10:36:44Z",
       "status": "recording",
-      "checked_at": "2026-12-24T09:19:51.765Z",
+      "checked_at": "2026-12-24T16:39:46.757Z",
       "evidence_url": "https://www.youtube.com/watch?v=XFmU5JUlfKI",
       "event_id": "berlin-v2-f9732356845c50ff401afd502f3023c8",
       "city": "Berlin",
