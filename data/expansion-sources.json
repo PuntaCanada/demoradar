@@ -28,8 +28,9 @@
       "parser": null,
       "data_rights": "Government press page, not an expressly licensed structured assembly-event feed; links and research only.",
       "scope": "General police releases including the 19 Nov notice of 20 Nov assemblies, now historical; does not establish a future event calendar.",
-      "status": "reachable_monitor_only_not_a_feed",
-      "checked_on": "2026-12-24"
+      "status": "transport_unverified",
+      "checked_on": "2026-12-24",
+      "error": "TimeoutError: The read operation timed out"
     },
     {
       "city": "Polizei Rheinland-Pfalz Presse",
@@ -143,7 +144,7 @@
       "scope": "Landkreis Landsberg am Lech official HTML table of notified assemblies; can include recurring series and internally inconsistent weekday/date; not an automated import",
       "status": "reachable_monitor_only_not_a_feed",
       "checked_on": "2026-12-24",
-      "bytes_checked": 77355,
+      "bytes_checked": 73197,
       "date_conflicts": [],
       "documented_date_discrepancy": {
         "observed_on": "2026-11-20",

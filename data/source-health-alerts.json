@@ -38,6 +38,15 @@
       "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
     },
     {
+      "city": "Polizei Hessen Meldungen",
+      "state": "Hessen",
+      "source": "Research-only official page",
+      "condition": "monitor_transport_unverified",
+      "last_checked": "2026-12-24",
+      "url": "https://www.polizei.hessen.de/meldungen",
+      "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
+    },
+    {
       "city": "Polizei Rheinland-Pfalz Presse",
       "state": "Rheinland-Pfalz",
       "source": "Research-only official page",
