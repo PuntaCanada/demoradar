@@ -201,7 +201,7 @@
       "source_status": [
         {
           "type": "official_city_press",
-          "status": "transport_unverified",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         }
       ]
@@ -255,7 +255,7 @@
       "source_status": [
         {
           "type": "official_police_press_index",
-          "status": "transport_unverified",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         }
       ]
