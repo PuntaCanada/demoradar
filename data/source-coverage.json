@@ -255,7 +255,7 @@
       "source_status": [
         {
           "type": "official_police_press_index",
-          "status": "reachable_monitor_only_not_a_feed",
+          "status": "transport_unverified",
           "reuse_rights_verified": false
         }
       ]
