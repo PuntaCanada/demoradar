@@ -5,12 +5,11 @@
       "city": "Potsdam",
       "state": "Brandenburg",
       "source": "https://www.nbfev.de/event/demonstration/",
-      "status": "original_unreachable_no_import",
-      "count": 0,
+      "status": "verified_organizer_one_off",
+      "count": 1,
       "checked_on": "2026-12-24",
       "source_type": "independent_organizer_or_specialist_original_one_off",
-      "rights": "Individual short factual event fields with a link to original. No blanket bulk reuse or official assembly registration claimed.",
-      "error": "<urlopen error timed out>"
+      "rights": "Individual short factual event fields with a link to original. No blanket bulk reuse or official assembly registration claimed."
     },
     {
       "city": "Lindenberg im Allgäu",
