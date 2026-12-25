@@ -2,16 +2,16 @@
   "version": 1,
   "method": "Read-only diagnostic; only imported, attributable event IDs are counted. Title samples are not evidence of official registration.",
   "window": {
-    "from": "2026-11-24",
-    "to": "2026-12-31"
+    "from": "2026-11-25",
+    "to": "2027-01-01"
   },
-  "event_records": 264,
+  "event_records": 273,
   "diagnostic_video_samples": 24,
   "cities": [
     {
       "city": "Berlin",
-      "event_count": 189,
-      "days_with_events": 13,
+      "event_count": 199,
+      "days_with_events": 14,
       "observed_video_title_samples": 3,
       "observed_city_and_date_samples": 2,
       "source_count": 0,
@@ -385,8 +385,8 @@
     },
     {
       "city": "Weimar",
-      "event_count": 3,
-      "days_with_events": 3,
+      "event_count": 2,
+      "days_with_events": 2,
       "observed_video_title_samples": 0,
       "observed_city_and_date_samples": 0,
       "source_count": 1,
