@@ -83,15 +83,6 @@
       "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
     },
     {
-      "city": "Potsdam",
-      "state": "Brandenburg",
-      "source": "Research-only official page",
-      "condition": "monitor_transport_unverified",
-      "last_checked": "2026-12-25",
-      "url": "https://www.potsdam.de/de/informationen-fuer-veranstalter",
-      "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
-    },
-    {
       "city": "Nürnberg",
       "state": "Bayern",
       "source": "Research-only official page",

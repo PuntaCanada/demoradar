@@ -143,7 +143,7 @@
       "scope": "Landkreis Landsberg am Lech official HTML table of notified assemblies; can include recurring series and internally inconsistent weekday/date; not an automated import",
       "status": "reachable_monitor_only_not_a_feed",
       "checked_on": "2026-12-25",
-      "bytes_checked": 73197,
+      "bytes_checked": 69590,
       "date_conflicts": [],
       "documented_date_discrepancy": {
         "observed_on": "2026-11-20",
@@ -161,9 +161,8 @@
       "parser": null,
       "data_rights": "Assembly application guidance only; no current event data feed or reuse licence verified; monitor only",
       "scope": "Potsdam points organizers to Brandenburg police; no published event list verified",
-      "status": "transport_unverified",
-      "checked_on": "2026-12-25",
-      "error": "URLError: <urlopen error timed out>"
+      "status": "reachable_monitor_only_not_a_feed",
+      "checked_on": "2026-12-25"
     },
     {
       "city": "Karlsruhe",
