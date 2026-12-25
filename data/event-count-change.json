@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checked_on": "2026-12-24",
+  "checked_on": "2026-12-25",
   "method": "Exactly compare persisted event IDs before and after the full import on the same runner. Source disappearance does NOT establish cancellation.",
   "before_total": 1268,
-  "after_total": 1268,
-  "delta": 0,
-  "removed_from_dataset_count": 0,
+  "after_total": 1267,
+  "delta": -1,
+  "removed_from_dataset_count": 1,
   "added_to_dataset_count": 0,
   "changed_event_count": 0,
   "removed_entries_are_cancellations": false,
@@ -53,12 +53,19 @@
     {
       "group": "weimar_official_oneoffs",
       "before": 2,
-      "after": 2,
-      "delta": 0,
-      "removed_ids": 0,
+      "after": 1,
+      "delta": -1,
+      "removed_ids": 1,
       "added_ids": 0
     }
   ],
-  "removed_samples": [],
+  "removed_samples": [
+    {
+      "id": "weimar-oneoff-39144b262b4666a4",
+      "group": "weimar_official_oneoffs",
+      "city": "Weimar",
+      "date": "2026-11-24"
+    }
+  ],
   "added_samples": []
 }
