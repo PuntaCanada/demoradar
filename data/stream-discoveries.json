@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T08:17:00.680Z",
+  "updated_at": "2026-12-25T15:52:08.575Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -17,6 +17,14 @@
   "diagnostic_sample": [
     {
       "channel": "Weichreite",
+      "title": "\"Zeigen Sie Ihr Minijob- oder Bürgergeld-Ausweis!\" Coburger Convent Fackelmarsch Coburg  25.5.26",
+      "url": "https://www.youtube.com/watch?v=5VNtdmAbrOM",
+      "date": "2026-12-25T15:00:11Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Weichreite",
       "title": "\"Das war ein Aufruf zu Straftaten!\" TMR besucht \"Endzeit der Antifa\" in Gostenhof Nürnberg 18.12.26",
       "url": "https://www.youtube.com/watch?v=fJgZ4n9FvQU",
       "date": "2026-12-23T16:00:10Z",
@@ -28,14 +36,6 @@
       "title": "Protest gegen Comedian Nikolai Binner - Antifa & Omas gegen Rechts / AfD gegen Zensur Fürth 19.12.26",
       "url": "https://www.youtube.com/watch?v=J_r6IlOqfJ0",
       "date": "2026-12-22T17:00:08Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Weichreite",
-      "title": "Lichterkette zum Gedenken an die Opfer des Anschlags auf den Weihnachtsmarkt 2024 Magdeburg 20.12.26",
-      "url": "https://www.youtube.com/watch?v=xInoqeAbV-U",
-      "date": "2026-12-21T15:00:09Z",
       "status": "recording",
       "match_count": 0
     },
@@ -137,6 +137,14 @@
     },
     {
       "channel": "Schmidtkes Welt",
+      "title": "Angriffe, Beleidigungen, Polizeieinsätze, Demonstrationen - Mein Jahr 2026 - Teil 1",
+      "url": "https://www.youtube.com/watch?v=iHZFmQ15tds",
+      "date": "2026-12-25T08:55:08Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Schmidtkes Welt",
       "title": "Rigaer Straße 94 - Brandanschläge, Angriffe, Räumung | Aktueller Stand",
       "url": "https://www.youtube.com/watch?v=z7P3YVrF0ck",
       "date": "2026-12-23T17:30:08Z",
@@ -150,14 +158,6 @@
       "date": "2026-12-20T10:36:44Z",
       "status": "recording",
       "match_count": 1
-    },
-    {
-      "channel": "Schmidtkes Welt",
-      "title": "Tag X Antifa-Demo \"Rigaer94 verteidigen\" | 15.12.2026 Berlin",
-      "url": "https://www.youtube.com/watch?v=qQKuBHWcBVQ",
-      "date": "2026-12-16T17:00:10Z",
-      "status": "recording",
-      "match_count": 0
     },
     {
       "channel": "Beobachter Live",
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-25T08:17:00.680Z",
+      "checked_at": "2026-12-25T15:52:08.575Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
@@ -240,7 +240,7 @@
       "published_at": "2026-12-19T12:32:57Z",
       "broadcast_started_at": "2026-12-19T09:42:25Z",
       "status": "recording",
-      "checked_at": "2026-12-25T08:17:00.680Z",
+      "checked_at": "2026-12-25T15:52:08.575Z",
       "evidence_url": "https://www.youtube.com/watch?v=CjWC8z0mBWg",
       "event_id": "berlin-v2-304f11bf6d77b4dee1d6956d2f2575c6",
       "city": "Berlin",
@@ -263,7 +263,7 @@
       "published_at": "2026-12-20T12:51:58Z",
       "broadcast_started_at": "2026-12-20T10:36:44Z",
       "status": "recording",
-      "checked_at": "2026-12-25T08:17:00.680Z",
+      "checked_at": "2026-12-25T15:52:08.575Z",
       "evidence_url": "https://www.youtube.com/watch?v=XFmU5JUlfKI",
       "event_id": "berlin-v2-f9732356845c50ff401afd502f3023c8",
       "city": "Berlin",

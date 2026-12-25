@@ -12,25 +12,10 @@
       "city": "Berlin",
       "event_count": 191,
       "days_with_events": 14,
-      "observed_video_title_samples": 3,
+      "observed_video_title_samples": 2,
       "observed_city_and_date_samples": 2,
       "source_count": 0,
       "source_status": []
-    },
-    {
-      "city": "Magdeburg",
-      "event_count": 0,
-      "days_with_events": 0,
-      "observed_video_title_samples": 2,
-      "observed_city_and_date_samples": 0,
-      "source_count": 1,
-      "source_status": [
-        {
-          "type": "official_police_historical_notice",
-          "status": "transport_unverified",
-          "reuse_rights_verified": false
-        }
-      ]
     },
     {
       "city": "Frankfurt am Main",
@@ -88,6 +73,21 @@
         {
           "type": "official_open_data_research",
           "status": "reachable_monitor_only_not_a_feed",
+          "reuse_rights_verified": false
+        }
+      ]
+    },
+    {
+      "city": "Magdeburg",
+      "event_count": 0,
+      "days_with_events": 0,
+      "observed_video_title_samples": 1,
+      "observed_city_and_date_samples": 0,
+      "source_count": 1,
+      "source_status": [
+        {
+          "type": "official_police_historical_notice",
+          "status": "transport_unverified",
           "reuse_rights_verified": false
         }
       ]
