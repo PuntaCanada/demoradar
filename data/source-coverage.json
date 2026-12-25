@@ -5,12 +5,12 @@
     "from": "2026-11-25",
     "to": "2027-01-01"
   },
-  "event_records": 273,
+  "event_records": 265,
   "diagnostic_video_samples": 24,
   "cities": [
     {
       "city": "Berlin",
-      "event_count": 199,
+      "event_count": 191,
       "days_with_events": 14,
       "observed_video_title_samples": 3,
       "observed_city_and_date_samples": 2,
@@ -255,7 +255,7 @@
       "source_status": [
         {
           "type": "official_police_press_index",
-          "status": "transport_unverified",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         }
       ]
@@ -360,7 +360,7 @@
       "source_status": [
         {
           "type": "official_assembly_guidance",
-          "status": "reachable_monitor_only_not_a_feed",
+          "status": "transport_unverified",
           "reuse_rights_verified": false
         }
       ]
