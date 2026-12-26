@@ -5,12 +5,12 @@
     "from": "2026-11-26",
     "to": "2027-01-02"
   },
-  "event_records": 267,
+  "event_records": 259,
   "diagnostic_video_samples": 24,
   "cities": [
     {
       "city": "Berlin",
-      "event_count": 201,
+      "event_count": 194,
       "days_with_events": 15,
       "observed_video_title_samples": 2,
       "observed_city_and_date_samples": 2,
@@ -171,7 +171,7 @@
       "source_status": [
         {
           "type": "official_police_assembly_authority",
-          "status": "reachable_monitor_only_not_a_feed",
+          "status": "transport_unverified",
           "reuse_rights_verified": false
         }
       ]
@@ -360,6 +360,15 @@
       "source_status": []
     },
     {
+      "city": "Bonn",
+      "event_count": 1,
+      "days_with_events": 1,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
+      "source_count": 0,
+      "source_status": []
+    },
+    {
       "city": "Bremen",
       "event_count": 1,
       "days_with_events": 1,
@@ -388,15 +397,6 @@
           "reuse_rights_verified": false
         }
       ]
-    },
-    {
-      "city": "Bonn",
-      "event_count": 2,
-      "days_with_events": 2,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 0,
-      "source_status": []
     },
     {
       "city": "Jena",
