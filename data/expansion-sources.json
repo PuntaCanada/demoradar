@@ -143,7 +143,7 @@
       "scope": "Landkreis Landsberg am Lech official HTML table of notified assemblies; can include recurring series and internally inconsistent weekday/date; not an automated import",
       "status": "reachable_monitor_only_not_a_feed",
       "checked_on": "2026-12-26",
-      "bytes_checked": 69590,
+      "bytes_checked": 69587,
       "date_conflicts": [],
       "documented_date_discrepancy": {
         "observed_on": "2026-11-20",
@@ -262,9 +262,8 @@
       "parser": null,
       "data_rights": "Official city states demonstration/assembly authority belongs to police; not an event feed and no blanket licence",
       "scope": "Authority-routing reference, not a calendar; check Polizeipräsidium Düsseldorf for a publicly reusable current data feed",
-      "status": "transport_unverified",
-      "checked_on": "2026-12-26",
-      "error": "HTTP 503"
+      "status": "reachable_monitor_only_not_a_feed",
+      "checked_on": "2026-12-26"
     },
     {
       "city": "Hamburg",

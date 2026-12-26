@@ -2,10 +2,10 @@
   "version": 1,
   "checked_on": "2026-12-26",
   "method": "Exactly compare persisted event IDs before and after the full import on the same runner. Source disappearance does NOT establish cancellation.",
-  "before_total": 1267,
+  "before_total": 1262,
   "after_total": 1262,
-  "delta": -5,
-  "removed_from_dataset_count": 5,
+  "delta": 0,
+  "removed_from_dataset_count": 0,
   "added_to_dataset_count": 0,
   "changed_event_count": 0,
   "removed_entries_are_cancellations": false,
@@ -20,10 +20,10 @@
     },
     {
       "group": "other_organizer_oneoffs",
-      "before": 2,
+      "before": 1,
       "after": 1,
-      "delta": -1,
-      "removed_ids": 1,
+      "delta": 0,
+      "removed_ids": 0,
       "added_ids": 0
     },
     {
@@ -36,60 +36,13 @@
     },
     {
       "group": "regional_organizer_oneoffs",
-      "before": 3,
+      "before": 1,
       "after": 1,
-      "delta": -2,
-      "removed_ids": 2,
-      "added_ids": 0
-    },
-    {
-      "group": "stuttgart_manual_city_oneoff",
-      "before": 1,
-      "after": 0,
-      "delta": -1,
-      "removed_ids": 1,
-      "added_ids": 0
-    },
-    {
-      "group": "weimar_official_oneoffs",
-      "before": 1,
-      "after": 0,
-      "delta": -1,
-      "removed_ids": 1,
+      "delta": 0,
+      "removed_ids": 0,
       "added_ids": 0
     }
   ],
-  "removed_samples": [
-    {
-      "id": "organizer-potsdam-fb8b7420b4f088dd",
-      "group": "other_organizer_oneoffs",
-      "city": "Potsdam",
-      "date": "2026-11-25"
-    },
-    {
-      "id": "regional-oneoff-2ffa351337e84955",
-      "group": "regional_organizer_oneoffs",
-      "city": "Hannover",
-      "date": "2026-11-25"
-    },
-    {
-      "id": "regional-oneoff-4378fc15ec74f399",
-      "group": "regional_organizer_oneoffs",
-      "city": "Ludwigshafen",
-      "date": "2026-11-25"
-    },
-    {
-      "id": "stuttgart-oneoff-e65ae70f4b53026a",
-      "group": "stuttgart_manual_city_oneoff",
-      "city": "Stuttgart",
-      "date": "2026-11-25"
-    },
-    {
-      "id": "weimar-oneoff-095530b56f615872",
-      "group": "weimar_official_oneoffs",
-      "city": "Weimar",
-      "date": "2026-11-25"
-    }
-  ],
+  "removed_samples": [],
   "added_samples": []
 }
