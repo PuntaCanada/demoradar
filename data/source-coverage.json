@@ -9,15 +9,6 @@
   "diagnostic_video_samples": 24,
   "cities": [
     {
-      "city": "Berlin",
-      "event_count": 194,
-      "days_with_events": 15,
-      "observed_video_title_samples": 2,
-      "observed_city_and_date_samples": 2,
-      "source_count": 0,
-      "source_status": []
-    },
-    {
       "city": "Frankfurt am Main",
       "event_count": 0,
       "days_with_events": 0,
@@ -123,6 +114,15 @@
       ]
     },
     {
+      "city": "Berlin",
+      "event_count": 194,
+      "days_with_events": 15,
+      "observed_video_title_samples": 1,
+      "observed_city_and_date_samples": 1,
+      "source_count": 0,
+      "source_status": []
+    },
+    {
       "city": "Bielefeld",
       "event_count": 0,
       "days_with_events": 0,
@@ -171,7 +171,7 @@
       "source_status": [
         {
           "type": "official_police_assembly_authority",
-          "status": "transport_unverified",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         }
       ]
