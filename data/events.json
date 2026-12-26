@@ -3,7 +3,7 @@
   "source_name": "Polizei Berlin – Versammlungsbehörde",
   "license_note": "Lizenzbedingungen der Originalquelle prüfen; keine CC-Freigabe behaupten",
   "updated_at": "2026-12-20T12:38:44.347Z",
-  "count": 1267,
+  "count": 1262,
   "events": [
     {
       "id": "cologne-66bbdcaac04142a5",
@@ -146,51 +146,6 @@
       "source_status": "behördlich veröffentlicht"
     },
     {
-      "id": "regional-oneoff-4378fc15ec74f399",
-      "country": "DE",
-      "state": "Rheinland-Pfalz",
-      "city": "Ludwigshafen",
-      "date": "2026-11-25",
-      "start": "11:55",
-      "end": "14:00",
-      "title": "Aktionstag gegen Gewalt an Frauen – Demonstration",
-      "location": "Europaplatz, 67063 Ludwigshafen",
-      "route": "",
-      "source": "DGB Rheinland-Pfalz/Saarland – Gewerkschaftlicher Veranstaltungshinweis",
-      "source_url": "https://rheinland-pfalz-saarland.dgb.de/veranstaltungen/veranstaltung/aktionstag-gegen-gewalt-an-frauen-demo-ludwigshafen/",
-      "source_status": "Einzelne Veranstaltung von nichtstaatlichem Originalherausgeber angekündigt; keine amtliche Versammlungsregistrierung oder freie Bulk-Lizenz belegt."
-    },
-    {
-      "id": "organizer-potsdam-fb8b7420b4f088dd",
-      "country": "DE",
-      "state": "Brandenburg",
-      "city": "Potsdam",
-      "date": "2026-11-25",
-      "start": "15:00",
-      "end": "18:00",
-      "title": "Demonstration gegen Gewalt an Frauen – Nauener Tor bis Landtag",
-      "location": "Nauener Tor, Potsdam",
-      "route": "",
-      "source": "Netzwerk der brandenburgischen Frauenhäuser e. V. – Veranstaltungshinweis",
-      "source_url": "https://www.nbfev.de/event/demonstration/",
-      "source_status": "Von Fachverband veröffentlichte Demonstration; städtische Gleichstellungsbeauftragte als Mitinitiatorin genannt. Keine amtliche Polizeianmeldung oder lizenzierter Demo-Feed nachgewiesen."
-    },
-    {
-      "id": "weimar-oneoff-095530b56f615872",
-      "country": "DE",
-      "state": "Thüringen",
-      "city": "Weimar",
-      "date": "2026-11-25",
-      "start": "15:00",
-      "end": "16:00",
-      "title": "Bürgerinitiative: Friedenspreis für Kinder und Jugendliche",
-      "location": "Goetheplatz",
-      "route": "",
-      "source": "Stadt Weimar – einzeln geprüfte Versammlungsanmeldung",
-      "source_url": "https://stadt.weimar.de/de/versammlungsanmeldungen.html",
-      "source_status": "Amtlich bestätigte Einzelanmeldung; keine automatische Übernahme aller Termine oder Nachnutzungslizenz für Bulk-Daten behauptet"
-    },
-    {
       "id": "jena-7d41234ec895dd92",
       "country": "DE",
       "state": "Thüringen",
@@ -242,21 +197,6 @@
       "source_status": "behördlich veröffentlicht"
     },
     {
-      "id": "regional-oneoff-2ffa351337e84955",
-      "country": "DE",
-      "state": "Niedersachsen",
-      "city": "Hannover",
-      "date": "2026-11-25",
-      "start": "17:00",
-      "end": "",
-      "title": "Demonstration gegen patriarchale Gewalt an FLINTA*",
-      "location": "Christuskirche, Hannover",
-      "route": "",
-      "source": "Interventionistische Linke – Veranstaltungsaufruf",
-      "source_url": "https://interventionistische-linke.org/hannover/termine/maenner-toeten-patriarchale-gewalt-in-autoritaeten-zeiten",
-      "source_status": "Einzelne Veranstaltung von nichtstaatlichem Originalherausgeber angekündigt; keine amtliche Versammlungsregistrierung oder freie Bulk-Lizenz belegt."
-    },
-    {
       "id": "dresden-e1ae801331c54cab",
       "country": "DE",
       "state": "Sachsen",
@@ -274,21 +214,6 @@
       "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
       "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
       "source_status": "behördlich veröffentlicht"
-    },
-    {
-      "id": "stuttgart-oneoff-e65ae70f4b53026a",
-      "country": "DE",
-      "state": "Baden-Württemberg",
-      "city": "Stuttgart",
-      "date": "2026-11-25",
-      "start": "18:00",
-      "end": "",
-      "title": "Demonstration zum Internationalen Tag gegen Gewalt an Frauen",
-      "location": "Rotebühlplatz, 70173 Stuttgart",
-      "route": "",
-      "source": "Landeshauptstadt Stuttgart – städtischer Veranstaltungskalender",
-      "source_url": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/demo-zum-internationaler-tag-gegen-gewalt-an-frauen-536688",
-      "source_status": "Einzeln anhand der amtlichen Veranstaltungsseite am 20.11.2026 manuell geprüfter Termin; derzeitiges Roh-HTML bestätigt Datum/Uhrzeit nicht maschinenlesbar; behördliche Versammlungsanmeldung nicht nachgewiesen"
     },
     {
       "id": "dresden-366298deb5233d38",

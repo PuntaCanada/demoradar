@@ -1,12 +1,11 @@
 {
   "source": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/demo-zum-internationaler-tag-gegen-gewalt-an-frauen-536688",
   "mode": "single_municipal_announcement_no_bulk_rights",
-  "checked_on": "2026-12-25",
+  "checked_on": "2026-12-26",
   "event_date": "2026-11-25",
-  "status": "original_unavailable_no_new_import",
+  "status": "outside_verification_window",
   "count": 0,
   "rights": "Only separately manually vetted individual factual date/time/topic/place; the city RSS/iCal has no verified blanket reuse licence. No bulk import.",
   "manual_original_reviewed_on": "2026-11-20",
-  "automatic_day_time_independently_verified": false,
-  "error": "HTTP Error 404: Not Found"
+  "automatic_day_time_independently_verified": false
 }
