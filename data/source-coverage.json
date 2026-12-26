@@ -5,7 +5,7 @@
     "from": "2026-11-26",
     "to": "2027-01-02"
   },
-  "event_records": 259,
+  "event_records": 260,
   "diagnostic_video_samples": 24,
   "cities": [
     {
@@ -115,7 +115,7 @@
     },
     {
       "city": "Berlin",
-      "event_count": 194,
+      "event_count": 195,
       "days_with_events": 15,
       "observed_video_title_samples": 1,
       "observed_city_and_date_samples": 1,
@@ -231,7 +231,7 @@
       "source_status": [
         {
           "type": "official_assembly_list_html",
-          "status": "reachable_monitor_only_not_a_feed",
+          "status": "transport_unverified",
           "reuse_rights_verified": false
         }
       ]
