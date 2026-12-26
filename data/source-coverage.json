@@ -2,16 +2,16 @@
   "version": 1,
   "method": "Read-only diagnostic; only imported, attributable event IDs are counted. Title samples are not evidence of official registration.",
   "window": {
-    "from": "2026-11-25",
-    "to": "2027-01-01"
+    "from": "2026-11-26",
+    "to": "2027-01-02"
   },
-  "event_records": 266,
+  "event_records": 267,
   "diagnostic_video_samples": 24,
   "cities": [
     {
       "city": "Berlin",
-      "event_count": 191,
-      "days_with_events": 14,
+      "event_count": 201,
+      "days_with_events": 15,
       "observed_video_title_samples": 2,
       "observed_city_and_date_samples": 2,
       "source_count": 0,
@@ -109,8 +109,8 @@
     },
     {
       "city": "Köln",
-      "event_count": 5,
-      "days_with_events": 3,
+      "event_count": 4,
+      "days_with_events": 2,
       "observed_video_title_samples": 1,
       "observed_city_and_date_samples": 0,
       "source_count": 1,
@@ -276,6 +276,21 @@
       ]
     },
     {
+      "city": "Potsdam",
+      "event_count": 0,
+      "days_with_events": 0,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
+      "source_count": 1,
+      "source_status": [
+        {
+          "type": "official_assembly_guidance",
+          "status": "reachable_monitor_only_not_a_feed",
+          "reuse_rights_verified": false
+        }
+      ]
+    },
+    {
       "city": "Rheinland-Pfalz",
       "event_count": 0,
       "days_with_events": 0,
@@ -336,6 +351,15 @@
       ]
     },
     {
+      "city": "Stuttgart",
+      "event_count": 0,
+      "days_with_events": 0,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
+      "source_count": 0,
+      "source_status": []
+    },
+    {
       "city": "Bremen",
       "event_count": 1,
       "days_with_events": 1,
@@ -351,42 +375,9 @@
       ]
     },
     {
-      "city": "Potsdam",
-      "event_count": 1,
-      "days_with_events": 1,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 1,
-      "source_status": [
-        {
-          "type": "official_assembly_guidance",
-          "status": "reachable_monitor_only_not_a_feed",
-          "reuse_rights_verified": false
-        }
-      ]
-    },
-    {
-      "city": "Stuttgart",
-      "event_count": 1,
-      "days_with_events": 1,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 0,
-      "source_status": []
-    },
-    {
-      "city": "Bonn",
-      "event_count": 2,
-      "days_with_events": 2,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 0,
-      "source_status": []
-    },
-    {
       "city": "Weimar",
-      "event_count": 2,
-      "days_with_events": 2,
+      "event_count": 1,
+      "days_with_events": 1,
       "observed_video_title_samples": 0,
       "observed_city_and_date_samples": 0,
       "source_count": 1,
@@ -399,9 +390,18 @@
       ]
     },
     {
+      "city": "Bonn",
+      "event_count": 2,
+      "days_with_events": 2,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
+      "source_count": 0,
+      "source_status": []
+    },
+    {
       "city": "Jena",
-      "event_count": 6,
-      "days_with_events": 5,
+      "event_count": 5,
+      "days_with_events": 4,
       "observed_video_title_samples": 0,
       "observed_city_and_date_samples": 0,
       "source_count": 0,
