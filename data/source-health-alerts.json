@@ -75,24 +75,6 @@
       "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
     },
     {
-      "city": "Landsberg am Lech",
-      "state": "Bayern",
-      "source": "Research-only official page",
-      "condition": "monitor_transport_unverified",
-      "last_checked": "2026-12-27",
-      "url": "https://www.landkreis-landsberg.de/versammlungen/",
-      "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
-    },
-    {
-      "city": "Karlsruhe",
-      "state": "Baden-Württemberg",
-      "source": "Research-only official page",
-      "condition": "monitor_transport_unverified",
-      "last_checked": "2026-12-27",
-      "url": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/versammlung-system-change-camp-2026-in-der-guenther-klotz-anlage",
-      "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
-    },
-    {
       "city": "Nürnberg",
       "state": "Bayern",
       "source": "Research-only official page",
