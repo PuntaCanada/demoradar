@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T14:55:44.716Z",
+  "updated_at": "2026-12-27T19:18:41.650Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -17,6 +17,14 @@
   "diagnostic_sample": [
     {
       "channel": "Weichreite",
+      "title": "Weichreite 2026 Jahresrückblick",
+      "url": "https://www.youtube.com/watch?v=MhNGFJfDIxU",
+      "date": "2026-12-27T19:00:13Z",
+      "status": "live",
+      "match_count": 0
+    },
+    {
+      "channel": "Weichreite",
       "title": "\"Zeigen Sie Ihr Minijob- oder Bürgergeld-Ausweis!\" Coburger Convent Fackelmarsch Coburg  25.5.26",
       "url": "https://www.youtube.com/watch?v=5VNtdmAbrOM",
       "date": "2026-12-25T15:00:11Z",
@@ -28,14 +36,6 @@
       "title": "\"Das war ein Aufruf zu Straftaten!\" TMR besucht \"Endzeit der Antifa\" in Gostenhof Nürnberg 18.12.26",
       "url": "https://www.youtube.com/watch?v=fJgZ4n9FvQU",
       "date": "2026-12-23T16:00:10Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Weichreite",
-      "title": "Protest gegen Comedian Nikolai Binner - Antifa & Omas gegen Rechts / AfD gegen Zensur Fürth 19.12.26",
-      "url": "https://www.youtube.com/watch?v=J_r6IlOqfJ0",
-      "date": "2026-12-22T17:00:08Z",
       "status": "recording",
       "match_count": 0
     },
@@ -140,7 +140,7 @@
       "title": "❗LIVE❗Eure Fragen, Kritik & Ideen | 27.12.2026",
       "url": "https://www.youtube.com/watch?v=DPBeBrw5Qeo",
       "date": "2026-12-27T13:37:34Z",
-      "status": "live",
+      "status": "recording",
       "match_count": 0
     },
     {
@@ -188,7 +188,7 @@
       "title": "Demo für Frieden - Nach Weihnachten und Geburtstag - Live aus Aschaffenburg",
       "url": "https://www.youtube.com/watch?v=vC8XhuCMbI0",
       "date": "2026-12-27T13:29:14Z",
-      "status": "live",
+      "status": "recording",
       "match_count": 0
     },
     {
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-27T14:55:44.716Z",
+      "checked_at": "2026-12-27T19:18:41.650Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
@@ -240,7 +240,7 @@
       "published_at": "2026-12-19T12:32:57Z",
       "broadcast_started_at": "2026-12-19T09:42:25Z",
       "status": "recording",
-      "checked_at": "2026-12-27T14:55:44.716Z",
+      "checked_at": "2026-12-27T19:18:41.650Z",
       "evidence_url": "https://www.youtube.com/watch?v=CjWC8z0mBWg",
       "event_id": "berlin-v2-304f11bf6d77b4dee1d6956d2f2575c6",
       "city": "Berlin",
@@ -263,7 +263,7 @@
       "published_at": "2026-12-20T12:51:58Z",
       "broadcast_started_at": "2026-12-20T10:36:44Z",
       "status": "recording",
-      "checked_at": "2026-12-27T14:55:44.716Z",
+      "checked_at": "2026-12-27T19:18:41.650Z",
       "evidence_url": "https://www.youtube.com/watch?v=XFmU5JUlfKI",
       "event_id": "berlin-v2-f9732356845c50ff401afd502f3023c8",
       "city": "Berlin",
