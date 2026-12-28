@@ -19,7 +19,7 @@
       "source": "Stadt Dresden",
       "status": "observed_data",
       "origin_type": "government_source",
-      "count": 14,
+      "count": 16,
       "scope": "Dresden city JSON, not all of Saxony",
       "last_checked": "2026-12-28",
       "check_freshness": "recent"
@@ -28,9 +28,9 @@
       "city": "Rostock",
       "state": "Mecklenburg-Vorpommern",
       "source": "Stadt Rostock",
-      "status": "unavailable",
+      "status": "observed_data",
       "origin_type": "government_source",
-      "count": 0,
+      "count": 3,
       "scope": "Rostock-only list, not Mecklenburg-Vorpommern coverage",
       "last_checked": "2026-12-28",
       "check_freshness": "recent"

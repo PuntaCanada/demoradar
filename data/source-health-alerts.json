@@ -5,14 +5,6 @@
   "checked_research_pages": 25,
   "alerts": [
     {
-      "city": "Rostock",
-      "state": "Mecklenburg-Vorpommern",
-      "source": "Stadt Rostock",
-      "condition": "unavailable",
-      "last_checked": "2026-12-28",
-      "note": "This is a monitoring warning, not evidence that demonstrations were cancelled or did not occur. A missing or stale audit date is not proof of no demonstrations."
-    },
-    {
       "city": "Köln",
       "state": "Nordrhein-Westfalen",
       "source": "Polizei Köln",
@@ -98,15 +90,6 @@
       "condition": "monitor_http_restricted",
       "last_checked": "2026-12-28",
       "url": "https://frankfurt.de/de-de/aktuelle-meldung/meldungen/mehrere-versammlungen-angemeldet/",
-      "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
-    },
-    {
-      "city": "Dortmund",
-      "state": "Nordrhein-Westfalen",
-      "source": "Research-only official page",
-      "condition": "monitor_transport_unverified",
-      "last_checked": "2026-12-28",
-      "url": "https://www.dortmund.de/rathaus/publikationen/",
       "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
     },
     {

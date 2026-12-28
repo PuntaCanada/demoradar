@@ -24,11 +24,11 @@
       "status": "ok",
       "last_checked": "2026-12-28",
       "last_success": {
-        "count": 14,
+        "count": 16,
         "checked_on": "2026-12-28"
       },
-      "baseline_count": 14,
-      "observed_count": 14,
+      "baseline_count": 16,
+      "observed_count": 16,
       "issues": [],
       "note": "Observation only. No conclusion about actual protests, cancellations or state-wide completeness."
     },
@@ -36,19 +36,17 @@
       "id": "rostock",
       "city": "Rostock",
       "source": "Stadt Rostock",
-      "status": "unverified",
+      "status": "ok",
       "last_checked": "2026-12-28",
       "last_success": {
-        "count": 2,
-        "checked_on": "2026-12-27"
+        "count": 3,
+        "checked_on": "2026-12-28"
       },
-      "baseline_count": 2,
-      "observed_count": 0,
-      "issues": [
-        "unavailable"
-      ],
+      "baseline_count": 3,
+      "observed_count": 3,
+      "issues": [],
       "note": "Observation only. No conclusion about actual protests, cancellations or state-wide completeness."
     }
   ],
-  "warning_count": 1
+  "warning_count": 0
 }

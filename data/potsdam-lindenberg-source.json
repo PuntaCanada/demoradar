@@ -20,6 +20,36 @@
       "checked_on": "2026-12-28",
       "source_type": "independent_organizer_or_specialist_original_one_off",
       "rights": "Individual short factual event fields with a link to original. No blanket bulk reuse or official assembly registration claimed."
+    },
+    {
+      "city": "München",
+      "state": "Bayern",
+      "source": "https://www.dgb.de/veranstaltungen/veranstaltung/hart-verdient-deine-arbeit-deine-gesundheit-deine-rente/hart-verdient-deine-arbeit-deine-gesundheit-deine-rente/",
+      "status": "verified_organizer_one_off",
+      "count": 1,
+      "checked_on": "2026-12-28",
+      "source_type": "independent_organizer_or_specialist_original_one_off",
+      "rights": "Individual short factual event fields with a link to original. No blanket bulk reuse or official assembly registration claimed."
+    },
+    {
+      "city": "Dortmund",
+      "state": "Nordrhein-Westfalen",
+      "source": "https://www.dgb.de/veranstaltungen/veranstaltung/hart-verdient-deine-arbeit-deine-gesundheit-deine-rente/hart-verdient-deine-arbeit-deine-gesundheit-deine-rente/",
+      "status": "verified_organizer_one_off",
+      "count": 1,
+      "checked_on": "2026-12-28",
+      "source_type": "independent_organizer_or_specialist_original_one_off",
+      "rights": "Individual short factual event fields with a link to original. No blanket bulk reuse or official assembly registration claimed."
+    },
+    {
+      "city": "Hamburg",
+      "state": "Hamburg",
+      "source": "https://www.unkuerzbar-hamburg.de/event/demo-soziale-rechte-verteidigen/",
+      "status": "verified_organizer_one_off",
+      "count": 1,
+      "checked_on": "2026-12-28",
+      "source_type": "independent_organizer_or_specialist_original_one_off",
+      "rights": "Individual short factual event fields with a link to original. No blanket bulk reuse or official assembly registration claimed."
     }
   ]
 }

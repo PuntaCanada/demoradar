@@ -3,7 +3,7 @@
   "source_name": "Polizei Berlin – Versammlungsbehörde",
   "license_note": "Lizenzbedingungen der Originalquelle prüfen; keine CC-Freigabe behaupten",
   "updated_at": "2026-12-20T12:38:44.347Z",
-  "count": 1265,
+  "count": 1268,
   "events": [
     {
       "id": "cologne-66bbdcaac04142a5",
@@ -3085,6 +3085,25 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "dresden-757d54fbe4b6b0bf",
+      "country": "DE",
+      "state": "Sachsen",
+      "city": "Dresden",
+      "date": "2026-12-28",
+      "start": "16:00",
+      "end": "17:00",
+      "title": "Ereignisse in Kuba",
+      "location": "Wilsdruffer Straße",
+      "postal_code": "",
+      "route": "",
+      "organizer": "Initiative Dresden Stadt des Friedens",
+      "registered_participants": "80",
+      "event_status": "beschieden",
+      "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
+      "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
+      "source_status": "behördlich veröffentlicht"
+    },
+    {
       "id": "berlin-v2-07aa9a5a11885347f94aae6f04c842a8",
       "country": "DE",
       "state": "Berlin",
@@ -3184,6 +3203,26 @@
       "source_status": "behördlich veröffentlicht"
     },
     {
+      "id": "rostock-0ab5def1b074577f",
+      "country": "DE",
+      "state": "Mecklenburg-Vorpommern",
+      "city": "Rostock",
+      "date": "2026-12-28",
+      "start": "19:30",
+      "end": "21:00",
+      "title": "einen Krieg gegen Kuba - Trumps Wahnsinn stoppen",
+      "postal_code": "",
+      "location": "",
+      "route": "Doberaner Platz (Auftaktkundgebung) - Wismarsche Straße - Neubramowstraße - Margaretenstraße - Doberaner Straße - Doberaner Platz (Abschlusskundgebung)",
+      "kind": "Aufzug",
+      "organizer": "",
+      "registered_participants": "ca. 50 Personen",
+      "event_status": "beschieden",
+      "source": "Hanse- und Universitätsstadt Rostock",
+      "source_url": "https://rathaus.rostock.de/de/versammlungen/343356?r=artikellink",
+      "source_status": "behördlich veröffentlicht"
+    },
+    {
       "id": "berlin-v2-7dfe46507d9f631f24435d23d685a855",
       "country": "DE",
       "state": "Berlin",
@@ -3280,25 +3319,6 @@
       "source_status": "behördlich angezeigt"
     },
     {
-      "id": "dresden-625051e0cbf4c3f6",
-      "country": "DE",
-      "state": "Sachsen",
-      "city": "Dresden",
-      "date": "2026-12-31",
-      "start": "",
-      "end": "",
-      "title": "Silvester zum Knast! Gemeinsam gegen Repression, Knast und Ausbeutung!",
-      "location": "",
-      "postal_code": "",
-      "route": "",
-      "organizer": "",
-      "registered_participants": "50",
-      "event_status": "angemeldet",
-      "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
-      "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
-      "source_status": "behördlich veröffentlicht"
-    },
-    {
       "id": "berlin-v2-8db6ce8a2f5a89b7c0c073a2d0791306",
       "country": "DE",
       "state": "Berlin",
@@ -3347,6 +3367,25 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "dresden-5bb8defb1f9b560d",
+      "country": "DE",
+      "state": "Sachsen",
+      "city": "Dresden",
+      "date": "2026-12-31",
+      "start": "16:00",
+      "end": "17:00",
+      "title": "Silvester zum Knast! Gemeinsam gegen Repression, Knast und Ausbeutung!",
+      "location": "Hamburger Straße",
+      "postal_code": "",
+      "route": "",
+      "organizer": "",
+      "registered_participants": "50",
+      "event_status": "beschieden",
+      "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
+      "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
+      "source_status": "behördlich veröffentlicht"
+    },
+    {
       "id": "berlin-v2-63e0c454323761cb1986ffe427f535a3",
       "country": "DE",
       "state": "Berlin",
@@ -3363,6 +3402,25 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "dresden-19be159de63a157b",
+      "country": "DE",
+      "state": "Sachsen",
+      "city": "Dresden",
+      "date": "2026-12-31",
+      "start": "17:30",
+      "end": "18:00",
+      "title": "Silvester zum Knast! Gemeinsam gegen Repression, Knast und Ausbeutung!",
+      "location": "Hammerweg",
+      "postal_code": "",
+      "route": "",
+      "organizer": "",
+      "registered_participants": "50",
+      "event_status": "beschieden",
+      "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
+      "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
+      "source_status": "behördlich veröffentlicht"
+    },
+    {
       "id": "berlin-v2-76b0f3a10c9c81dbeaf625aa25add318",
       "country": "DE",
       "state": "Berlin",
@@ -3377,6 +3435,25 @@
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "dresden-930a794e3189d9ab",
+      "country": "DE",
+      "state": "Sachsen",
+      "city": "Dresden",
+      "date": "2026-12-31",
+      "start": "18:00",
+      "end": "19:30",
+      "title": "Silvester zum Knast! Gemeinsam gegen Repression, Knast und Ausbeutung!",
+      "location": "Hammerweg",
+      "postal_code": "",
+      "route": "",
+      "organizer": "",
+      "registered_participants": "50",
+      "event_status": "beschieden",
+      "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
+      "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
+      "source_status": "behördlich veröffentlicht"
     },
     {
       "id": "berlin-v2-78a174d05edb9bf562833864439ef301",
@@ -4697,25 +4774,6 @@
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
-    },
-    {
-      "id": "dresden-58d1ec348077393d",
-      "country": "DE",
-      "state": "Sachsen",
-      "city": "Dresden",
-      "date": "2027-01-13",
-      "start": "",
-      "end": "",
-      "title": "Lampionsumzug",
-      "location": "",
-      "postal_code": "",
-      "route": "",
-      "organizer": "INDEPENENT LIVING Stiftung Kita Löbtauer Schmetterlinge",
-      "registered_participants": "200",
-      "event_status": "angemeldet",
-      "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
-      "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
-      "source_status": "behördlich veröffentlicht"
     },
     {
       "id": "berlin-v2-78273fda55337034b5837ea4dbeff254",
