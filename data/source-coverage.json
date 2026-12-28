@@ -9,6 +9,36 @@
   "diagnostic_video_samples": 24,
   "cities": [
     {
+      "city": "Nürnberg",
+      "event_count": 0,
+      "days_with_events": 0,
+      "observed_video_title_samples": 2,
+      "observed_city_and_date_samples": 0,
+      "source_count": 1,
+      "source_status": [
+        {
+          "type": "official_city_press",
+          "status": "http_restricted",
+          "reuse_rights_verified": false
+        }
+      ]
+    },
+    {
+      "city": "Frankfurt am Main",
+      "event_count": 0,
+      "days_with_events": 0,
+      "observed_video_title_samples": 1,
+      "observed_city_and_date_samples": 0,
+      "source_count": 1,
+      "source_status": [
+        {
+          "type": "official_city_press",
+          "status": "http_restricted",
+          "reuse_rights_verified": false
+        }
+      ]
+    },
+    {
       "city": "Hamburg",
       "event_count": 0,
       "days_with_events": 0,
@@ -64,21 +94,6 @@
         {
           "type": "official_police_historical_notice",
           "status": "transport_unverified",
-          "reuse_rights_verified": false
-        }
-      ]
-    },
-    {
-      "city": "Nürnberg",
-      "event_count": 0,
-      "days_with_events": 0,
-      "observed_video_title_samples": 1,
-      "observed_city_and_date_samples": 0,
-      "source_count": 1,
-      "source_status": [
-        {
-          "type": "official_city_press",
-          "status": "http_restricted",
           "reuse_rights_verified": false
         }
       ]
@@ -172,21 +187,6 @@
         {
           "type": "official_police_assembly_authority",
           "status": "reachable_monitor_only_not_a_feed",
-          "reuse_rights_verified": false
-        }
-      ]
-    },
-    {
-      "city": "Frankfurt am Main",
-      "event_count": 0,
-      "days_with_events": 0,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 1,
-      "source_status": [
-        {
-          "type": "official_city_press",
-          "status": "http_restricted",
           "reuse_rights_verified": false
         }
       ]
