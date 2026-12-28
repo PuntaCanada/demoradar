@@ -7,7 +7,7 @@ export function analyzeCoverage(events, samples, sources, options={}){
  const now=options.now||new Date();
  const day=(d)=>d.toISOString().slice(0,10);
  const from=day(new Date(now.getTime()-30*86400000)),to=day(new Date(now.getTime()+7*86400000));
- const rows=events.filter(e=>e&&e.id&&e.title&&e.city&&/^\d{4}-\d{2}-\d{2}$/.test(e.date)&&e.date>=from&&e.date<=to);
+ const rows=events.filter(e=>e&&e.id&&e.title&&String(e.city||"").trim()&&/^\d{4}-\d{2}-\d{2}$/.test(e.date)&&e.date>=from&&e.date<=to);
  const unique=new Map(rows.map(e=>[String(e.id),e]));
  const actual=[...unique.values()];
  const byCity=new Map();
@@ -20,9 +20,9 @@ export function analyzeCoverage(events, samples, sources, options={}){
   if(e.source)item.event_sources.add(String(e.source).slice(0,100));
   byCity.set(key,item);
  }
- // Only cities present in official source research are named explicitly below.
+ // Include every observed city as well as explicitly researched cities with no listings.
  const studied=[...new Set(["Köln","Hamburg","Düsseldorf","Bonn","Münster","Bielefeld","Stuttgart","Jena","Nürnberg","Frankfurt am Main","Halle (Saale)","Berlin","Leipzig","Braunschweig",
- ...sources.map(s=>s.city).filter(Boolean)])];
+ ...sources.map(s=>s.city).filter(Boolean),...byCity.keys()].map(x=>String(x).trim()).filter(Boolean))].filter((city,index,all)=>all.findIndex(other=>other.toLocaleLowerCase("de")===city.toLocaleLowerCase("de"))===index);
  const cities=studied.map(city=>{
   const matching=[...byCity.entries()].filter(([key])=>key.toLocaleLowerCase("de")===city.toLocaleLowerCase("de"));
   const eventsInCity=matching.reduce((sum,[,x])=>sum+x.event_count,0);

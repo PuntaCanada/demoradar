@@ -38,7 +38,7 @@ const dataMap={
   checked_at:new Date().toISOString()
  }]}
 };
-async function mount(path,{failed=false,withReviewed=false,detail=false,legacyDetail=false,historical=false,previewFixture=false}={}){
+async function mount(path,{failed=false,withReviewed=false,detail=false,legacyDetail=false,historical=false,previewFixture=false,regionalFixture=false}={}){
  const all=new Map();
  function el(id){
   if(all.has(id))return all.get(id);
@@ -48,6 +48,7 @@ async function mount(path,{failed=false,withReviewed=false,detail=false,legacyDe
    classList:{add(){},remove(){},toggle(){}},
    addEventListener(event,cb){this.listeners[event]=cb},
    fire(event,argument={}){const cb=this.listeners[event];if(!cb)throw Error("No listener: "+id+" "+event);return cb(argument)},
+   append(...items){this.children=(this.children||[]).concat(items)},
    replaceChildren(...options){this.options=options;this.value=options[0]?.value??""},
    setAttribute(name,value){this.attributes[name]=value},
    insertAdjacentElement(pos,item){item.isConnected=true;all.set(item.id,item)}
@@ -64,6 +65,7 @@ async function mount(path,{failed=false,withReviewed=false,detail=false,legacyDe
   querySelector(sel){if(sel===".notice")return el("notice");if(sel==='meta[name="description"]')return el("description");return null},
   getElementById:el,
   createElement(tag){return el("created-"+tag)},
+  createTextNode(value){return {textContent:value}},
   addEventListener(event,cb){this.listeners[event]=cb},
   dispatchEvent(event){this.listeners[event.type]?.(event)}
  };
@@ -80,7 +82,7 @@ async function mount(path,{failed=false,withReviewed=false,detail=false,legacyDe
  const fetch=url=>failed&&url==="/data/events.json"?Promise.reject(new Error("network failure")):Promise.resolve({
  ok:(withReviewed&&url==="/data/live-streams.json")||dataMap[url]!==undefined,
  status:(withReviewed&&url==="/data/live-streams.json")||dataMap[url]!==undefined?200:404,
- json:async()=>structuredClone(legacyDetail&&url==="/data/events.json"?{events:[{...official[0],id:"berlin-1",title:"WRONG LEGACY EVENT"},...official],updated_at:new Date().toISOString()}:previewFixture&&url==="/data/events.json"?{events:[...official,{id:"berlin-v2-00000000000000000000000000000074",country:"DE",state:"Berlin",city:"Berlin",date:today,start:"15:00",end:"17:00",title:"Sichere KI",location:"Johannisstr.",source:"Berlin",source_url:berlinPage},...Array.from({length:5},(_,i)=>({id:"preview-"+i,country:"DE",state:"Berlin",city:"Berlin",date:today,start:"11:00",title:"Testveranstaltung "+i,location:"Testplatz",source:"Berlin",source_url:berlinPage}))],updated_at:new Date().toISOString()}:previewFixture&&url==="/data/demos-events.json"?{license:"CC BY-SA 4.0",events:[...community,{id:"demos-65021",country:"DE",city:"Berlin",date:today,start:"15:00",end:"17:00",title:"Sichere KI",location:"Johannisstr."}]}:historical&&url==="/data/events.json"?{events:[...official,{id:"police-frankfurt-archive-1",country:"DE",state:"Hessen",city:"Frankfurt am Main",date:"2026-11-14",start:"12:30",title:"Gen Z regelt",location:"Hauptwache",source:"Polizeipräsidium Frankfurt am Main",source_url:"https://www.presseportal.de/blaulicht/pm/4970/6390267"}],updated_at:new Date().toISOString()}:withReviewed&&url==="/data/live-streams.json"?reviewed:dataMap[url])
+ json:async()=>structuredClone(regionalFixture&&url==="/data/events.json"?{events:[...official,{id:"organizer-dortmund-1",country:"DE",state:"Nordrhein-Westfalen",city:"Dortmund",date:today,start:"13:00",title:"Gewerkschaftliche Kundgebung",location:"Platz",source:"DGB",source_url:"https://www.dgb.de/"}],updated_at:"2026-12-20T12:38:44.347Z"}:regionalFixture&&url==="/data/demos-events.json"?{license:"CC BY-SA 4.0",events:[...community,{id:"demos-bonn",country:"DE",state:"",city:"Bonn",date:today,start:"14:00",title:"Kundgebung Bonn",location:"Platz",source:"Demos Berlin",source_url:demosPage},{id:"demos-ulm",country:"DE",state:"",city:"Ulm",date:today,start:"15:00",title:"Kundgebung Ulm",location:"Platz",source:"Demos Berlin",source_url:demosPage}]}:legacyDetail&&url==="/data/events.json"?{events:[{...official[0],id:"berlin-1",title:"WRONG LEGACY EVENT"},...official],updated_at:new Date().toISOString()}:previewFixture&&url==="/data/events.json"?{events:[...official,{id:"berlin-v2-00000000000000000000000000000074",country:"DE",state:"Berlin",city:"Berlin",date:today,start:"15:00",end:"17:00",title:"Sichere KI",location:"Johannisstr.",source:"Berlin",source_url:berlinPage},...Array.from({length:5},(_,i)=>({id:"preview-"+i,country:"DE",state:"Berlin",city:"Berlin",date:today,start:"11:00",title:"Testveranstaltung "+i,location:"Testplatz",source:"Berlin",source_url:berlinPage}))],updated_at:new Date().toISOString()}:previewFixture&&url==="/data/demos-events.json"?{license:"CC BY-SA 4.0",events:[...community,{id:"demos-65021",country:"DE",city:"Berlin",date:today,start:"15:00",end:"17:00",title:"Sichere KI",location:"Johannisstr."}]}:historical&&url==="/data/events.json"?{events:[...official,{id:"police-frankfurt-archive-1",country:"DE",state:"Hessen",city:"Frankfurt am Main",date:"2026-11-14",start:"12:30",title:"Gen Z regelt",location:"Hauptwache",source:"Polizeipräsidium Frankfurt am Main",source_url:"https://www.presseportal.de/blaulicht/pm/4970/6390267"}],updated_at:new Date().toISOString()}:withReviewed&&url==="/data/live-streams.json"?reviewed:dataMap[url])
  });
  const Option=class{constructor(text,value){this.text=text;this.value=value}};
  const ctx={window,document:doc,location,navigator:{language:path.startsWith("/en/")?"en-GB":"de-DE"},localStorage,Option,fetch,Date,Intl,URL,URLSearchParams,console,CustomEvent:class{constructor(type,config){this.type=type;this.detail=config?.detail}}};
@@ -182,3 +184,20 @@ for(const path of ["/","/en/"]){
  assert.ok(!rendered.includes("WRONG LEGACY EVENT"));
 }
 console.log("Legacy Berlin direct links rejected in both languages even with stale data");
+
+for(const path of ["/","/en/"]){
+ const {el}=await mount(path,{regionalFixture:true});
+ const en=path==="/en/";
+ assert.match(el("notice").innerHTML,en?/Last recorded primary-file change/:/Letzter gespeicherter Änderungszeitpunkt/);
+ el("region").value="Nordrhein-Westfalen";el("region").fire("change");
+ assert.ok(el("city").options.some(o=>o.value==="Bonn"),"Bonn remains visible in NRW");
+ assert.ok(el("city").options.some(o=>o.value==="Dortmund"));
+ el("city").value="Dortmund";el("city").fire("change");
+ assert.match(el("list").innerHTML,en?/Organiser announcement/:/Veranstalterankündigung/);
+ assert.doesNotMatch(el("list").innerHTML,en?/published by authorities/:/behördlich veröffentlicht/);
+ el("region").value="Baden-Württemberg";el("region").fire("change");
+ assert.ok(el("city").options.some(o=>o.value==="Ulm"),"Ulm remains visible in Baden-Württemberg");
+ el("city").value="Ulm";el("city").fire("change");
+ assert.match(el("list").innerHTML,/Kundgebung Ulm/);
+}
+console.log("Regional city/state filters, source provenance and visible dataset change date passed in DE/EN");

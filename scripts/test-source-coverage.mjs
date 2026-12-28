@@ -36,3 +36,9 @@ const conflicting=analyzeCoverage(events,[
 assert.equal(conflicting.cities.find(x=>x.city==="Berlin").observed_city_and_date_samples,1,
  "Only a valid, unambiguous stream title should contribute to city-and-date diagnostics");
 console.log("source-coverage: 11 integrity assertions passed");
+
+const extra=analyzeCoverage([...events,{id:"dresden-only",title:"Public listing",city:"Dresden",date:"2026-11-19"},{id:"rostock-only",title:"Public listing",city:"Rostock",date:"2026-11-19"},{id:"case-variant",title:"Public listing",city:"dresden",date:"2026-11-20"}],[],sources,{now});
+assert.equal(extra.cities.find(c=>c.city==="Dresden").event_count,2);
+assert.equal(extra.cities.find(c=>c.city==="Rostock").event_count,1);
+assert.equal(extra.cities.reduce((n,c)=>n+c.event_count,0),extra.event_records);
+console.log("Coverage totals include every observed city with case variants counted once");

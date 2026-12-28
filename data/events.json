@@ -3,7 +3,7 @@
   "source_name": "Polizei Berlin – Versammlungsbehörde",
   "license_note": "Lizenzbedingungen der Originalquelle prüfen; keine CC-Freigabe behaupten",
   "updated_at": "2026-12-20T12:38:44.347Z",
-  "count": 1262,
+  "count": 1265,
   "events": [
     {
       "id": "cologne-66bbdcaac04142a5",
@@ -5614,6 +5614,21 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "organizer-hamburg-unkuerzbar-b9a4aec755e7a1b9",
+      "country": "DE",
+      "state": "Hamburg",
+      "city": "Hamburg",
+      "date": "2027-01-22",
+      "start": "16:30",
+      "end": "",
+      "title": "Demonstration für soziale Rechte",
+      "location": "Heidi-Kabel-Platz",
+      "route": "",
+      "source": "UNKÜRZBAR Hamburg – Originalankündigung",
+      "source_url": "https://www.unkuerzbar-hamburg.de/event/demo-soziale-rechte-verteidigen/",
+      "source_status": "Veranstalterankündigung; keine amtliche Versammlungsanmeldung bestätigt."
+    },
+    {
       "id": "berlin-v2-154cf0e2a363a9ecf131970a8aacfafc",
       "country": "DE",
       "state": "Berlin",
@@ -5742,6 +5757,21 @@
       "source_status": "behördlich angezeigt"
     },
     {
+      "id": "organizer-dortmund-dgb-a1a6fc3b7e971009",
+      "country": "DE",
+      "state": "Nordrhein-Westfalen",
+      "city": "Dortmund",
+      "date": "2027-01-23",
+      "start": "12:45",
+      "end": "",
+      "title": "DGB-Demonstration zu Arbeit, Gesundheit und Rente",
+      "location": "Hohe Straße (Polizeipräsidium)",
+      "route": "",
+      "source": "DGB – Originalankündigung",
+      "source_url": "https://www.dgb.de/veranstaltungen/veranstaltung/hart-verdient-deine-arbeit-deine-gesundheit-deine-rente/hart-verdient-deine-arbeit-deine-gesundheit-deine-rente/",
+      "source_status": "Veranstalterankündigung; keine amtliche Versammlungsanmeldung bestätigt."
+    },
+    {
       "id": "berlin-v2-ecffff396a78dce65674606d00b1f44f",
       "country": "DE",
       "state": "Berlin",
@@ -5756,6 +5786,21 @@
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "organizer-munich-dgb-51c4f84d2aadbd69",
+      "country": "DE",
+      "state": "Bayern",
+      "city": "München",
+      "date": "2027-01-23",
+      "start": "13:00",
+      "end": "",
+      "title": "DGB-Kundgebung zu Arbeit, Gesundheit und Rente",
+      "location": "Odeonsplatz",
+      "route": "",
+      "source": "DGB – Originalankündigung",
+      "source_url": "https://www.dgb.de/veranstaltungen/veranstaltung/hart-verdient-deine-arbeit-deine-gesundheit-deine-rente/hart-verdient-deine-arbeit-deine-gesundheit-deine-rente/",
+      "source_status": "Veranstalterankündigung; keine amtliche Versammlungsanmeldung bestätigt."
     },
     {
       "id": "berlin-v2-3a78ca0b1aa9050571e974b6b3970922",

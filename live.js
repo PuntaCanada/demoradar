@@ -200,7 +200,7 @@ const safeNewsUrl=url=>{try{
 const localTopic=title=>{const label=topic(title);return T(({"Klima & Umwelt":"topic.climate","Frieden & Krieg":"topic.peace","Arbeit & Soziales":"topic.social","Migration":"topic.migration","Demokratie":"topic.democracy","Sonstiges":"topic.other"})[label]||"topic.other")};
 function political(s){s=s.toLowerCase();if(/(gegen.{0,55}(afd|alternative für deutschland)|kein.{0,30}afd|stoppt.{0,30}afd)/.test(s))return"Gegen AfD";if(/antifa|antifaschis/.test(s))return"Antifaschistisch";return"Andere / unbekannt"}
 const matches=e=>{let q=document.getElementById("search").value.toLocaleLowerCase("de"),r=document.getElementById("region").value,c=document.getElementById("city").value,t=document.getElementById("topic").value,p=document.getElementById("position").value;if(r!=="Alle Bundesländer"&&e.state!==r)return false;if(c&&e.city!==c)return false;if(t!=="Alle Themen"&&topic(e.title)!==t)return false;if(p!=="Alle Positionen"){const org=(e.organizer||"").toLowerCase();const isAfD=/\bafd\b|alternative für deutschland/.test(org);const isCDU=/\bcdu\b|christlich demokratische union/.test(org);const label=political(e.title);if(p==="AfD organisiert"&&!isAfD)return false;if(p==="CDU organisiert"&&!isCDU)return false;if(p==="Gegen AfD"&&label!=="Gegen AfD")return false;if(p==="Antifaschistisch"&&label!=="Antifaschistisch")return false;if(p==="Gegen CDU"&&!/gegen.{0,55}\bcdu\b/i.test(e.title))return false;if(p==="Andere / unbekannt"&&(isAfD||isCDU||label!=="Andere / unbekannt"))return false;}return (e.title+" "+e.city+" "+e.state+" "+(e.organizer||"")+" "+e.location+" "+e.route).toLocaleLowerCase("de").includes(q)};
-const knownStates={"Berlin":"Berlin","Dresden":"Sachsen","Rostock":"Mecklenburg-Vorpommern","Würzburg":"Bayern","Münster":"Nordrhein-Westfalen","Weimar":"Thüringen","Lüneburg":"Niedersachsen","Papenburg":"Niedersachsen","Bielefeld":"Nordrhein-Westfalen"};
+const knownStates={"Berlin":"Berlin","Dresden":"Sachsen","Rostock":"Mecklenburg-Vorpommern","Würzburg":"Bayern","Münster":"Nordrhein-Westfalen","Weimar":"Thüringen","Lüneburg":"Niedersachsen","Papenburg":"Niedersachsen","Bielefeld":"Nordrhein-Westfalen","Bonn":"Nordrhein-Westfalen","Ulm":"Baden-Württemberg","Hamburg":"Hamburg","München":"Bayern","Dortmund":"Nordrhein-Westfalen","Köln":"Nordrhein-Westfalen","Jena":"Thüringen","Leipzig":"Sachsen","Frankfurt am Main":"Hessen","Hannover":"Niedersachsen","Bremen":"Bremen","Stuttgart":"Baden-Württemberg","Düsseldorf":"Nordrhein-Westfalen","Nürnberg":"Bayern"};
 function updateCityChoices(){
  const filter=document.getElementById("city");if(!filter)return;
  const old=filter.value;
@@ -224,14 +224,22 @@ document.getElementById("list").innerHTML=back+(visible.length?'<div style="disp
 if(selectedDay){const backButton=document.getElementById("backToCalendar");if(backButton)backButton.onclick=()=>toggle(false)}
 }
 
+const eventSourceLabel=e=>{
+ const id=String(e.id||"");
+ if(id.startsWith("demos-"))return T("event.community");
+ if(/^(organizer-|regional-oneoff-)/.test(id))return T("event.organizerNotice");
+ if(id.startsWith("stuttgart-oneoff-")||id.startsWith("cologne-"))return T("event.municipalNotice");
+ if(/^(berlin-|dresden-|rostock-|jena-|weimar-oneoff-|freiburg-|frankfurt-|police-)/.test(id))return T("event.official");
+ return T("event.sourceUnclassified");
+};
 function renderSourceInfo(){
  const notice=document.querySelector(".notice"),stats=document.querySelectorAll(".stat")[0];
  if(notice){
   if(!records.length)notice.textContent=T(loadFailed?"source.loadFailed":"source.loadingNotice");
   else if(communityCount){
-   notice.innerHTML="<strong>ℹ️ "+esc(T("source.summary"))+":</strong> "+esc(T("source.officialCount",{count:officialCount}))+" · "+esc(T("source.additionalCount",{count:communityCount}))+" <a href='https://demonstrations.org/en/data' target='_blank' rel='noopener noreferrer'>Demos Berlin e. V.</a> "+esc(T("source.license"))+" "+esc(T("source.dedup"))+" "+esc(T("source.disclaimer"));
+   notice.innerHTML="<strong>ℹ️ "+esc(T("source.summary"))+":</strong> "+esc(T("source.officialCount",{count:officialCount}))+" · "+esc(T("source.additionalCount",{count:communityCount}))+" <a href='https://demonstrations.org/en/data' target='_blank' rel='noopener noreferrer'>Demos Berlin e. V.</a> "+esc(T("source.license"))+" "+esc(T("source.dedup"))+" "+esc(T("source.updated",{updated:updated&&Number.isFinite(Date.parse(updated))?new Intl.DateTimeFormat(locale(),{dateStyle:"medium",timeStyle:"short",timeZone:"Europe/Berlin"}).format(new Date(updated)):"—"}))+" "+esc(T("source.disclaimer"));
   }else{
-   notice.innerHTML="<strong>ℹ️ "+esc(T("source.live"))+":</strong> "+esc(T("source.official",{count:officialCount}))+" "+esc(T("source.updated",{updated:updated?new Date(updated).toLocaleString(locale()):"—"}))+" "+esc(T("source.disclaimer"));
+   notice.innerHTML="<strong>ℹ️ "+esc(T("source.live"))+":</strong> "+esc(T("source.official",{count:officialCount}))+" "+esc(T("source.updated",{updated:updated&&Number.isFinite(Date.parse(updated))?new Intl.DateTimeFormat(locale(),{dateStyle:"medium",timeStyle:"short",timeZone:"Europe/Berlin"}).format(new Date(updated)):"—"}))+" "+esc(T("source.disclaimer"));
   }
  }
  if(stats&&records.length){
@@ -274,6 +282,7 @@ function renderMonitoredSources(){
    status=isGerman?"Keine bestätigte erfolgreiche Abfrage":"No confirmed successful fetch";
   }
   row.append(document.createTextNode(status));
+  if(/^\d{4}-\d{2}-\d{2}$/.test(entry.checked_on||""))row.append(document.createTextNode(" · "+(isGerman?"geprüft ":"checked ")+entry.checked_on));
   try{
    const url=new URL(String(entry.url||""));
    if(url.protocol==="https:"&&!url.username&&!url.password){
@@ -370,7 +379,7 @@ function renderDetail(){
    detailField(T("event.route"),event.route),
    detailField(T("event.organizer"),event.organizer),
    detailField(T("event.participants"),event.registered_participants),
-   detailField(T("detail.status"),event.event_status||T(String(event.id).startsWith("demos-")?"event.community":"event.official"))
+   detailField(T("detail.status"),event.event_status||eventSourceLabel(event))
   ].join("");
   const changes=Array.isArray(event.event_changes)?event.event_changes:[];
   const updates=changes.length?'<section class="detail-updates"><h3>'+esc(T("status.updated"))+'</h3><ul>'+changes.map(c=>'<li><strong>'+esc(T(({"route":"status.routeChange","start":"status.timeChange","end":"status.timeChange","location":"status.placeChange","date":"status.dateChange","event_status":"status.statusChange"})[c.field]||"status.otherChange"))+'</strong>: '+esc(T("status.previous"))+' '+esc(c.previous||"—")+' → '+esc(T("status.current"))+' '+esc(c.current||"—")+'</li>').join("")+'</ul><p class="small">'+esc(T("status.uncertain"))+'</p></section>':"";
@@ -419,7 +428,7 @@ function officialVenueCaveat(e){
 }
 function card(e){
 const fields=[e.location,e.route?T("event.route")+": "+e.route:"",e.organizer?T("event.organizer")+": "+e.organizer:"",e.registered_participants?T("event.participants")+": "+e.registered_participants:"",officialVenueCaveat(e)].filter(Boolean);
-return '<article class="event-list-card topic-card topic-'+topicSlug(e.title)+'"><div class="event-card-top"><span class="topic-badge topic-'+topicSlug(e.title)+'">'+esc(localTopic(e.title))+'</span><span class="small">'+esc(formatDate(e.date))+" · <span class=\"event-time-status event-time-"+dayStatus(e.date)+"\">"+esc(temporalLabel(e.date))+"</span> · "+esc(e.start)+(e.start&&locale()==="de-DE"?" Uhr":"")+" · "+esc(e.city)+"</span></div>"+statusPills(e)+"<strong>"+esc(e.title)+'</strong><a class="event-card-link" href="'+esc(detailHref(e))+'">'+esc(T("detail.open"))+'</a><div class="small">'+fields.map(esc).join(" · ")+'</div><div class="small" style="margin-top:8px">'+esc(T("calendar.source"))+': '+eventSourceLink(e,e.source||T("calendar.officialSource"))+' · '+esc(e.id.startsWith("demos-")?T("event.community"):T("event.official"))+'</div>'+streamTeaser(e)+'</article>';
+return '<article class="event-list-card topic-card topic-'+topicSlug(e.title)+'"><div class="event-card-top"><span class="topic-badge topic-'+topicSlug(e.title)+'">'+esc(localTopic(e.title))+'</span><span class="small">'+esc(formatDate(e.date))+" · <span class=\"event-time-status event-time-"+dayStatus(e.date)+"\">"+esc(temporalLabel(e.date))+"</span> · "+esc(e.start)+(e.start&&locale()==="de-DE"?" Uhr":"")+" · "+esc(e.city)+"</span></div>"+statusPills(e)+"<strong>"+esc(e.title)+'</strong><a class="event-card-link" href="'+esc(detailHref(e))+'">'+esc(T("detail.open"))+'</a><div class="small">'+fields.map(esc).join(" · ")+'</div><div class="small" style="margin-top:8px">'+esc(T("calendar.source"))+': '+eventSourceLink(e,e.source||T("calendar.officialSource"))+' · '+esc(eventSourceLabel(e))+'</div>'+streamTeaser(e)+'</article>';
 }
 document.getElementById("calendar").addEventListener("click",ev=>{const btn=ev.target.closest("[data-date]");if(!btn)return;selectedDay=btn.dataset.date;toggle(true)});
 function toggle(l){listMode=l;if(!l)selectedDay=null;document.getElementById("calendarWrap").classList.toggle("hidden",l);document.getElementById("list").classList.toggle("visible",l);document.getElementById("calendarBtn").classList.toggle("active",!l);document.getElementById("listBtn").classList.toggle("active",l);render()}
@@ -429,7 +438,16 @@ loadCommunityLinks();
 // A LIVE suggestion must disappear when its 15-minute verification window expires,
 // even if a visitor keeps the page open.
 if(typeof setInterval==="function")setInterval(()=>{if(streamCandidates.some(s=>s.status==="live")){render();renderFeatured();renderDetail()}},60000);
-fetch("/data/source-status.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(info=>{sourceStatus=info;renderMonitoredSources()}).catch(()=>{});
+const readSourceReport=path=>fetch(path,{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null);
+Promise.all([readSourceReport("/data/source-status.json"),readSourceReport("/data/berlin-source.json"),readSourceReport("/data/rostock-source.json")]).then(([info,berlin,rostock])=>{
+ const sources=Array.isArray(info?.sources)?[...info.sources]:[];
+ for(const [city,report] of [["Berlin",berlin],["Rostock",rostock]]){
+  if(report&&typeof report.status==="string"&&!sources.some(x=>x.city===city))
+   sources.push({city,url:report.source_url||report.url,status:report.status,imported:report.count,checked_on:report.checked_on});
+ }
+ if(sources.length){sourceStatus={checked_at:info?.checked_at,sources};renderMonitoredSources()}
+});
+
 fetch("/data/events.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(d=>{if(!Array.isArray(d.events))throw Error("Invalid data");records=d.events;updated=d.updated_at;for(const e of records){if(!e.state&&knownStates[e.city])e.state=knownStates[e.city]}updateCityChoices();
 officialCount=records.length;notifyMap();fetchEventUpdates();
 fetch("/data/demos-events.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(extra=>{
@@ -452,7 +470,7 @@ fetch("/data/demos-events.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).
   }
   return a.start===b.start||(la&&lb&&la===lb)||Math.min(x.length,y.length)>=60;
  };
- const states={"berlin":"Berlin","dresden":"Sachsen","rostock":"Mecklenburg-Vorpommern","wur zburg":"Bayern","wurzburg":"Bayern","munster":"Nordrhein-Westfalen","bielefeld":"Nordrhein-Westfalen","weimar":"Thüringen","luneburg":"Niedersachsen","papenburg":"Niedersachsen"};
+ const states=Object.fromEntries(Object.entries(knownStates).map(([city,state])=>[normalized(city),state]));
  let appended=0;
  for(const e of extra.events){
   if(!e||e.country!=="DE"||!e.date||!e.city||!e.title||!String(e.id).startsWith("demos-"))continue;

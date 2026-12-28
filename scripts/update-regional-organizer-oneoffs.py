@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Two reviewed organizer/fachverband one-off assembly notices, NOT government feeds.
+"""Reviewed organizer/fachverband one-off assembly notices, NOT government feeds.
 Only verified facts, dates and original links; no copyrighted descriptions or media.
 """
 import datetime as dt
@@ -33,7 +33,28 @@ SOURCES=(
   "required":("BÜNDNIS 90/DIE GRÜNEN","Landkreis Lindau","Alice Weidel raus aus Lindenberg!","29.11.2026","11:00","Stadtplatz Lindenberg","OAT Westallgäu"),
   "date_evidence":r"29\.11\.2026",
   "time_evidence":r"11:00\s*[-–]\s*Offenes Ende",
-  "context":"Regional party original event listing and explicitly named organizer; not a police or municipal announcement."}
+  "context":"Regional party original event listing and explicitly named organizer; not a police or municipal announcement."},
+ {"id_prefix":"organizer-munich-dgb","url":"https://www.dgb.de/veranstaltungen/veranstaltung/hart-verdient-deine-arbeit-deine-gesundheit-deine-rente/hart-verdient-deine-arbeit-deine-gesundheit-deine-rente/",
+  "city":"München","state":"Bayern","date":"2027-01-23","start":"13:00","end":"",
+  "title":"DGB-Kundgebung zu Arbeit, Gesundheit und Rente","location":"Odeonsplatz","route":"",
+  "source":"DGB – Originalankündigung","source_status":"Veranstalterankündigung; keine amtliche Versammlungsanmeldung bestätigt.",
+  "required":("Hart verdient!","23.01.2027","München","Odeonsplatz","Proteste"),
+  "date_evidence":r"23\.01\.2027","time_evidence":r"München\s+Ort:\s*Odeonsplatz\s+Uhrzeit:\s*13:00",
+  "review_days":45,"context":"DGB event page; city-specific venue and time."},
+ {"id_prefix":"organizer-dortmund-dgb","url":"https://www.dgb.de/veranstaltungen/veranstaltung/hart-verdient-deine-arbeit-deine-gesundheit-deine-rente/hart-verdient-deine-arbeit-deine-gesundheit-deine-rente/",
+  "city":"Dortmund","state":"Nordrhein-Westfalen","date":"2027-01-23","start":"12:45","end":"",
+  "title":"DGB-Demonstration zu Arbeit, Gesundheit und Rente","location":"Hohe Straße (Polizeipräsidium)","route":"",
+  "source":"DGB – Originalankündigung","source_status":"Veranstalterankündigung; keine amtliche Versammlungsanmeldung bestätigt.",
+  "required":("Hart verdient!","23.01.2027","Dortmund","Hohe Straße","Proteste"),
+  "date_evidence":r"23\.01\.2027","time_evidence":r"Dortmund\s+Demo:\s*12:45\s+Uhr\s+Hohe Straße",
+  "review_days":45,"context":"DGB event page; demonstration start, not the later rally start."},
+ {"id_prefix":"organizer-hamburg-unkuerzbar","url":"https://www.unkuerzbar-hamburg.de/event/demo-soziale-rechte-verteidigen/",
+  "city":"Hamburg","state":"Hamburg","date":"2027-01-22","start":"16:30","end":"",
+  "title":"Demonstration für soziale Rechte","location":"Heidi-Kabel-Platz","route":"",
+  "source":"UNKÜRZBAR Hamburg – Originalankündigung","source_status":"Veranstalterankündigung; keine amtliche Versammlungsanmeldung bestätigt.",
+  "required":("Demo","Soziale Rechte verteidigen","Januar 22, 2027","Heidi-Kabel-Platz","Hamburg"),
+  "date_evidence":r"Januar\s+22,\s+2027","time_evidence":r"Januar\s+22,\s+2027\s*@\s*16:30",
+  "review_days":45,"context":"Organizer's own individual event page; no route claimed."}
 )
 
 class Text(HTMLParser):
@@ -99,7 +120,7 @@ def main():
    "status":"outside_review_window","count":0,"checked_on":today.isoformat(),
    "source_type":"independent_organizer_or_specialist_original_one_off",
    "rights":"Individual short factual event fields with a link to original. No blanket bulk reuse or official assembly registration claimed."}
-  if day-dt.timedelta(days=14)<=today<=day+dt.timedelta(days=30):
+  if day-dt.timedelta(days=item.get("review_days",14))<=today<=day+dt.timedelta(days=30):
    try:
     match=parse(item,fetch(item))
     if match:
@@ -118,6 +139,6 @@ def main():
  except (OSError,ValueError):pass
  if result!=previous:
   STATUS.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
- print("Potsdam/Lindenberg individually verified event counts:",[(x["city"],x["status"],x["count"]) for x in reports])
+ print("Individually verified organizer event counts:",[(x["city"],x["status"],x["count"]) for x in reports])
 
 if __name__=="__main__":main()

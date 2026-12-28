@@ -31,4 +31,17 @@ class Checks(unittest.TestCase):
   self.assertIsNone(mod["parse"](mod["SOURCES"][0],"<html>Flaggenhissung Potsdam 25 November 2026</html>"))
   self.assertIsNone(mod["parse"](mod["SOURCES"][1],"<html>Heizungskeller 29.11.2026</html>"))
   self.assertNotIn("route",{"fake":"not the output"})
+ def test_new_regional_originals_require_city_specific_time(self):
+  dgb="<html>Hart verdient! 23.01.2027 Proteste München Ort: Odeonsplatz Uhrzeit: 13:00 Mehr Infos Dortmund Demo: 12:45 Uhr Hohe Straße (Polizeipräsidium) Kundgebung: 13:30 Uhr Friedensplatz</html>"
+  hh="<html>Demo Soziale Rechte verteidigen Januar 22, 2027 @ 16:30 Heidi-Kabel-Platz Hamburg</html>"
+  mun,dor,ham=mod["SOURCES"][2:]
+  for item,raw,city,day,time in [(mun,dgb,"München","2027-01-23","13:00"),(dor,dgb,"Dortmund","2027-01-23","12:45"),(ham,hh,"Hamburg","2027-01-22","16:30")]:
+   event=mod["parse"](item,raw)
+   self.assertEqual((event["city"],event["date"],event["start"]),(city,day,time))
+   self.assertTrue(event["id"].startswith("organizer-"))
+   self.assertIn("keine amtliche",event["source_status"])
+   self.assertIsNone(mod["parse"](item,raw.replace(time,"10:00")))
+  self.assertIsNone(mod["parse"](mun,dgb.replace("Odeonsplatz","Marienplatz")))
+  self.assertIsNone(mod["parse"](dor,dgb.replace("Dortmund Demo: 12:45","Dortmund Demo: 13:30")))
+  self.assertIsNone(mod["parse"](ham,hh.replace("2027","2026")))
 if __name__=="__main__":unittest.main()
