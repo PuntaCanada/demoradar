@@ -23,6 +23,7 @@ const official=[
  {id:"berlin-v2-00000000000000000000000000000002",country:"DE",state:"Berlin",city:"Berlin",date:tomorrow,start:"14:00",title:"Klimastreik am Rathaus",location:"Rathaus",source:"Berlin",source_url:berlinPage+"index.php/index/all.json?q="}
 ];
 const community=[
+ {id:"demos-venue-regression",country:"DE",state:"",city:"Berlin",date:today,start:"12:00",title:"Kundgebung für Frieden",location:"Alexanderplatz | konkrete Zusatzangabe",source:"Demos Berlin e.V.",source_url:"https://api.demonstrations.org/v1/event/3"},
  {id:"demos-1",country:"DE",state:"",city:"Dresden",date:today,start:"18:00",title:"Mahnwache für Demokratie",location:"Altmarkt",source:"Demos Berlin e.V.",source_url:"https://api.demonstrations.org/v1/event/1"},
  {id:"demos-2",country:"DE",state:"",city:"Münster",date:today,start:"10:00",title:"Schulstreik für Demokratie",location:"Zentrum",source:"Demos Berlin e.V.",source_url:"https://api.demonstrations.org/v1/event/2"}
 ];

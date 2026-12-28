@@ -1,4 +1,5 @@
 (()=>{"use strict";
+const duplicateAliases=new Map();
 let records=[],updated=null,officialCount=0,communityCount=0,loadFailed=false,selectedDay=null,communityReady=false,detailFocus=null;
 const legacyBerlinId=id=>typeof id==="string"&&id.startsWith("berlin-")&&!/^berlin-v2-[0-9a-f]{32}$/.test(id);
 const T=(key,args)=>window.DemoRadarI18n?.t(key,args)||key;
@@ -355,7 +356,7 @@ function renderDetail(){
  if(!overlay||!holder)return;
  const id=requestedEventId();
  if(!id){overlay.hidden=true;document.body?.classList?.remove("detail-open");return}
- const event=legacyBerlinId(id)?null:records.find(e=>String(e.id)===id);
+ const event=legacyBerlinId(id)?null:records.find(e=>String(e.id)===(duplicateAliases.get(id)||id));
  // Community records load after official records. Avoid a premature "not found".
  if(!event&&!legacyBerlinId(id)&&!communityReady&&!loadFailed)return;
  if(event){
@@ -443,7 +444,12 @@ fetch("/data/demos-events.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).
   const x=normalized(a.title),y=normalized(b.title);
   if(!sameTitle(x,y))return false;
   const la=normalized(a.location),lb=normalized(b.location);
-  if(la&&lb&&la!==lb)return false;
+  if(la&&lb&&la!==lb){
+   // A secondary feed may append venue details after a literal separator.
+   // Only accept that variant with precisely matching start times.
+   const primaryVenue=e=>normalized(String(e.location||"").split("|")[0]);
+   if(!a.start||a.start!==b.start||!primaryVenue(a)||primaryVenue(a)!==primaryVenue(b))return false;
+  }
   return a.start===b.start||(la&&lb&&la===lb)||Math.min(x.length,y.length)>=60;
  };
  const states={"berlin":"Berlin","dresden":"Sachsen","rostock":"Mecklenburg-Vorpommern","wur zburg":"Bayern","wurzburg":"Bayern","munster":"Nordrhein-Westfalen","bielefeld":"Nordrhein-Westfalen","weimar":"Thüringen","luneburg":"Niedersachsen","papenburg":"Niedersachsen"};
@@ -451,7 +457,8 @@ fetch("/data/demos-events.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).
  for(const e of extra.events){
   if(!e||e.country!=="DE"||!e.date||!e.city||!e.title||!String(e.id).startsWith("demos-"))continue;
   const key=bucketKey(e);
-  if((buckets.get(key)||[]).some(other=>sameEvent(other,e)))continue;
+  const duplicate=(buckets.get(key)||[]).find(other=>sameEvent(other,e));
+  if(duplicate){duplicateAliases.set(String(e.id),String(duplicate.id));continue;}
   if(!e.state)e.state=states[normalized(e.city)]||"";
   add(e);records.push(e);appended++;
  }
