@@ -2,10 +2,10 @@
   "version": 1,
   "method": "Read-only diagnostic; only imported, attributable event IDs are counted. Title samples are not evidence of official registration.",
   "window": {
-    "from": "2026-11-28",
-    "to": "2027-01-04"
+    "from": "2026-11-29",
+    "to": "2027-01-05"
   },
-  "event_records": 267,
+  "event_records": 282,
   "diagnostic_video_samples": 24,
   "cities": [
     {
@@ -115,8 +115,8 @@
     },
     {
       "city": "Berlin",
-      "event_count": 205,
-      "days_with_events": 17,
+      "event_count": 213,
+      "days_with_events": 18,
       "observed_video_title_samples": 1,
       "observed_city_and_date_samples": 1,
       "source_count": 0,
@@ -171,7 +171,7 @@
       "source_status": [
         {
           "type": "official_municipal_publications",
-          "status": "transport_unverified",
+          "status": "reachable_monitor_only_not_a_feed",
           "reuse_rights_verified": false
         }
       ]
@@ -421,8 +421,8 @@
     },
     {
       "city": "Weimar",
-      "event_count": 2,
-      "days_with_events": 2,
+      "event_count": 3,
+      "days_with_events": 3,
       "observed_video_title_samples": 0,
       "observed_city_and_date_samples": 0,
       "source_count": 1,
@@ -435,15 +435,6 @@
       ]
     },
     {
-      "city": "Rostock",
-      "event_count": 4,
-      "days_with_events": 1,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 0,
-      "source_status": []
-    },
-    {
       "city": "Jena",
       "event_count": 5,
       "days_with_events": 4,
@@ -453,9 +444,18 @@
       "source_status": []
     },
     {
+      "city": "Rostock",
+      "event_count": 7,
+      "days_with_events": 3,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
+      "source_count": 0,
+      "source_status": []
+    },
+    {
       "city": "Dresden",
-      "event_count": 42,
-      "days_with_events": 16,
+      "event_count": 45,
+      "days_with_events": 15,
       "observed_video_title_samples": 0,
       "observed_city_and_date_samples": 0,
       "source_count": 0,
