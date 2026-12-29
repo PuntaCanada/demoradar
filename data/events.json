@@ -3203,26 +3203,6 @@
       "source_status": "behördlich veröffentlicht"
     },
     {
-      "id": "rostock-0ab5def1b074577f",
-      "country": "DE",
-      "state": "Mecklenburg-Vorpommern",
-      "city": "Rostock",
-      "date": "2026-12-28",
-      "start": "19:30",
-      "end": "21:00",
-      "title": "einen Krieg gegen Kuba - Trumps Wahnsinn stoppen",
-      "postal_code": "",
-      "location": "",
-      "route": "Doberaner Platz (Auftaktkundgebung) - Wismarsche Straße - Neubramowstraße - Margaretenstraße - Doberaner Straße - Doberaner Platz (Abschlusskundgebung)",
-      "kind": "Aufzug",
-      "organizer": "",
-      "registered_participants": "ca. 50 Personen",
-      "event_status": "beschieden",
-      "source": "Hanse- und Universitätsstadt Rostock",
-      "source_url": "https://rathaus.rostock.de/de/versammlungen/343356?r=artikellink",
-      "source_status": "behördlich veröffentlicht"
-    },
-    {
       "id": "berlin-v2-7dfe46507d9f631f24435d23d685a855",
       "country": "DE",
       "state": "Berlin",
@@ -3550,6 +3530,25 @@
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "dresden-71c1554ad1090bdf",
+      "country": "DE",
+      "state": "Sachsen",
+      "city": "Dresden",
+      "date": "2027-01-02",
+      "start": "",
+      "end": "",
+      "title": "Tierrechte & Veganismus",
+      "location": "",
+      "postal_code": "",
+      "route": "",
+      "organizer": "Activists for the Victims e.V",
+      "registered_participants": "10",
+      "event_status": "angemeldet",
+      "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
+      "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
+      "source_status": "behördlich veröffentlicht"
     },
     {
       "id": "berlin-v2-28a0e78cfbdc037e0dd37c477821cba3",
