@@ -30,7 +30,7 @@
       "source": "Stadt Rostock",
       "status": "observed_data",
       "origin_type": "government_source",
-      "count": 2,
+      "count": 3,
       "scope": "Rostock-only list, not Mecklenburg-Vorpommern coverage",
       "last_checked": "2026-12-29",
       "check_freshness": "recent"

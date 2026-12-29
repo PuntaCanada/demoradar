@@ -93,15 +93,6 @@
       "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
     },
     {
-      "city": "Dortmund",
-      "state": "Nordrhein-Westfalen",
-      "source": "Research-only official page",
-      "condition": "monitor_transport_unverified",
-      "last_checked": "2026-12-29",
-      "url": "https://www.dortmund.de/rathaus/publikationen/",
-      "note": "Read-only research source, not an event feed. Reachability or age never establishes whether a demonstration happens."
-    },
-    {
       "city": "Hamburg",
       "state": "Hamburg",
       "source": "Research-only official page",

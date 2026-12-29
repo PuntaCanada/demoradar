@@ -3,9 +3,9 @@
   "checked_on": "2026-12-29",
   "method": "Exactly compare persisted event IDs before and after the full import on the same runner. Source disappearance does NOT establish cancellation.",
   "before_total": 1268,
-  "after_total": 1268,
-  "delta": 0,
-  "removed_from_dataset_count": 1,
+  "after_total": 1269,
+  "delta": 1,
+  "removed_from_dataset_count": 0,
   "added_to_dataset_count": 1,
   "changed_event_count": 0,
   "removed_entries_are_cancellations": false,
@@ -29,9 +29,9 @@
     {
       "group": "other_source_records",
       "before": 85,
-      "after": 85,
-      "delta": 0,
-      "removed_ids": 1,
+      "after": 86,
+      "delta": 1,
+      "removed_ids": 0,
       "added_ids": 1
     },
     {
@@ -43,20 +43,13 @@
       "added_ids": 0
     }
   ],
-  "removed_samples": [
-    {
-      "id": "rostock-0ab5def1b074577f",
-      "group": "other_source_records",
-      "city": "Rostock",
-      "date": "2026-12-28"
-    }
-  ],
+  "removed_samples": [],
   "added_samples": [
     {
-      "id": "dresden-71c1554ad1090bdf",
+      "id": "rostock-aba3975d59c34b7c",
       "group": "other_source_records",
-      "city": "Dresden",
-      "date": "2027-01-02"
+      "city": "Rostock",
+      "date": "2026-12-31"
     }
   ]
 }
