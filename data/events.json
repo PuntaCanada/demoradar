@@ -406,21 +406,6 @@
       "source_status": "behördlich veröffentlicht"
     },
     {
-      "id": "organizer-lindenberg-520b97882380d626",
-      "country": "DE",
-      "state": "Bayern",
-      "city": "Lindenberg im Allgäu",
-      "date": "2026-11-29",
-      "start": "11:00",
-      "end": "",
-      "title": "Alice Weidel raus aus Lindenberg! – Gegenkundgebung",
-      "location": "Stadtplatz, Lindenberg im Allgäu",
-      "route": "",
-      "source": "BÜNDNIS 90/DIE GRÜNEN Landkreis Lindau – Veranstaltungsankündigung",
-      "source_url": "https://gruene.li/termine/termin/alice-weidel-raus-aus-lindenberg",
-      "source_status": "Von regionalem politischem Kreisverband angekündigte öffentliche Kundgebung; keine amtliche Versammlungsanmeldung oder lizenzierter behördlicher Terminfeed nachgewiesen."
-    },
-    {
       "id": "dresden-1c4d683110fb09ca",
       "country": "DE",
       "state": "Sachsen",
@@ -5449,6 +5434,25 @@
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "dresden-1eefdd6bd3a7639b",
+      "country": "DE",
+      "state": "Sachsen",
+      "city": "Dresden",
+      "date": "2027-01-19",
+      "start": "",
+      "end": "",
+      "title": "Keine Kürzungen in der Eingliederungshilfe und Teilhabe behinderter Menschen! 'Let's fill die Ränge im Sächsischen Landtag!'",
+      "location": "",
+      "postal_code": "",
+      "route": "",
+      "organizer": "Zentrum selbstbestimmt Leben in Sachsen e.V.",
+      "registered_participants": "100",
+      "event_status": "angemeldet",
+      "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
+      "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
+      "source_status": "behördlich veröffentlicht"
     },
     {
       "id": "berlin-v2-08e585585d1ce00cfc106044e7c0639b",

@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checked_on": "2026-12-29",
+  "checked_on": "2026-12-30",
   "method": "Exactly compare persisted event IDs before and after the full import on the same runner. Source disappearance does NOT establish cancellation.",
-  "before_total": 1268,
+  "before_total": 1269,
   "after_total": 1269,
-  "delta": 1,
-  "removed_from_dataset_count": 0,
+  "delta": 0,
+  "removed_from_dataset_count": 1,
   "added_to_dataset_count": 1,
   "changed_event_count": 0,
   "removed_entries_are_cancellations": false,
@@ -21,15 +21,15 @@
     {
       "group": "other_organizer_oneoffs",
       "before": 4,
-      "after": 4,
-      "delta": 0,
-      "removed_ids": 0,
+      "after": 3,
+      "delta": -1,
+      "removed_ids": 1,
       "added_ids": 0
     },
     {
       "group": "other_source_records",
-      "before": 85,
-      "after": 86,
+      "before": 86,
+      "after": 87,
       "delta": 1,
       "removed_ids": 0,
       "added_ids": 1
@@ -43,13 +43,20 @@
       "added_ids": 0
     }
   ],
-  "removed_samples": [],
+  "removed_samples": [
+    {
+      "id": "organizer-lindenberg-520b97882380d626",
+      "group": "other_organizer_oneoffs",
+      "city": "Lindenberg im Allgäu",
+      "date": "2026-11-29"
+    }
+  ],
   "added_samples": [
     {
-      "id": "rostock-aba3975d59c34b7c",
+      "id": "dresden-1eefdd6bd3a7639b",
       "group": "other_source_records",
-      "city": "Rostock",
-      "date": "2026-12-31"
+      "city": "Dresden",
+      "date": "2027-01-19"
     }
   ]
 }
