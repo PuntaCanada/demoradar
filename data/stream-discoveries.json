@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T15:11:59.213Z",
+  "updated_at": "2026-12-30T21:17:07.953Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -20,7 +20,7 @@
       "title": "\"Wirklich alle festgeklebt?\" Antifa-Blockade \"Social-Media-Parasit!\" TMR & Störer Nürnberg 28.12.26",
       "url": "https://www.youtube.com/watch?v=ASit-YzipT4",
       "date": "2026-12-30T15:00:10Z",
-      "status": "live",
+      "status": "recording",
       "match_count": 0
     },
     {
@@ -165,7 +165,7 @@
       "url": "https://www.youtube.com/watch?v=CjWC8z0mBWg",
       "date": "2026-12-19T09:42:25Z",
       "status": "recording",
-      "match_count": 1
+      "match_count": 0
     },
     {
       "channel": "Beobachter Live",
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-30T15:11:59.213Z",
+      "checked_at": "2026-12-30T21:17:07.953Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
@@ -227,53 +227,6 @@
         "mann"
       ],
       "confidence_terms": 4,
-      "reviewed": false,
-      "auto_match": true,
-      "note": "AUTOMATIC CANDIDATE ONLY: unique city, event-day proximity and two distinctive topic terms matched. Verify independently before publishing."
-    },
-    {
-      "platform": "YouTube",
-      "channel": "Beobachter Live",
-      "title": "🔴 Live: Berlin | Protest gegen AfD-Büro – Gropiusstadt",
-      "url": "https://www.youtube.com/watch?v=CjWC8z0mBWg",
-      "date": "2026-12-19",
-      "published_at": "2026-12-19T12:32:57Z",
-      "broadcast_started_at": "2026-12-19T09:42:25Z",
-      "status": "recording",
-      "checked_at": "2026-12-30T15:11:59.213Z",
-      "evidence_url": "https://www.youtube.com/watch?v=CjWC8z0mBWg",
-      "event_id": "berlin-v2-304f11bf6d77b4dee1d6956d2f2575c6",
-      "city": "Berlin",
-      "matched_terms": [
-        "afd",
-        "buro",
-        "gropiusstadt"
-      ],
-      "confidence_terms": 6,
-      "reviewed": false,
-      "auto_match": true,
-      "note": "AUTOMATIC CANDIDATE ONLY: unique city, event-day proximity and two distinctive topic terms matched. Verify independently before publishing."
-    },
-    {
-      "platform": "YouTube",
-      "channel": "Schmidtkes Welt",
-      "title": "❗LIVE❗in Berlin: Kundgebung: \"Weihnachtsmärkte statt Winter- oder Genußmärkte!“ | 20.12.2026",
-      "url": "https://www.youtube.com/watch?v=XFmU5JUlfKI",
-      "date": "2026-12-20",
-      "published_at": "2026-12-20T12:51:58Z",
-      "broadcast_started_at": "2026-12-20T10:36:44Z",
-      "status": "recording",
-      "checked_at": "2026-12-30T15:11:59.213Z",
-      "evidence_url": "https://www.youtube.com/watch?v=XFmU5JUlfKI",
-      "event_id": "berlin-v2-f9732356845c50ff401afd502f3023c8",
-      "city": "Berlin",
-      "matched_terms": [
-        "weihnachtsmarkte",
-        "statt",
-        "winter",
-        "genussmarkte"
-      ],
-      "confidence_terms": 8,
       "reviewed": false,
       "auto_match": true,
       "note": "AUTOMATIC CANDIDATE ONLY: unique city, event-day proximity and two distinctive topic terms matched. Verify independently before publishing."

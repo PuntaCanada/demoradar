@@ -5,7 +5,7 @@
     "from": "2026-11-30",
     "to": "2027-01-06"
   },
-  "event_records": 273,
+  "event_records": 182,
   "diagnostic_video_samples": 24,
   "cities": [
     {
@@ -25,10 +25,10 @@
     },
     {
       "city": "Berlin",
-      "event_count": 208,
-      "days_with_events": 19,
+      "event_count": 114,
+      "days_with_events": 9,
       "observed_video_title_samples": 2,
-      "observed_city_and_date_samples": 2,
+      "observed_city_and_date_samples": 1,
       "source_count": 0,
       "source_status": []
     },
@@ -436,8 +436,8 @@
     },
     {
       "city": "Dresden",
-      "event_count": 44,
-      "days_with_events": 16,
+      "event_count": 47,
+      "days_with_events": 18,
       "observed_video_title_samples": 0,
       "observed_city_and_date_samples": 0,
       "source_count": 0,
