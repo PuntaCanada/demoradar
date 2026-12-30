@@ -8,7 +8,7 @@
       "source": "Polizei Berlin",
       "status": "observed_data",
       "origin_type": "government_source",
-      "count": 1178,
+      "count": 1167,
       "scope": "Official city-wide reporting feed; completeness not guaranteed",
       "last_checked": "2026-12-30",
       "check_freshness": "recent"
@@ -19,7 +19,7 @@
       "source": "Stadt Dresden",
       "status": "observed_data",
       "origin_type": "government_source",
-      "count": 16,
+      "count": 30,
       "scope": "Dresden city JSON, not all of Saxony",
       "last_checked": "2026-12-30",
       "check_freshness": "recent"
