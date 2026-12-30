@@ -5,7 +5,7 @@
     "from": "2026-11-30",
     "to": "2027-01-06"
   },
-  "event_records": 287,
+  "event_records": 273,
   "diagnostic_video_samples": 24,
   "cities": [
     {
@@ -115,7 +115,7 @@
     },
     {
       "city": "Berlin",
-      "event_count": 218,
+      "event_count": 208,
       "days_with_events": 19,
       "observed_video_title_samples": 1,
       "observed_city_and_date_samples": 1,
@@ -384,15 +384,6 @@
       "source_status": []
     },
     {
-      "city": "Lüneburg",
-      "event_count": 1,
-      "days_with_events": 1,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 0,
-      "source_status": []
-    },
-    {
       "city": "Ulm",
       "event_count": 1,
       "days_with_events": 1,
@@ -436,8 +427,8 @@
     },
     {
       "city": "Rostock",
-      "event_count": 8,
-      "days_with_events": 4,
+      "event_count": 7,
+      "days_with_events": 3,
       "observed_video_title_samples": 0,
       "observed_city_and_date_samples": 0,
       "source_count": 0,
@@ -445,7 +436,7 @@
     },
     {
       "city": "Dresden",
-      "event_count": 46,
+      "event_count": 44,
       "days_with_events": 16,
       "observed_video_title_samples": 0,
       "observed_city_and_date_samples": 0,
