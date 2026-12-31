@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T16:46:40.977Z",
+  "updated_at": "2026-12-31T22:23:25.566Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,7 +11,7 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 211,
+    "youtube_streams_seen": 214,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
@@ -41,25 +41,25 @@
     },
     {
       "channel": "Utopia TV Deutschland",
+      "title": "LIVE ❗ SILVESTER Berlin 2026 💥 AUSNAHMEZUSTAND in der Hauptstadt 🔥Wird es wieder ESKALIEREN? 2",
+      "url": "https://www.youtube.com/watch?v=8f_Vjoy4Sk4",
+      "date": "2026-12-31T22:10:49Z",
+      "status": "live",
+      "match_count": 0
+    },
+    {
+      "channel": "Utopia TV Deutschland",
+      "title": "LIVE ❗ SILVESTER Berlin 2026 💥 AUSNAHMEZUSTAND in der Hauptstadt 🔥Wird es wieder eskalieren?",
+      "url": "https://www.youtube.com/watch?v=Kr32KXJkVic",
+      "date": "2026-12-31T17:41:03Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Utopia TV Deutschland",
       "title": "LIVE ❗️ Heiligabend ❄️🎄🎁 Weihnachten 2026 ☃️ mit Utopia TV Deutschland 🤗 Ein besinnliches Fest 🕊",
       "url": "https://www.youtube.com/watch?v=ReXWMQb3vyk",
       "date": "2026-12-24T14:29:15Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Utopia TV Deutschland",
-      "title": "Ulrich SIEGMUND enthüllt unfassbares! Sabotage? Pressearchiv Sozialministerium ST gelöscht! Reaction",
-      "url": "https://www.youtube.com/watch?v=MWCUefm5lBA",
-      "date": "2026-12-22T17:40:09Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Utopia TV Deutschland",
-      "title": "LIVE ❗ Magdeburg Gedenktag 🕯️ Anschlag Weihnachtsmarkt MP Ulrich Siegmund Kranzniederlegung 20.12.",
-      "url": "https://www.youtube.com/watch?v=roidfWMk4io",
-      "date": "2026-12-20T15:27:44Z",
       "status": "recording",
       "match_count": 0
     },
@@ -89,6 +89,14 @@
     },
     {
       "channel": "Weichreite TV Uncut",
+      "title": "🔴LIVE Gen Z Berlin Silvesternacht 31.12.26",
+      "url": "https://www.youtube.com/watch?v=CGuh3Iwu1XA",
+      "date": "2026-12-31T17:00:28Z",
+      "status": "live",
+      "match_count": 0
+    },
+    {
+      "channel": "Weichreite TV Uncut",
       "title": "🔴LIVE Nürnberg Montagsprotest TMR & Antifa Gegendemos 28.12.26",
       "url": "https://www.youtube.com/watch?v=dy_a4jEK_V4",
       "date": "2026-12-28T17:30:37Z",
@@ -104,11 +112,11 @@
       "match_count": 0
     },
     {
-      "channel": "Weichreite TV Uncut",
-      "title": "🔴LIVE Schildbürgerdemo Köln 21.12.26",
-      "url": "https://www.youtube.com/watch?v=WjdRbkyziss",
-      "date": "2026-12-21T16:09:05Z",
-      "status": "recording",
+      "channel": "Eskalabe",
+      "title": "🔴LIVE: Silvester 2026/27 – Berliner Gen Z-Demo & die Nacht des Jahres [2K]",
+      "url": "https://www.youtube.com/watch?v=q0mQxm2HlQ4",
+      "date": "2026-12-31T19:54:59Z",
+      "status": "live",
       "match_count": 0
     },
     {
@@ -124,14 +132,6 @@
       "title": "🔴LIVE: RIGAER 94 / § 3 VersFG – Demonstrationen [2K]",
       "url": "https://www.youtube.com/watch?v=doNqk85A7QU",
       "date": "2026-12-23T16:09:01Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Eskalabe",
-      "title": "🔴LIVE: Solidarität mit Rigaer 94! – Demonstration gegen die Rote Zone [2K]",
-      "url": "https://www.youtube.com/watch?v=pbyKBJrG3aw",
-      "date": "2026-12-19T14:02:45Z",
       "status": "recording",
       "match_count": 0
     },
@@ -161,10 +161,18 @@
     },
     {
       "channel": "Beobachter Live",
+      "title": "🔴 LIVE | Berlin – Silvester 2026 | Jahreswechsel 2026/2027",
+      "url": "https://www.youtube.com/watch?v=awqDKK1H-ss",
+      "date": "2026-12-31T21:32:50Z",
+      "status": "live",
+      "match_count": 0
+    },
+    {
+      "channel": "Beobachter Live",
       "title": "🔴 LIVE | Berlin – Silvester 2026 | Quer durch die Stadt",
       "url": "https://www.youtube.com/watch?v=Zy9Uuoe8qGc",
       "date": "2026-12-31T16:27:22Z",
-      "status": "live",
+      "status": "recording",
       "match_count": 0
     },
     {
@@ -176,19 +184,11 @@
       "match_count": 0
     },
     {
-      "channel": "Beobachter Live",
-      "title": "🔴 Live: Leipzig | „Abolish Frontex“ – Protest gegen EU-Grenzpolitik",
-      "url": "https://www.youtube.com/watch?v=0j1-1mqOooo",
-      "date": "2026-12-18T14:57:21Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
       "channel": "DauerwelleDemoReport",
       "title": "GenZ regelt Demo in Frankfurt a.M. - Eskalation oder ruhiger Abschluss",
       "url": "https://www.youtube.com/watch?v=mq-4QH_AuF4",
       "date": "2026-12-31T14:35:49Z",
-      "status": "live",
+      "status": "recording",
       "match_count": 0
     },
     {
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-31T16:46:40.977Z",
+      "checked_at": "2026-12-31T22:23:25.566Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
