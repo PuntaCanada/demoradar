@@ -37,7 +37,16 @@ def parse(html,today):
  head=re.search(r"Versammlungen\s+(?:sind\s+)?für den\s+(\d{1,2})\.\s+(Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)\s+angemeldet",txt,re.I)
  published=re.search(r"\b(\d{2})\.(\d{2})\.(20\d{2}),?\s+\d{1,2}:\d{2}\s*Uhr",txt)
  if not head or not published:return []
- try:day=dt.date(int(published[3]),MONTHS[head[2].lower()],int(head[1]))
+ try:
+  publication=dt.date(int(published[3]),int(published[2]),int(published[1]))
+  month=MONTHS[head[2].lower()]
+  day=dt.date(publication.year,month,int(head[1]))
+  # A yearless January headline may legitimately refer to the next year,
+  # but only for a December publication with a near-term explicit date.
+  if publication.month==12 and month==1:
+   candidate=day.replace(year=publication.year+1)
+   if not dt.timedelta(0)<=candidate-publication<=dt.timedelta(days=14):return []
+   day=candidate
  except (ValueError,KeyError):return []
  if not today-dt.timedelta(days=1)<=day<=today+dt.timedelta(days=14):return []
  # Each announcement is numbered and each entry must have both a real time and a Thema field.
