@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T02:57:42.558Z",
+  "updated_at": "2027-01-01T10:37:05.020Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -137,6 +137,14 @@
     },
     {
       "channel": "Schmidtkes Welt",
+      "title": "Was bedeutet Freiheit? - Frage an Autoren, Verleger und Gäste bei Büchermesse Seitenwechsel 2026",
+      "url": "https://www.youtube.com/watch?v=__ZKP8YXBDM",
+      "date": "2027-01-01T10:00:25Z",
+      "status": "recording",
+      "match_count": 0
+    },
+    {
+      "channel": "Schmidtkes Welt",
       "title": "Feindeslisten und Nazikneipe? - Journalistin gibt Unterlassungserklärung ab!",
       "url": "https://www.youtube.com/watch?v=oxVwWL1dtBI",
       "date": "2026-12-31T13:00:10Z",
@@ -148,14 +156,6 @@
       "title": "❗LIVE❗Eure Fragen, Kritik & Ideen | 27.12.2026",
       "url": "https://www.youtube.com/watch?v=DPBeBrw5Qeo",
       "date": "2026-12-27T13:37:34Z",
-      "status": "recording",
-      "match_count": 0
-    },
-    {
-      "channel": "Schmidtkes Welt",
-      "title": "Büchermesse Seitenwechsel 2026 - Gespräche mit Autoren, Verlegern und Gästen",
-      "url": "https://www.youtube.com/watch?v=B6ShYZoJ-UY",
-      "date": "2026-12-27T09:00:22Z",
       "status": "recording",
       "match_count": 0
     },
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2027-01-01T02:57:42.558Z",
+      "checked_at": "2027-01-01T10:37:05.020Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",
