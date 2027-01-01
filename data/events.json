@@ -3,7 +3,7 @@
   "source_name": "Polizei Berlin – Versammlungsbehörde",
   "license_note": "Lizenzbedingungen der Originalquelle prüfen; keine CC-Freigabe behaupten",
   "updated_at": "2026-12-30T19:44:28.242Z",
-  "count": 1272,
+  "count": 1271,
   "events": [
     {
       "id": "cologne-66bbdcaac04142a5",
@@ -1396,26 +1396,6 @@
       "source_status": "behördlich angezeigt"
     },
     {
-      "id": "rostock-aba3975d59c34b7c",
-      "country": "DE",
-      "state": "Mecklenburg-Vorpommern",
-      "city": "Rostock",
-      "date": "2026-12-31",
-      "start": "14:30",
-      "end": "17:30",
-      "title": "Kürzungen, Militarisierung, Polizeigewalt und Rassismus entgegentreten. Gen Z Regelt!",
-      "postal_code": "",
-      "location": "",
-      "route": "Neuer Markt (Auftaktkundgebung) - Steinstraße - Wallstraße - Schwaansche Straße - Universitätsplatz - Breite Straße - Lange Straße - Schröderplatz - Am Vögenteich - Arnold-Bernhard-Straße - Saarplatz - Ulmenstraße - Hansastraße - Waldemarstraße - Budapester Straße - Borwinstraße - Margaretenstraße - Margaretenplatz (Abschlusskundgebung)",
-      "kind": "Aufzug",
-      "organizer": "",
-      "registered_participants": "ca. 100 Personen",
-      "event_status": "beschieden",
-      "source": "Hanse- und Universitätsstadt Rostock",
-      "source_url": "https://rathaus.rostock.de/de/versammlungen/343356?r=artikellink",
-      "source_status": "behördlich veröffentlicht"
-    },
-    {
       "id": "berlin-v2-3c905c7dd9c0a01543c051bd5edb9a82",
       "country": "DE",
       "state": "Berlin",
@@ -1617,25 +1597,6 @@
       "source_status": "behördlich angezeigt"
     },
     {
-      "id": "dresden-71c1554ad1090bdf",
-      "country": "DE",
-      "state": "Sachsen",
-      "city": "Dresden",
-      "date": "2027-01-02",
-      "start": "",
-      "end": "",
-      "title": "Tierrechte & Veganismus",
-      "location": "",
-      "postal_code": "",
-      "route": "",
-      "organizer": "Activists for the Victims e.V",
-      "registered_participants": "10",
-      "event_status": "angemeldet",
-      "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
-      "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
-      "source_status": "behördlich veröffentlicht"
-    },
-    {
       "id": "berlin-v2-3e9cf69532d417ef8d97fe8fa854d00e",
       "country": "DE",
       "state": "Berlin",
@@ -1730,6 +1691,25 @@
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
+    },
+    {
+      "id": "dresden-d92e5caa7d09b4b5",
+      "country": "DE",
+      "state": "Sachsen",
+      "city": "Dresden",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "end": "17:00",
+      "title": "Tierrechte & Veganismus",
+      "location": "Prager Straße",
+      "postal_code": "",
+      "route": "",
+      "organizer": "Activists for the Victims e.V.",
+      "registered_participants": "10",
+      "event_status": "beschieden",
+      "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
+      "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
+      "source_status": "behördlich veröffentlicht"
     },
     {
       "id": "berlin-v2-3cc49de1b31f0d82ac3de5584a3816eb",
@@ -20613,6 +20593,16 @@
       "source": "Polizei Berlin – Versammlungsbehörde",
       "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.json?q=",
       "source_status": "behördlich angezeigt"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Polizei Berlin",
+      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
+    },
+    {
+      "name": "Stadt Rostock",
+      "url": "https://rathaus.rostock.de/de/versammlungen/343356?r=artikellink"
     }
   ]
 }
