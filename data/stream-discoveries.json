@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T22:23:25.566Z",
+  "updated_at": "2027-01-01T02:57:42.558Z",
   "mode": "suggestions_only",
   "verified_public_live_count": 0,
   "notes": "Matches are candidates and are NOT published on event pages until independently reviewed. Platform-live ≠ event-confirmed.",
@@ -11,7 +11,7 @@
   "statistics": {
     "youtube_channels_checked": 10,
     "youtube_videos_checked": 500,
-    "youtube_streams_seen": 214,
+    "youtube_streams_seen": 213,
     "twitch_channels_checked": 0
   },
   "diagnostic_sample": [
@@ -41,15 +41,15 @@
     },
     {
       "channel": "Utopia TV Deutschland",
-      "title": "LIVE ❗ SILVESTER Berlin 2026 💥 AUSNAHMEZUSTAND in der Hauptstadt 🔥Wird es wieder ESKALIEREN? 2",
+      "title": "LIVE ❗ SILVESTER Berlin 2026 💥 Ausnahmezustand in der Hauptstadt 🔥Wird es wieder ESKALIEREN? 2",
       "url": "https://www.youtube.com/watch?v=8f_Vjoy4Sk4",
       "date": "2026-12-31T22:10:49Z",
-      "status": "live",
+      "status": "recording",
       "match_count": 0
     },
     {
       "channel": "Utopia TV Deutschland",
-      "title": "LIVE ❗ SILVESTER Berlin 2026 💥 AUSNAHMEZUSTAND in der Hauptstadt 🔥Wird es wieder eskalieren?",
+      "title": "LIVE ❗ SILVESTER Berlin 2026 💥 Ausnahmezustand in der Hauptstadt 🔥Wird es wieder eskalieren?",
       "url": "https://www.youtube.com/watch?v=Kr32KXJkVic",
       "date": "2026-12-31T17:41:03Z",
       "status": "recording",
@@ -92,7 +92,7 @@
       "title": "🔴LIVE Gen Z Berlin Silvesternacht 31.12.26",
       "url": "https://www.youtube.com/watch?v=CGuh3Iwu1XA",
       "date": "2026-12-31T17:00:28Z",
-      "status": "live",
+      "status": "recording",
       "match_count": 0
     },
     {
@@ -116,7 +116,7 @@
       "title": "🔴LIVE: Silvester 2026/27 – Berliner Gen Z-Demo & die Nacht des Jahres [2K]",
       "url": "https://www.youtube.com/watch?v=q0mQxm2HlQ4",
       "date": "2026-12-31T19:54:59Z",
-      "status": "live",
+      "status": "recording",
       "match_count": 0
     },
     {
@@ -164,7 +164,7 @@
       "title": "🔴 LIVE | Berlin – Silvester 2026 | Jahreswechsel 2026/2027",
       "url": "https://www.youtube.com/watch?v=awqDKK1H-ss",
       "date": "2026-12-31T21:32:50Z",
-      "status": "live",
+      "status": "recording",
       "match_count": 0
     },
     {
@@ -218,7 +218,7 @@
       "published_at": "2026-12-02T20:12:49Z",
       "broadcast_started_at": "2026-12-02T16:23:20Z",
       "status": "recording",
-      "checked_at": "2026-12-31T22:23:25.566Z",
+      "checked_at": "2027-01-01T02:57:42.558Z",
       "evidence_url": "https://www.youtube.com/watch?v=bIiG8ugUBXk",
       "event_id": "dresden-2ef52fe78d27cb5b",
       "city": "Dresden",

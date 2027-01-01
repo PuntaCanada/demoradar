@@ -2,16 +2,16 @@
   "version": 1,
   "method": "Read-only diagnostic; only imported, attributable event IDs are counted. Title samples are not evidence of official registration.",
   "window": {
-    "from": "2026-12-01",
-    "to": "2027-01-07"
+    "from": "2026-12-02",
+    "to": "2027-01-08"
   },
-  "event_records": 180,
+  "event_records": 195,
   "diagnostic_video_samples": 24,
   "cities": [
     {
       "city": "Berlin",
-      "event_count": 118,
-      "days_with_events": 10,
+      "event_count": 134,
+      "days_with_events": 11,
       "observed_video_title_samples": 7,
       "observed_city_and_date_samples": 6,
       "source_count": 0,
@@ -402,6 +402,15 @@
       ]
     },
     {
+      "city": "Jena",
+      "event_count": 4,
+      "days_with_events": 3,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
+      "source_count": 0,
+      "source_status": []
+    },
+    {
       "city": "Köln",
       "event_count": 4,
       "days_with_events": 2,
@@ -415,15 +424,6 @@
           "reuse_rights_verified": false
         }
       ]
-    },
-    {
-      "city": "Jena",
-      "event_count": 5,
-      "days_with_events": 4,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 0,
-      "source_status": []
     },
     {
       "city": "Rostock",
