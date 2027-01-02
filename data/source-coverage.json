@@ -5,12 +5,12 @@
     "from": "2026-12-03",
     "to": "2027-01-09"
   },
-  "event_records": 209,
+  "event_records": 195,
   "diagnostic_video_samples": 24,
   "cities": [
     {
       "city": "Berlin",
-      "event_count": 148,
+      "event_count": 140,
       "days_with_events": 11,
       "observed_video_title_samples": 6,
       "observed_city_and_date_samples": 5,
@@ -68,6 +68,15 @@
       "days_with_events": 2,
       "observed_video_title_samples": 2,
       "observed_city_and_date_samples": 1,
+      "source_count": 0,
+      "source_status": []
+    },
+    {
+      "city": "Bonn",
+      "event_count": 0,
+      "days_with_events": 0,
+      "observed_video_title_samples": 0,
+      "observed_city_and_date_samples": 0,
       "source_count": 0,
       "source_status": []
     },
@@ -369,24 +378,6 @@
       "source_status": []
     },
     {
-      "city": "Bonn",
-      "event_count": 1,
-      "days_with_events": 1,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 0,
-      "source_status": []
-    },
-    {
-      "city": "Ulm",
-      "event_count": 1,
-      "days_with_events": 1,
-      "observed_video_title_samples": 0,
-      "observed_city_and_date_samples": 0,
-      "source_count": 0,
-      "source_status": []
-    },
-    {
       "city": "Weimar",
       "event_count": 2,
       "days_with_events": 2,
@@ -427,8 +418,8 @@
     },
     {
       "city": "Rostock",
-      "event_count": 6,
-      "days_with_events": 3,
+      "event_count": 5,
+      "days_with_events": 2,
       "observed_video_title_samples": 0,
       "observed_city_and_date_samples": 0,
       "source_count": 0,
@@ -436,7 +427,7 @@
     },
     {
       "city": "Dresden",
-      "event_count": 40,
+      "event_count": 37,
       "days_with_events": 16,
       "observed_video_title_samples": 0,
       "observed_city_and_date_samples": 0,
