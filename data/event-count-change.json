@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checked_on": "2027-01-01",
+  "checked_on": "2027-01-02",
   "method": "Exactly compare persisted event IDs before and after the full import on the same runner. Source disappearance does NOT establish cancellation.",
   "before_total": 1271,
-  "after_total": 1271,
-  "delta": 0,
-  "removed_from_dataset_count": 0,
+  "after_total": 1270,
+  "delta": -1,
+  "removed_from_dataset_count": 1,
   "added_to_dataset_count": 0,
   "changed_event_count": 0,
   "removed_entries_are_cancellations": false,
@@ -37,12 +37,19 @@
     {
       "group": "regional_organizer_oneoffs",
       "before": 1,
-      "after": 1,
-      "delta": 0,
-      "removed_ids": 0,
+      "after": 0,
+      "delta": -1,
+      "removed_ids": 1,
       "added_ids": 0
     }
   ],
-  "removed_samples": [],
+  "removed_samples": [
+    {
+      "id": "regional-oneoff-667999550d24ece1",
+      "group": "regional_organizer_oneoffs",
+      "city": "Wiesbaden",
+      "date": "2026-12-02"
+    }
+  ],
   "added_samples": []
 }

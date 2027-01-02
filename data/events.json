@@ -3,7 +3,7 @@
   "source_name": "Polizei Berlin – Versammlungsbehörde",
   "license_note": "Lizenzbedingungen der Originalquelle prüfen; keine CC-Freigabe behaupten",
   "updated_at": "2026-12-30T19:44:28.242Z",
-  "count": 1271,
+  "count": 1270,
   "events": [
     {
       "id": "cologne-66bbdcaac04142a5",
@@ -553,21 +553,6 @@
       "source": "Landeshauptstadt Dresden – Versammlungsübersicht",
       "source_url": "https://www.dresden.de/de/rathaus/dienstleistungen/versammlungsuebersicht.php",
       "source_status": "behördlich veröffentlicht"
-    },
-    {
-      "id": "regional-oneoff-667999550d24ece1",
-      "country": "DE",
-      "state": "Hessen",
-      "city": "Wiesbaden",
-      "date": "2026-12-02",
-      "start": "17:30",
-      "end": "19:30",
-      "title": "Aktionstag zur Arbeits- und Sozialministerkonferenz",
-      "location": "Kochbrunnenplatz, Wiesbaden",
-      "route": "",
-      "source": "DGB Rheinland-Pfalz/Saarland – Veranstaltungshinweis",
-      "source_url": "https://rheinland-pfalz-saarland.dgb.de/veranstaltungen/veranstaltung/aktionstag-bunt-laut-und-unuebersehbar-zur-arbeits-und-sozialministerkonferenz/",
-      "source_status": "Einzelne Veranstaltung von nichtstaatlichem Originalherausgeber angekündigt; keine amtliche Versammlungsregistrierung oder freie Bulk-Lizenz belegt."
     },
     {
       "id": "dresden-2ef52fe78d27cb5b",
